@@ -1,0 +1,1533 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "Dosha",
+      "name": "Vata",
+      "qualities": [
+        "dry",
+        "light",
+        "cold",
+        "rough",
+        "subtle",
+        "mobile",
+        "clear"
+      ],
+      "sub_types": [
+        "Prana",
+        "Udana",
+        "Samana",
+        "Apana",
+        "Vyana"
+      ],
+      "id": "Dosha:Vata"
+    },
+    {
+      "label": "Dosha",
+      "name": "Pitta",
+      "qualities": [
+        "hot",
+        "sharp",
+        "light",
+        "liquid",
+        "spreading",
+        "oily"
+      ],
+      "sub_types": [
+        "Pachaka",
+        "Ranjaka",
+        "Sadhaka",
+        "Alochaka",
+        "Bhrajaka"
+      ],
+      "id": "Dosha:Pitta"
+    },
+    {
+      "label": "Dosha",
+      "name": "Kapha",
+      "qualities": [
+        "heavy",
+        "slow",
+        "cool",
+        "oily",
+        "smooth",
+        "dense",
+        "soft",
+        "stable"
+      ],
+      "sub_types": [
+        "Kledaka",
+        "Avalambaka",
+        "Bodhaka",
+        "Tarpaka",
+        "Shleshaka"
+      ],
+      "id": "Dosha:Kapha"
+    },
+    {
+      "label": "Herb",
+      "name": "Ashwagandha",
+      "common_name": "Withania somnifera",
+      "hindi_name": "Ashwagandha",
+      "rasa": "Tikta, Katu, Madhura",
+      "guna": "Laghu, Snigdha",
+      "vipaka": "Madhura",
+      "veerya": "Ushna",
+      "description": "Adaptogenic herb for stress, strength, and vitality.",
+      "id": "Herb:Ashwagandha"
+    },
+    {
+      "label": "Herb",
+      "name": "Brahmi",
+      "common_name": "Bacopa monnieri",
+      "hindi_name": "Brahmi",
+      "rasa": "Tikta, Kashaya, Madhura",
+      "guna": "Laghu",
+      "vipaka": "Madhura",
+      "veerya": "Sheeta",
+      "description": "Medhya Rasayana — enhances memory, cognition, and focus.",
+      "id": "Herb:Brahmi"
+    },
+    {
+      "label": "Herb",
+      "name": "Triphala",
+      "common_name": "Three-fruit blend",
+      "hindi_name": "Triphala",
+      "rasa": "Pancharasa (all five except Lavana)",
+      "guna": "Laghu, Ruksha",
+      "vipaka": "Madhura",
+      "veerya": "Ushna",
+      "description": "Detoxifying blend of Amalaki, Bibhitaki, and Haritaki.",
+      "id": "Herb:Triphala"
+    },
+    {
+      "label": "Herb",
+      "name": "Turmeric",
+      "common_name": "Curcuma longa",
+      "hindi_name": "Haldi",
+      "rasa": "Tikta, Katu",
+      "guna": "Laghu, Ruksha",
+      "vipaka": "Katu",
+      "veerya": "Ushna",
+      "description": "Potent anti-inflammatory and blood-purifying herb.",
+      "id": "Herb:Turmeric"
+    },
+    {
+      "label": "Herb",
+      "name": "Neem",
+      "common_name": "Azadirachta indica",
+      "hindi_name": "Neem",
+      "rasa": "Tikta, Kashaya",
+      "guna": "Laghu, Ruksha",
+      "vipaka": "Katu",
+      "veerya": "Sheeta",
+      "description": "Bitter herb for skin conditions and blood purification.",
+      "id": "Herb:Neem"
+    },
+    {
+      "label": "Herb",
+      "name": "Tulsi",
+      "common_name": "Ocimum tenuiflorum",
+      "hindi_name": "Tulsi",
+      "rasa": "Katu, Tikta",
+      "guna": "Laghu, Ruksha",
+      "vipaka": "Katu",
+      "veerya": "Ushna",
+      "description": "Sacred adaptogen — respiratory health and immunity.",
+      "id": "Herb:Tulsi"
+    },
+    {
+      "label": "Herb",
+      "name": "Shatavari",
+      "common_name": "Asparagus racemosus",
+      "hindi_name": "Shatavari",
+      "rasa": "Madhura, Tikta",
+      "guna": "Guru, Snigdha",
+      "vipaka": "Madhura",
+      "veerya": "Sheeta",
+      "description": "Premier female rejuvenative and reproductive tonic.",
+      "id": "Herb:Shatavari"
+    },
+    {
+      "label": "Herb",
+      "name": "Guduchi",
+      "common_name": "Tinospora cordifolia",
+      "hindi_name": "Giloy",
+      "rasa": "Tikta, Kashaya",
+      "guna": "Laghu",
+      "vipaka": "Madhura",
+      "veerya": "Ushna",
+      "description": "Immunomodulator — fever, inflammation, liver support.",
+      "id": "Herb:Guduchi"
+    },
+    {
+      "label": "Herb",
+      "name": "Amalaki",
+      "common_name": "Emblica officinalis",
+      "hindi_name": "Amla",
+      "rasa": "Pancharasa (predominantly Amla)",
+      "guna": "Laghu, Ruksha",
+      "vipaka": "Madhura",
+      "veerya": "Sheeta",
+      "description": "Highest natural source of Vitamin C; Rasayana.",
+      "id": "Herb:Amalaki"
+    },
+    {
+      "label": "Herb",
+      "name": "Ginger",
+      "common_name": "Zingiber officinale",
+      "hindi_name": "Adrak",
+      "rasa": "Katu",
+      "guna": "Laghu, Snigdha",
+      "vipaka": "Madhura",
+      "veerya": "Ushna",
+      "description": "Universal medicine — kindles Agni (digestive fire).",
+      "id": "Herb:Ginger"
+    },
+    {
+      "label": "Symptom",
+      "name": "Anxiety",
+      "description": "Vata-related: anxiety",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Anxiety"
+    },
+    {
+      "label": "Symptom",
+      "name": "Insomnia",
+      "description": "Vata-related: insomnia",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Insomnia"
+    },
+    {
+      "label": "Symptom",
+      "name": "Dry skin",
+      "description": "Vata-related: dry skin",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Dry skin"
+    },
+    {
+      "label": "Symptom",
+      "name": "Constipation",
+      "description": "Vata-related: constipation",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Constipation"
+    },
+    {
+      "label": "Symptom",
+      "name": "Joint pain",
+      "description": "Vata-related: joint pain",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Joint pain"
+    },
+    {
+      "label": "Symptom",
+      "name": "Acidity",
+      "description": "Pitta-related: acidity",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Acidity"
+    },
+    {
+      "label": "Symptom",
+      "name": "Skin rashes",
+      "description": "Pitta-related: skin rashes",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Skin rashes"
+    },
+    {
+      "label": "Symptom",
+      "name": "Excessive heat",
+      "description": "Pitta-related: excessive heat",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Excessive heat"
+    },
+    {
+      "label": "Symptom",
+      "name": "Anger",
+      "description": "Pitta-related: anger",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Anger"
+    },
+    {
+      "label": "Symptom",
+      "name": "Inflammation",
+      "description": "Pitta-related: inflammation",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Inflammation"
+    },
+    {
+      "label": "Symptom",
+      "name": "Lethargy",
+      "description": "Kapha-related: lethargy",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Lethargy"
+    },
+    {
+      "label": "Symptom",
+      "name": "Weight gain",
+      "description": "Kapha-related: weight gain",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Weight gain"
+    },
+    {
+      "label": "Symptom",
+      "name": "Congestion",
+      "description": "Kapha-related: congestion",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Congestion"
+    },
+    {
+      "label": "Symptom",
+      "name": "Excessive mucus",
+      "description": "Kapha-related: excessive mucus",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Excessive mucus"
+    },
+    {
+      "label": "Symptom",
+      "name": "Sluggish digestion",
+      "description": "Kapha-related: sluggish digestion",
+      "severity_indicators": [
+        "mild",
+        "moderate",
+        "severe"
+      ],
+      "id": "Symptom:Sluggish digestion"
+    },
+    {
+      "label": "Condition",
+      "name": "Pregnancy",
+      "description": "Pregnancy or breastfeeding",
+      "risk_level": "high",
+      "id": "Condition:Pregnancy"
+    },
+    {
+      "label": "Condition",
+      "name": "Diabetes (on medication)",
+      "description": "Currently taking diabetic medication",
+      "risk_level": "high",
+      "id": "Condition:Diabetes (on medication)"
+    },
+    {
+      "label": "Condition",
+      "name": "Thyroid disorder",
+      "description": "Hypo/hyperthyroidism under treatment",
+      "risk_level": "medium",
+      "id": "Condition:Thyroid disorder"
+    },
+    {
+      "label": "Condition",
+      "name": "Autoimmune condition",
+      "description": "Active autoimmune disease",
+      "risk_level": "high",
+      "id": "Condition:Autoimmune condition"
+    },
+    {
+      "label": "Condition",
+      "name": "Bleeding disorder",
+      "description": "Hemophilia or anticoagulant therapy",
+      "risk_level": "high",
+      "id": "Condition:Bleeding disorder"
+    },
+    {
+      "label": "Condition",
+      "name": "Low blood pressure",
+      "description": "Chronic hypotension",
+      "risk_level": "medium",
+      "id": "Condition:Low blood pressure"
+    },
+    {
+      "label": "Condition",
+      "name": "Gallstones",
+      "description": "Active gallstone condition",
+      "risk_level": "medium",
+      "id": "Condition:Gallstones"
+    },
+    {
+      "label": "Condition",
+      "name": "Kidney disease",
+      "description": "Chronic kidney disease",
+      "risk_level": "high",
+      "id": "Condition:Kidney disease"
+    },
+    {
+      "label": "Condition",
+      "name": "Liver disease",
+      "description": "Active hepatic condition",
+      "risk_level": "high",
+      "id": "Condition:Liver disease"
+    },
+    {
+      "label": "Condition",
+      "name": "Surgery (recent)",
+      "description": "Within 2 weeks of surgery",
+      "risk_level": "high",
+      "id": "Condition:Surgery (recent)"
+    },
+    {
+      "label": "Season",
+      "name": "Shishira",
+      "sanskrit_name": "Shishira",
+      "months": [
+        "January",
+        "February"
+      ],
+      "dominant_dosha": "Kapha",
+      "id": "Season:Shishira"
+    },
+    {
+      "label": "Season",
+      "name": "Vasanta",
+      "sanskrit_name": "Vasanta",
+      "months": [
+        "March",
+        "April"
+      ],
+      "dominant_dosha": "Kapha",
+      "id": "Season:Vasanta"
+    },
+    {
+      "label": "Season",
+      "name": "Grishma",
+      "sanskrit_name": "Grishma",
+      "months": [
+        "May",
+        "June"
+      ],
+      "dominant_dosha": "Vata",
+      "id": "Season:Grishma"
+    },
+    {
+      "label": "Season",
+      "name": "Varsha",
+      "sanskrit_name": "Varsha",
+      "months": [
+        "July",
+        "August"
+      ],
+      "dominant_dosha": "Vata",
+      "id": "Season:Varsha"
+    },
+    {
+      "label": "Season",
+      "name": "Sharad",
+      "sanskrit_name": "Sharad",
+      "months": [
+        "September",
+        "October"
+      ],
+      "dominant_dosha": "Pitta",
+      "id": "Season:Sharad"
+    },
+    {
+      "label": "Season",
+      "name": "Hemanta",
+      "sanskrit_name": "Hemanta",
+      "months": [
+        "November",
+        "December"
+      ],
+      "dominant_dosha": "Kapha",
+      "id": "Season:Hemanta"
+    },
+    {
+      "label": "Source",
+      "name": "Charaka Samhita",
+      "source_type": "classical",
+      "chapter": "Multiple",
+      "year": "~200 BCE",
+      "doi": "",
+      "id": "Source:Charaka Samhita"
+    },
+    {
+      "label": "Source",
+      "name": "Sushruta Samhita",
+      "source_type": "classical",
+      "chapter": "Multiple",
+      "year": "~600 BCE",
+      "doi": "",
+      "id": "Source:Sushruta Samhita"
+    },
+    {
+      "label": "Source",
+      "name": "Ashtanga Hridayam",
+      "source_type": "classical",
+      "chapter": "Multiple",
+      "year": "~700 CE",
+      "doi": "",
+      "id": "Source:Ashtanga Hridayam"
+    },
+    {
+      "label": "Source",
+      "name": "Bhavaprakasha Nighantu",
+      "source_type": "classical",
+      "chapter": "Multiple",
+      "year": "~1500 CE",
+      "doi": "",
+      "id": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "label": "Symptom",
+      "name": "Kidney Stones",
+      "description": "Symptom: Kidney Stones",
+      "severity_indicators": [],
+      "id": "Symptom:Kidney Stones"
+    },
+    {
+      "label": "Symptom",
+      "name": "Urinary Pain",
+      "description": "Symptom: Urinary Pain",
+      "severity_indicators": [],
+      "id": "Symptom:Urinary Pain"
+    },
+    {
+      "label": "Symptom",
+      "name": "Urinary Issues",
+      "description": "Symptom: Urinary Issues",
+      "severity_indicators": [],
+      "id": "Symptom:Urinary Issues"
+    },
+    {
+      "label": "Symptom",
+      "name": "Burning Urination",
+      "description": "Symptom: Burning Urination",
+      "severity_indicators": [],
+      "id": "Symptom:Burning Urination"
+    },
+    {
+      "label": "Symptom",
+      "name": "Acne",
+      "description": "Symptom: Acne",
+      "severity_indicators": [],
+      "id": "Symptom:Acne"
+    },
+    {
+      "label": "Symptom",
+      "name": "Eczema",
+      "description": "Symptom: Eczema",
+      "severity_indicators": [],
+      "id": "Symptom:Eczema"
+    },
+    {
+      "label": "Symptom",
+      "name": "Psoriasis",
+      "description": "Symptom: Psoriasis",
+      "severity_indicators": [],
+      "id": "Symptom:Psoriasis"
+    },
+    {
+      "label": "Symptom",
+      "name": "Hair Loss",
+      "description": "Symptom: Hair Loss",
+      "severity_indicators": [],
+      "id": "Symptom:Hair Loss"
+    },
+    {
+      "label": "Symptom",
+      "name": "Dandruff",
+      "description": "Symptom: Dandruff",
+      "severity_indicators": [],
+      "id": "Symptom:Dandruff"
+    },
+    {
+      "label": "Symptom",
+      "name": "Bloating",
+      "description": "Symptom: Bloating",
+      "severity_indicators": [],
+      "id": "Symptom:Bloating"
+    },
+    {
+      "label": "Symptom",
+      "name": "Gas",
+      "description": "Symptom: Gas",
+      "severity_indicators": [],
+      "id": "Symptom:Gas"
+    },
+    {
+      "label": "Symptom",
+      "name": "Acid Reflux",
+      "description": "Symptom: Acid Reflux",
+      "severity_indicators": [],
+      "id": "Symptom:Acid Reflux"
+    },
+    {
+      "label": "Symptom",
+      "name": "Heartburn",
+      "description": "Symptom: Heartburn",
+      "severity_indicators": [],
+      "id": "Symptom:Heartburn"
+    },
+    {
+      "label": "Symptom",
+      "name": "Poor Appetite",
+      "description": "Symptom: Poor Appetite",
+      "severity_indicators": [],
+      "id": "Symptom:Poor Appetite"
+    },
+    {
+      "label": "Symptom",
+      "name": "Poor Memory",
+      "description": "Symptom: Poor Memory",
+      "severity_indicators": [],
+      "id": "Symptom:Poor Memory"
+    },
+    {
+      "label": "Symptom",
+      "name": "Brain Fog",
+      "description": "Symptom: Brain Fog",
+      "severity_indicators": [],
+      "id": "Symptom:Brain Fog"
+    },
+    {
+      "label": "Symptom",
+      "name": "Depression",
+      "description": "Symptom: Depression",
+      "severity_indicators": [],
+      "id": "Symptom:Depression"
+    },
+    {
+      "label": "Symptom",
+      "name": "Mood Swings",
+      "description": "Symptom: Mood Swings",
+      "severity_indicators": [],
+      "id": "Symptom:Mood Swings"
+    },
+    {
+      "label": "Symptom",
+      "name": "Joint Pain",
+      "description": "Symptom: Joint Pain",
+      "severity_indicators": [],
+      "id": "Symptom:Joint Pain"
+    },
+    {
+      "label": "Symptom",
+      "name": "Arthritis",
+      "description": "Symptom: Arthritis",
+      "severity_indicators": [],
+      "id": "Symptom:Arthritis"
+    },
+    {
+      "label": "Symptom",
+      "name": "Fatigue",
+      "description": "Symptom: Fatigue",
+      "severity_indicators": [],
+      "id": "Symptom:Fatigue"
+    },
+    {
+      "label": "Symptom",
+      "name": "Weight Gain",
+      "description": "Symptom: Weight Gain",
+      "severity_indicators": [],
+      "id": "Symptom:Weight Gain"
+    },
+    {
+      "label": "Symptom",
+      "name": "Fever",
+      "description": "Symptom: Fever",
+      "severity_indicators": [],
+      "id": "Symptom:Fever"
+    },
+    {
+      "label": "Symptom",
+      "name": "Cough",
+      "description": "Symptom: Cough",
+      "severity_indicators": [],
+      "id": "Symptom:Cough"
+    },
+    {
+      "label": "Herb",
+      "name": "Manjistha",
+      "common_name": "",
+      "hindi_name": "",
+      "rasa": "",
+      "guna": "",
+      "vipaka": "",
+      "veerya": "",
+      "description": "Herb: Manjistha",
+      "id": "Herb:Manjistha"
+    },
+    {
+      "label": "Herb",
+      "name": "Trikatu",
+      "common_name": "",
+      "hindi_name": "",
+      "rasa": "",
+      "guna": "",
+      "vipaka": "",
+      "veerya": "",
+      "description": "Herb: Trikatu",
+      "id": "Herb:Trikatu"
+    },
+    {
+      "label": "Herb",
+      "name": "Licorice",
+      "common_name": "",
+      "hindi_name": "",
+      "rasa": "",
+      "guna": "",
+      "vipaka": "",
+      "veerya": "",
+      "description": "Herb: Licorice",
+      "id": "Herb:Licorice"
+    },
+    {
+      "label": "Herb",
+      "name": "Amla",
+      "common_name": "",
+      "hindi_name": "",
+      "rasa": "",
+      "guna": "",
+      "vipaka": "",
+      "veerya": "",
+      "description": "Herb: Amla",
+      "id": "Herb:Amla"
+    },
+    {
+      "label": "Herb",
+      "name": "Cinnamon",
+      "common_name": "",
+      "hindi_name": "",
+      "rasa": "",
+      "guna": "",
+      "vipaka": "",
+      "veerya": "",
+      "description": "Herb: Cinnamon",
+      "id": "Herb:Cinnamon"
+    },
+    {
+      "label": "Herb",
+      "name": "Gokshura",
+      "common_name": "",
+      "hindi_name": "",
+      "rasa": "",
+      "guna": "",
+      "vipaka": "",
+      "veerya": "",
+      "description": "Herb: Gokshura",
+      "id": "Herb:Gokshura"
+    },
+    {
+      "label": "Herb",
+      "name": "Punarnava",
+      "common_name": "",
+      "hindi_name": "",
+      "rasa": "",
+      "guna": "",
+      "vipaka": "",
+      "veerya": "",
+      "description": "Herb: Punarnava",
+      "id": "Herb:Punarnava"
+    },
+    {
+      "label": "Herb",
+      "name": "Varuna",
+      "common_name": "",
+      "hindi_name": "",
+      "rasa": "",
+      "guna": "",
+      "vipaka": "",
+      "veerya": "",
+      "description": "Herb: Varuna",
+      "id": "Herb:Varuna"
+    },
+    {
+      "label": "Herb",
+      "name": "Fenugreek",
+      "common_name": "",
+      "hindi_name": "",
+      "rasa": "",
+      "guna": "",
+      "vipaka": "",
+      "veerya": "",
+      "description": "Herb: Fenugreek",
+      "id": "Herb:Fenugreek"
+    },
+    {
+      "label": "Herb",
+      "name": "Moringa",
+      "common_name": "",
+      "hindi_name": "",
+      "rasa": "",
+      "guna": "",
+      "vipaka": "",
+      "veerya": "",
+      "description": "Herb: Moringa",
+      "id": "Herb:Moringa"
+    },
+    {
+      "label": "Condition",
+      "name": "Low Blood Sugar",
+      "description": "Condition: Low Blood Sugar",
+      "risk_level": "medium",
+      "id": "Condition:Low Blood Sugar"
+    },
+    {
+      "label": "Condition",
+      "name": "Acid Reflux",
+      "description": "Condition: Acid Reflux",
+      "risk_level": "medium",
+      "id": "Condition:Acid Reflux"
+    },
+    {
+      "label": "Condition",
+      "name": "Ulcers",
+      "description": "Condition: Ulcers",
+      "risk_level": "medium",
+      "id": "Condition:Ulcers"
+    }
+  ],
+  "edges": [
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Vata",
+      "target": "Herb:Ashwagandha"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Vata",
+      "target": "Herb:Shatavari"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Vata",
+      "target": "Herb:Ginger"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Vata",
+      "target": "Herb:Guduchi"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Vata",
+      "target": "Herb:Brahmi"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Vata",
+      "target": "Herb:Gokshura"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Pitta",
+      "target": "Herb:Brahmi"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Pitta",
+      "target": "Herb:Amalaki"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Pitta",
+      "target": "Herb:Neem"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Pitta",
+      "target": "Herb:Shatavari"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Pitta",
+      "target": "Herb:Manjistha"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Pitta",
+      "target": "Herb:Licorice"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Pitta",
+      "target": "Herb:Amla"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Kapha",
+      "target": "Herb:Triphala"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Kapha",
+      "target": "Herb:Turmeric"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Kapha",
+      "target": "Herb:Tulsi"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Kapha",
+      "target": "Herb:Ginger"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Kapha",
+      "target": "Herb:Trikatu"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Kapha",
+      "target": "Herb:Cinnamon"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Kapha",
+      "target": "Herb:Gokshura"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Kapha",
+      "target": "Herb:Punarnava"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Kapha",
+      "target": "Herb:Varuna"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Kapha",
+      "target": "Herb:Fenugreek"
+    },
+    {
+      "relationship": "PACIFIED_BY",
+      "source": "Dosha:Kapha",
+      "target": "Herb:Moringa"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Ashwagandha",
+      "target": "Condition:Pregnancy"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Ashwagandha",
+      "target": "Condition:Thyroid disorder"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Ashwagandha",
+      "target": "Condition:Autoimmune condition"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Ashwagandha",
+      "target": "Source:Charaka Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Ashwagandha",
+      "target": "Source:Sushruta Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Ashwagandha",
+      "target": "Source:Ashtanga Hridayam"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Ashwagandha",
+      "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Brahmi",
+      "target": "Condition:Pregnancy"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Brahmi",
+      "target": "Condition:Low blood pressure"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Brahmi",
+      "target": "Source:Charaka Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Brahmi",
+      "target": "Source:Sushruta Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Brahmi",
+      "target": "Source:Ashtanga Hridayam"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Brahmi",
+      "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Triphala",
+      "target": "Condition:Pregnancy"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Triphala",
+      "target": "Condition:Diabetes (on medication)"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Triphala",
+      "target": "Source:Charaka Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Triphala",
+      "target": "Source:Sushruta Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Triphala",
+      "target": "Source:Ashtanga Hridayam"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Triphala",
+      "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Turmeric",
+      "target": "Condition:Gallstones"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Turmeric",
+      "target": "Condition:Bleeding disorder"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Turmeric",
+      "target": "Condition:Surgery (recent)"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Turmeric",
+      "target": "Source:Charaka Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Turmeric",
+      "target": "Source:Sushruta Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Turmeric",
+      "target": "Source:Ashtanga Hridayam"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Turmeric",
+      "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Neem",
+      "target": "Condition:Pregnancy"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Neem",
+      "target": "Condition:Diabetes (on medication)"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Neem",
+      "target": "Condition:Autoimmune condition"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Neem",
+      "target": "Source:Charaka Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Neem",
+      "target": "Source:Sushruta Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Neem",
+      "target": "Source:Ashtanga Hridayam"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Neem",
+      "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Neem",
+      "target": "Condition:Low Blood Sugar"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Tulsi",
+      "target": "Condition:Pregnancy"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Tulsi",
+      "target": "Condition:Bleeding disorder"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Tulsi",
+      "target": "Condition:Surgery (recent)"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Tulsi",
+      "target": "Source:Charaka Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Tulsi",
+      "target": "Source:Sushruta Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Tulsi",
+      "target": "Source:Ashtanga Hridayam"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Tulsi",
+      "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Shatavari",
+      "target": "Condition:Kidney disease"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Shatavari",
+      "target": "Condition:Pregnancy"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Shatavari",
+      "target": "Source:Charaka Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Shatavari",
+      "target": "Source:Sushruta Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Shatavari",
+      "target": "Source:Ashtanga Hridayam"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Shatavari",
+      "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Guduchi",
+      "target": "Condition:Autoimmune condition"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Guduchi",
+      "target": "Condition:Diabetes (on medication)"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Guduchi",
+      "target": "Condition:Surgery (recent)"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Guduchi",
+      "target": "Source:Charaka Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Guduchi",
+      "target": "Source:Sushruta Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Guduchi",
+      "target": "Source:Ashtanga Hridayam"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Guduchi",
+      "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Amalaki",
+      "target": "Condition:Diabetes (on medication)"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Amalaki",
+      "target": "Source:Charaka Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Amalaki",
+      "target": "Source:Sushruta Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Amalaki",
+      "target": "Source:Ashtanga Hridayam"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Amalaki",
+      "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Ginger",
+      "target": "Condition:Gallstones"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Ginger",
+      "target": "Condition:Bleeding disorder"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Ginger",
+      "target": "Source:Charaka Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Ginger",
+      "target": "Source:Sushruta Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Ginger",
+      "target": "Source:Ashtanga Hridayam"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Ginger",
+      "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Anxiety",
+      "target": "Dosha:Vata"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Insomnia",
+      "target": "Dosha:Vata"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Dry skin",
+      "target": "Dosha:Vata"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Constipation",
+      "target": "Dosha:Vata"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Joint pain",
+      "target": "Dosha:Vata"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Acidity",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Skin rashes",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Excessive heat",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Anger",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Inflammation",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Lethargy",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Weight gain",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Congestion",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Excessive mucus",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Sluggish digestion",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Kidney Stones",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Kidney Stones",
+      "target": "Dosha:Vata"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Urinary Pain",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Urinary Issues",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Burning Urination",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Acne",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Eczema",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Psoriasis",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Hair Loss",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Dandruff",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Bloating",
+      "target": "Dosha:Vata"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Gas",
+      "target": "Dosha:Vata"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Acid Reflux",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Heartburn",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Poor Appetite",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Poor Memory",
+      "target": "Dosha:Vata"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Brain Fog",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Depression",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Mood Swings",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Joint Pain",
+      "target": "Dosha:Vata"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Arthritis",
+      "target": "Dosha:Vata"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Fatigue",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Weight Gain",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Fever",
+      "target": "Dosha:Pitta"
+    },
+    {
+      "relationship": "INDICATES",
+      "source": "Symptom:Cough",
+      "target": "Dosha:Kapha"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Manjistha",
+      "target": "Source:Sushruta Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Trikatu",
+      "target": "Source:Ashtanga Hridayam"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Trikatu",
+      "target": "Condition:Acid Reflux"
+    },
+    {
+      "relationship": "CONTRAINDICATED_FOR",
+      "source": "Herb:Trikatu",
+      "target": "Condition:Ulcers"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Licorice",
+      "target": "Source:Sushruta Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Amla",
+      "target": "Source:Charaka Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Amla",
+      "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Cinnamon",
+      "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Gokshura",
+      "target": "Source:Charaka Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Punarnava",
+      "target": "Source:Sushruta Samhita"
+    }
+  ]
+}

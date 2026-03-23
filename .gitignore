@@ -1,0 +1,8 @@
+frontend/node_modules/
+backend/.env
+backend/data/faiss_index/
+frontend/dist/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
