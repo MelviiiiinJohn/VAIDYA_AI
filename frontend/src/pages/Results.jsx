@@ -50,63 +50,6 @@ export default function Results() {
     );
   }
 
-  const {
-    symptoms_extracted = [],
-    dosha_imbalance = 'None detected',
-    severity_level = 'None detected',
-    confidence = 'None detected',
-    retrieval_source = 'None detected',
-    groq_reasoning,
-    recommendations,
-    citations,
-    safety_note,
-    graph_path
-  } = result;
-
-  const RenderGraphPath = () => {
-    if (!graph_path || !Array.isArray(graph_path) || graph_path.length === 0) return null;
-    
-    // Extract unique nodes with robust parsing
-    const extractLabel = (n) => {
-      const match = n.match(/\(([^)]+)\)/);
-      return match ? match[1] : n;
-    };
-
-    const symptoms = [...new Set(graph_path.filter(n => n.includes('Symptom(')).map(extractLabel))];
-    const doshas = [...new Set(graph_path.filter(n => n.includes('Dosha(')).map(extractLabel))];
-    const herbs = [...new Set(graph_path.filter(n => n.includes('Herb(')).map(extractLabel))];
-
-    const Node = ({ type, items, color }) => (
-      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.75rem' }}>
-        <div style={{ fontSize: '0.7rem', fontWeight: 800, color: '#6B705C', textTransform: 'uppercase' }}>{type}</div>
-        <div style={{ 
-          padding: '1rem 1.5rem', 
-          background: color, 
-          color: 'white', 
-          borderRadius: '1.25rem', 
-          fontWeight: 700,
-          boxShadow: '0 8px 15px rgba(0,0,0,0.1)',
-          textAlign: 'center',
-          minWidth: '100px'
-        }}>
-          {items.length > 0 ? items.join(', ') : 'None'}
-        </div>
-      </div>
-    );
-
-    return (
-      <ResultCard title="Knowledge Graph Path" icon="🕸️">
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '1rem 0' }}>
-          <Node type="Symptoms" items={symptoms} color="#f87171" />
-          <div style={{ fontSize: '1.5rem', color: '#E5E5E0' }}>→</div>
-          <Node type="Dosha" items={doshas} color="#a855f7" />
-          <div style={{ fontSize: '1.5rem', color: '#E5E5E0' }}>→</div>
-          <Node type="Herbs" items={herbs} color="#22c55e" />
-        </div>
-      </ResultCard>
-    );
-  };
-
   return (
     <div style={{ maxWidth: '1000px', margin: '2rem auto', paddingBottom: '6rem' }}>
       <div style={{ marginBottom: '4rem', textAlign: 'center' }}>
@@ -120,8 +63,8 @@ export default function Results() {
             <div>
               <div style={{ fontSize: '0.85rem', color: '#6B705C', marginBottom: '0.4rem' }}>Extracted Symptoms</div>
               <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
-                {symptoms_extracted.length > 0 
-                  ? symptoms_extracted.map(s => <Badge key={s}>{s}</Badge>)
+                {result?.symptoms_extracted?.length > 0
+                  ? result.symptoms_extracted.map((s, i) => <Badge key={i}>{String(s)}</Badge>)
                   : <span style={{ color: '#9CA3AF', fontSize: '0.9rem' }}>None detected</span>
                 }
               </div>
@@ -130,22 +73,30 @@ export default function Results() {
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
               <div>
                 <div style={{ fontSize: '0.85rem', color: '#6B705C', marginBottom: '0.4rem' }}>Primary Imbalance</div>
-                <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#1B4332' }}>{dosha_imbalance}</div>
+                <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#1B4332' }}>
+                  {String(result?.dosha_imbalance || 'None detected')}
+                </div>
               </div>
               <div>
                 <div style={{ fontSize: '0.85rem', color: '#6B705C', marginBottom: '0.4rem' }}>Severity Level</div>
-                <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#1B4332' }}>{severity_level}</div>
+                <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#1B4332' }}>
+                  {String(result?.severity_level || 'None detected')}
+                </div>
               </div>
             </div>
 
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem' }}>
               <div>
                 <div style={{ fontSize: '0.85rem', color: '#6B705C', marginBottom: '0.4rem' }}>Confidence</div>
-                <div style={{ fontSize: '1.1rem', fontWeight: 700, color: '#1B4332' }}>{confidence}</div>
+                <div style={{ fontSize: '1.1rem', fontWeight: 700, color: '#1B4332' }}>
+                  {String(result?.confidence || 'N/A')}
+                </div>
               </div>
               <div>
                 <div style={{ fontSize: '0.85rem', color: '#6B705C', marginBottom: '0.4rem' }}>Source</div>
-                <div style={{ fontSize: '0.9rem', fontWeight: 600, color: '#1B4332' }}>{retrieval_source}</div>
+                <div style={{ fontSize: '0.9rem', fontWeight: 600, color: '#1B4332' }}>
+                  {String(result?.retrieval_source || 'N/A')}
+                </div>
               </div>
             </div>
           </div>
@@ -153,70 +104,210 @@ export default function Results() {
 
         <ResultCard title="Reasoning" icon="🧠">
           <p style={{ margin: 0, lineHeight: 1.6, color: '#1B4332', fontSize: '1.05rem', fontStyle: 'italic' }}>
-            {groq_reasoning ? `"${groq_reasoning}"` : "No reasoning available."}
+            {result?.groq_reasoning ? `"${String(result.groq_reasoning)}"` : "No reasoning available."}
           </p>
         </ResultCard>
       </div>
 
-      <RenderGraphPath />
+      {(result?.symptoms_extracted?.length > 0 || result?.dosha_imbalance || result?.recommendations?.length > 0) && (
+        <ResultCard title="Knowledge Graph Path" icon="🕸️">
+          <div style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            gap: '1.25rem',
+            flexWrap: 'wrap',
+            padding: '1rem 0'
+          }}>
+            <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem' }}>
+              <div style={{ fontSize: '0.7rem', fontWeight: 800, color: '#6B705C', textTransform: 'uppercase' }}>Symptoms</div>
+              <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', justifyContent: 'center' }}>
+                {result?.symptoms_extracted?.length > 0
+                  ? result.symptoms_extracted.map((s, i) => (
+                      <span key={i} style={{
+                        padding: '0.6rem 1.25rem',
+                        borderRadius: '999px',
+                        background: '#FEE2E2',
+                        color: '#DC2626',
+                        fontWeight: 700,
+                        fontSize: '0.9rem'
+                      }}>
+                        {String(s)}
+                      </span>
+                    ))
+                  : <span style={{ padding: '0.6rem 1.25rem', borderRadius: '999px', background: '#FEE2E2', color: '#DC2626', fontWeight: 700, fontSize: '0.9rem' }}>None</span>
+                }
+              </div>
+            </div>
+
+            <span style={{ fontSize: '1.5rem', color: '#D1D5DB' }}>→</span>
+
+            <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem' }}>
+              <div style={{ fontSize: '0.7rem', fontWeight: 800, color: '#6B705C', textTransform: 'uppercase' }}>Dosha</div>
+              <span style={{
+                padding: '0.6rem 1.25rem',
+                borderRadius: '999px',
+                background: String(result?.dosha_imbalance || '').toLowerCase().includes('vata') ? '#F3E8FF'
+                  : String(result?.dosha_imbalance || '').toLowerCase().includes('pitta') ? '#FFF7ED'
+                  : String(result?.dosha_imbalance || '').toLowerCase().includes('kapha') ? '#ECFDF5'
+                  : '#F5F0E8',
+                color: String(result?.dosha_imbalance || '').toLowerCase().includes('vata') ? '#7C3AED'
+                  : String(result?.dosha_imbalance || '').toLowerCase().includes('pitta') ? '#EA580C'
+                  : String(result?.dosha_imbalance || '').toLowerCase().includes('kapha') ? '#16A34A'
+                  : '#1B4332',
+                fontWeight: 700,
+                fontSize: '0.9rem'
+              }}>
+                {String(result?.dosha_imbalance || 'Unknown')}
+              </span>
+            </div>
+
+            <span style={{ fontSize: '1.5rem', color: '#D1D5DB' }}>→</span>
+
+            <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem' }}>
+              <div style={{ fontSize: '0.7rem', fontWeight: 800, color: '#6B705C', textTransform: 'uppercase' }}>Herbs</div>
+              <span style={{
+                padding: '0.6rem 1.25rem',
+                borderRadius: '999px',
+                background: '#ECFDF5',
+                color: '#16A34A',
+                fontWeight: 700,
+                fontSize: '0.9rem'
+              }}>
+                {result?.recommendations?.length > 0
+                  ? result.recommendations.slice(0, 3).map(h => String(h?.name || '')).filter(Boolean).join(', ')
+                  : 'None'}
+              </span>
+            </div>
+          </div>
+        </ResultCard>
+      )}
 
       <ResultCard title="Herbal Recommendations" icon="🌿">
+        <div style={{ fontSize: '0.85rem', color: '#6B705C', marginBottom: '1.25rem', fontWeight: 600 }}>
+          Powered by Knowledge Graph & AI
+        </div>
         <div style={{ display: 'grid', gap: '1.5rem' }}>
-          {recommendations?.map((herb) => (
-            <div key={herb.name} style={{ 
-              padding: '1.5rem', 
-              background: '#F9FAF6', 
-              borderRadius: '1.5rem', 
-              display: 'flex', 
-              justifyContent: 'space-between', 
-              alignItems: 'center',
-              border: '1px solid #E9EFED' 
-            }}>
-              <div>
-                <h4 style={{ margin: '0 0 0.5rem 0', fontSize: '1.2rem', fontWeight: 800, color: '#1B4332' }}>{herb.name}</h4>
-                <Badge bg="#F5F0E8" color="#D4A017">{herb.source}</Badge>
-              </div>
-              <div style={{ textAlign: 'right' }}>
-                <div style={{ fontSize: '0.85rem', color: '#6B705C', marginBottom: '0.4rem' }}>Relevance Score</div>
-                <div style={{ width: '150px', height: '8px', background: '#E5E5E0', borderRadius: '4px', overflow: 'hidden' }}>
-                  <div style={{ width: `${herb.score * 100}%`, height: '100%', background: '#1B4332' }}></div>
+          {result?.recommendations?.length > 0
+            ? result.recommendations.map((herb, i) => {
+                const src = String(herb?.source || '').toLowerCase();
+                const sourceLabel = src === 'graph' ? '📍 Knowledge Graph'
+                  : src === 'both' ? '🔮 Hybrid AI + Graph'
+                  : src === 'semantic' ? '🧠 Semantic AI'
+                  : String(herb?.source || 'N/A');
+                const sourceBg = src === 'graph' ? '#ECFDF5'
+                  : src === 'both' ? '#F3E8FF'
+                  : src === 'semantic' ? '#EFF6FF'
+                  : '#F5F0E8';
+                const sourceColor = src === 'graph' ? '#16A34A'
+                  : src === 'both' ? '#7C3AED'
+                  : src === 'semantic' ? '#2563EB'
+                  : '#D4A017';
+
+                return (
+                  <div key={i} style={{
+                    padding: '1.5rem',
+                    background: '#F9FAF6',
+                    borderRadius: '1.5rem',
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                    border: '1px solid #E9EFED'
+                  }}>
+                    <div>
+                      <h4 style={{ margin: '0 0 0.5rem 0', fontSize: '1.2rem', fontWeight: 800, color: '#1B4332' }}>
+                        {String(herb?.name || 'Unknown')}
+                      </h4>
+                      <Badge bg={sourceBg} color={sourceColor}>{sourceLabel}</Badge>
+                    </div>
+                    <div style={{ textAlign: 'right' }}>
+                      <div style={{ fontSize: '0.85rem', color: '#6B705C', marginBottom: '0.4rem' }}>
+                        Relevance Score <strong style={{ color: '#1B4332' }}>{((herb?.score || 0) * 100).toFixed(0)}%</strong>
+                      </div>
+                      <div style={{ width: '150px', height: '8px', background: '#E5E5E0', borderRadius: '4px', overflow: 'hidden' }}>
+                        <div style={{ width: `${(herb?.score || 0) * 100}%`, height: '100%', background: '#1B4332' }}></div>
+                      </div>
+                    </div>
+                  </div>
+                );
+              })
+            : <span style={{ color: '#9CA3AF', fontSize: '0.9rem' }}>No recommendations available.</span>
+          }
+        </div>
+      </ResultCard>
+
+      {result?.safety_note && (
+        <div style={{
+          padding: '2.5rem',
+          background: '#FFF7ED',
+          border: '2px solid #FED7AA',
+          borderRadius: '2rem',
+          display: 'flex',
+          gap: '1.5rem',
+          alignItems: 'flex-start'
+        }}>
+          <span style={{ fontSize: '2rem' }}>⚠️</span>
+          <div>
+            <h4 style={{ margin: '0 0 0.5rem 0', color: '#9A3412', fontWeight: 800 }}>Safety Note</h4>
+            <p style={{ margin: 0, color: '#C2410C', fontWeight: 500, lineHeight: 1.6 }}>{String(result.safety_note)}</p>
+          </div>
+        </div>
+      )}
+
+      {result?.citations?.length > 0 && (
+        <ResultCard title="Classical Citations" icon="📜">
+          <div style={{ display: 'grid', gap: '1.5rem' }}>
+            {result.citations.map((c, i) => (
+              <div key={i} style={{
+                borderBottom: i < result.citations.length - 1 ? '1px solid #F0F0EE' : 'none',
+                paddingBottom: '1.5rem'
+              }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.75rem', alignItems: 'center' }}>
+                  <h5 style={{ margin: 0, fontSize: '1.1rem', fontWeight: 700, color: '#1B4332' }}>
+                    {String(c?.title || 'Untitled')}
+                  </h5>
+                  <Badge
+                    bg={String(c?.source_type || '').toLowerCase() === 'modern' ? '#EFF6FF' : '#F1F7F4'}
+                    color={String(c?.source_type || '').toLowerCase() === 'modern' ? '#2563EB' : '#1B4332'}
+                  >
+                    {String(c?.source_type || 'classical')}
+                  </Badge>
                 </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </ResultCard>
 
-      <ResultCard title="Classical Citations" icon="📜">
-        <div style={{ display: 'grid', gap: '1.5rem' }}>
-          {citations?.map((c, i) => (
-            <div key={i} style={{ borderBottom: i < citations.length - 1 ? '1px solid #F0F0EE' : 'none', paddingBottom: '1.5rem' }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.75rem', alignItems: 'center' }}>
-                <h5 style={{ margin: 0, fontSize: '1.1rem', fontWeight: 700, color: '#1B4332' }}>{c.title}</h5>
-                <Badge>{c.source_type}</Badge>
-              </div>
-              <p style={{ margin: '0.5rem 0', color: '#4B5563', lineHeight: 1.6 }}>{c.passage}</p>
-              {c.chapter && <div style={{ fontSize: '0.85rem', color: '#6B705C', fontWeight: 600 }}>Reference: {c.chapter}</div>}
-            </div>
-          ))}
-        </div>
-      </ResultCard>
+                {c?.passage && (
+                  <p style={{ margin: '0.5rem 0 0.75rem', color: '#4B5563', lineHeight: 1.7, fontSize: '0.95rem', fontStyle: 'italic', background: '#FAFAF8', padding: '1rem 1.25rem', borderRadius: '1rem', borderLeft: '3px solid #D4A017' }}>
+                    "{String(c.passage)}"
+                  </p>
+                )}
 
-      <div style={{ 
-        padding: '2.5rem', 
-        background: '#FFF7ED', 
-        border: '2px solid #FED7AA', 
-        borderRadius: '2rem',
-        display: 'flex',
-        gap: '1.5rem',
-        alignItems: 'flex-start'
-      }}>
-        <span style={{ fontSize: '2rem' }}>⚠️</span>
-        <div>
-          <h4 style={{ margin: '0 0 0.5rem 0', color: '#9A3412', fontWeight: 800 }}>Safety Note</h4>
-          <p style={{ margin: 0, color: '#C2410C', fontWeight: 500, lineHeight: 1.6 }}>{safety_note}</p>
-        </div>
-      </div>
+                <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap', marginTop: '0.5rem' }}>
+                  {c?.chapter && (
+                    <div style={{ fontSize: '0.85rem', color: '#6B705C' }}>
+                      <span style={{ fontWeight: 700 }}>📖 Reference:</span> {String(c.chapter)}
+                    </div>
+                  )}
+                  {c?.year && (
+                    <div style={{ fontSize: '0.85rem', color: '#6B705C' }}>
+                      <span style={{ fontWeight: 700 }}>📅 Year:</span> {String(c.year)}
+                    </div>
+                  )}
+                  {c?.doi && (
+                    <div style={{ fontSize: '0.85rem', color: '#6B705C' }}>
+                      <span style={{ fontWeight: 700 }}>🔗 DOI:</span> {String(c.doi)}
+                    </div>
+                  )}
+                </div>
+
+                {!c?.passage && !c?.year && !c?.doi && c?.chapter === 'Multiple' && (
+                  <p style={{ margin: '0.5rem 0 0', color: '#9CA3AF', fontSize: '0.9rem', fontStyle: 'italic' }}>
+                    Referenced across multiple chapters for the recommended herbs.
+                  </p>
+                )}
+              </div>
+            ))}
+          </div>
+        </ResultCard>
+      )}
     </div>
   );
 }

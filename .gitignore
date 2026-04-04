@@ -1,8 +1,35 @@
-frontend/node_modules/
-backend/.env
+# Node (frontend/backend)
+node_modules/
+
+# Environment variables (CRITICAL)
+.env
+.env.*
+*.env
+
+# Build folders
+dist/
+build/
+
+# Backend data (your custom)
 backend/data/faiss_index/
-frontend/dist/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Logs
+*.log
+logs/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS files
 .DS_Store
 Thumbs.db
+
+# Sensitive files
+*.pem
+*.key
+*.enc

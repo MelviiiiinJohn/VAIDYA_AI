@@ -588,6 +588,49 @@ def seed_initial_data() -> dict[str, Any]:
             if f"Condition:{c_name}" not in g:
                 add_condition(c_name, description=f"Condition: {c_name}")
             link_herb_to_contraindication(h_name, c_name)
+    # ── Modern Research Paper Sources ──────────────────────────
+    modern_research_sources = [
+        # (title, herb_to_link, chapter/study_focus, year, doi)
+        ("Ashwagandha - Arthritis Study", "Ashwagandha", "Arthritis treatment efficacy", "2015", ""),
+        ("Ashwagandha - Human Volunteers Trial", "Ashwagandha", "Safety and efficacy in human volunteers", "2012", ""),
+        ("Ashwagandha & Punarnava Synergy", "Ashwagandha", "Synergistic effects with Punarnava", "2018", ""),
+        ("Ashwagandha - Sleep Quality", "Ashwagandha", "Sleep quality improvement", "2019", "10.1371/journal.pone.0257843"),
+        ("Ashwagandha - Anxiety Reduction", "Ashwagandha", "Anxiolytic properties", "2014", ""),
+        ("Brahmi - ADHD Study", "Brahmi", "ADHD symptom management", "2014", ""),
+        ("Brahmi - Cognitive Enhancement", "Brahmi", "Cognitive function improvement", "2016", ""),
+        ("Brahmi - Memory in Boys", "Brahmi", "Memory enhancement in school-age boys", "2011", ""),
+        ("Brahmi - Memory Formation", "Brahmi", "Neural memory formation pathways", "2013", ""),
+        ("Gokshura - Basic Pharmacology", "Gokshura", "Basic pharmacological profile", "2017", ""),
+        ("Gokshura - Diuretic Properties", "Gokshura", "Diuretic and renal effects", "2015", ""),
+        ("Guduchi - Various Applications", "Guduchi", "Multiple therapeutic applications", "2019", ""),
+        ("Guduchi - Basic Pharmacology", "Guduchi", "Pharmacological review", "2017", ""),
+        ("Guduchi - COVID-19 Potential", "Guduchi", "Immunomodulation for COVID-19", "2020", ""),
+        ("Neem - Skin Conditions", "Neem", "Dermatological applications", "2015", ""),
+        ("Neem - Scalp & Skin Care", "Neem", "Scalp and skin treatment", "2018", ""),
+        ("Punarnava - Various Applications", "Punarnava", "Multiple therapeutic uses", "2016", ""),
+        ("Shatavari - General Study", "Shatavari", "Pharmacological overview", "2018", ""),
+        ("Shatavari - Reproductive Health", "Shatavari", "Female reproductive health", "2016", ""),
+        ("Shatavari - PCOS Study", "Shatavari", "PCOS management efficacy", "2019", ""),
+        ("Triphala - Gastrointestinal", "Triphala", "Gastrointestinal health", "2017", ""),
+        ("Triphala - Therapeutic Uses", "Triphala", "Comprehensive therapeutic review", "2012", ""),
+        ("Tulsi - Anticancer Properties", "Tulsi", "Anticancer potential", "2013", ""),
+        ("Tulsi - Various Applications", "Tulsi", "Multiple health benefits", "2014", ""),
+        ("Turmeric - Various Properties", "Turmeric", "Comprehensive curcumin review", "2017", ""),
+        ("Turmeric - Arthritis Treatment", "Turmeric", "Anti-arthritic efficacy", "2016", ""),
+        ("Turmeric - Anti-inflammatory", "Turmeric", "Anti-inflammatory mechanisms", "2015", ""),
+    ]
+    for title, herb, chapter, year, doi in modern_research_sources:
+        add_source(title, source_type="modern", chapter=chapter, year=year, doi=doi)
+        link_herb_to_source(herb, title)
+    # Also link Punarnava to Ashwagandha-Punarnava synergy study
+    link_herb_to_source("Punarnava", "Ashwagandha & Punarnava Synergy")
+
+    _save_graph()
+    stats = get_graph_stats()
+    logger.info(
+        "Final graph: %d nodes, %d edges (with modern sources)",
+        stats["total_nodes"], stats["total_relationships"],
+    )
 
     return {"status": "seeded", **stats}
 

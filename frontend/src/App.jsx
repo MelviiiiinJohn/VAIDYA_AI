@@ -1,10 +1,14 @@
 import React from 'react';
 import { Link, Routes, Route, useLocation } from 'react-router-dom';
+import { AuthProvider, useAuth } from './context/AuthContext';
 import Assessment from './pages/Assessment';
 import Query from './pages/Query';
 import Results from './pages/Results';
 import HerbSearch from './pages/HerbSearch';
 import DietLifestyle from './pages/DietLifestyle';
+import Login from './pages/Login';
+import History from './pages/History';
+import ProtectedRoute from './components/ProtectedRoute';
 
 const LeafIcon = () => (
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -45,7 +49,34 @@ const NavLink = ({ to, children }) => {
   );
 };
 
-export default function App() {
+const AuthButton = () => {
+  const { user, signOut } = useAuth();
+  if (user) {
+    return (
+      <button
+        onClick={signOut}
+        style={{
+          padding: '0.5rem 1.25rem',
+          borderRadius: '999px',
+          border: '2px solid #E5E5E0',
+          background: 'transparent',
+          color: '#1B4332',
+          fontSize: '0.85rem',
+          fontWeight: 600,
+          cursor: 'pointer',
+          transition: 'all 0.2s'
+        }}
+        onMouseEnter={(e) => { e.target.style.borderColor = '#DC2626'; e.target.style.color = '#DC2626'; }}
+        onMouseLeave={(e) => { e.target.style.borderColor = '#E5E5E0'; e.target.style.color = '#1B4332'; }}
+      >
+        Sign Out
+      </button>
+    );
+  }
+  return <NavLink to="/login">Login</NavLink>;
+};
+
+function AppContent() {
   return (
     <div style={{ minHeight: '100vh', backgroundColor: '#FAFAF8', color: '#1B4332' }}>
       <header
@@ -81,6 +112,8 @@ export default function App() {
             <NavLink to="/results">Results</NavLink>
             <NavLink to="/herbs">Herb Database</NavLink>
             <NavLink to="/diet">Lifestyle</NavLink>
+            <NavLink to="/history">History</NavLink>
+            <AuthButton />
           </nav>
         </div>
       </header>
@@ -94,11 +127,13 @@ export default function App() {
       >
         <Routes>
           <Route path="/" element={<Query />} />
+          <Route path="/login" element={<Login />} />
           <Route path="/assessment" element={<Assessment />} />
-          <Route path="/query" element={<Query />} />
-          <Route path="/results" element={<Results />} />
+          <Route path="/query" element={<ProtectedRoute><Query /></ProtectedRoute>} />
+          <Route path="/results" element={<ProtectedRoute><Results /></ProtectedRoute>} />
           <Route path="/herbs" element={<HerbSearch />} />
           <Route path="/diet" element={<DietLifestyle />} />
+          <Route path="/history" element={<ProtectedRoute><History /></ProtectedRoute>} />
         </Routes>
       </main>
       
@@ -106,6 +141,14 @@ export default function App() {
         <p>&copy; 2026 Vaidya AI. Grounded in Classical Ayurveda.</p>
       </footer>
     </div>
+  );
+}
+
+export default function App() {
+  return (
+    <AuthProvider>
+      <AppContent />
+    </AuthProvider>
   );
 }
 

@@ -831,6 +831,249 @@
       "description": "Condition: Ulcers",
       "risk_level": "medium",
       "id": "Condition:Ulcers"
+    },
+    {
+      "label": "Source",
+      "name": "Ashwagandha - Arthritis Study",
+      "source_type": "modern",
+      "chapter": "Arthritis treatment efficacy",
+      "year": "2015",
+      "doi": "",
+      "id": "Source:Ashwagandha - Arthritis Study"
+    },
+    {
+      "label": "Source",
+      "name": "Ashwagandha - Human Volunteers Trial",
+      "source_type": "modern",
+      "chapter": "Safety and efficacy in human volunteers",
+      "year": "2012",
+      "doi": "",
+      "id": "Source:Ashwagandha - Human Volunteers Trial"
+    },
+    {
+      "label": "Source",
+      "name": "Ashwagandha & Punarnava Synergy",
+      "source_type": "modern",
+      "chapter": "Synergistic effects with Punarnava",
+      "year": "2018",
+      "doi": "",
+      "id": "Source:Ashwagandha & Punarnava Synergy"
+    },
+    {
+      "label": "Source",
+      "name": "Ashwagandha - Sleep Quality",
+      "source_type": "modern",
+      "chapter": "Sleep quality improvement",
+      "year": "2019",
+      "doi": "10.1371/journal.pone.0257843",
+      "id": "Source:Ashwagandha - Sleep Quality"
+    },
+    {
+      "label": "Source",
+      "name": "Ashwagandha - Anxiety Reduction",
+      "source_type": "modern",
+      "chapter": "Anxiolytic properties",
+      "year": "2014",
+      "doi": "",
+      "id": "Source:Ashwagandha - Anxiety Reduction"
+    },
+    {
+      "label": "Source",
+      "name": "Brahmi - ADHD Study",
+      "source_type": "modern",
+      "chapter": "ADHD symptom management",
+      "year": "2014",
+      "doi": "",
+      "id": "Source:Brahmi - ADHD Study"
+    },
+    {
+      "label": "Source",
+      "name": "Brahmi - Cognitive Enhancement",
+      "source_type": "modern",
+      "chapter": "Cognitive function improvement",
+      "year": "2016",
+      "doi": "",
+      "id": "Source:Brahmi - Cognitive Enhancement"
+    },
+    {
+      "label": "Source",
+      "name": "Brahmi - Memory in Boys",
+      "source_type": "modern",
+      "chapter": "Memory enhancement in school-age boys",
+      "year": "2011",
+      "doi": "",
+      "id": "Source:Brahmi - Memory in Boys"
+    },
+    {
+      "label": "Source",
+      "name": "Brahmi - Memory Formation",
+      "source_type": "modern",
+      "chapter": "Neural memory formation pathways",
+      "year": "2013",
+      "doi": "",
+      "id": "Source:Brahmi - Memory Formation"
+    },
+    {
+      "label": "Source",
+      "name": "Gokshura - Basic Pharmacology",
+      "source_type": "modern",
+      "chapter": "Basic pharmacological profile",
+      "year": "2017",
+      "doi": "",
+      "id": "Source:Gokshura - Basic Pharmacology"
+    },
+    {
+      "label": "Source",
+      "name": "Gokshura - Diuretic Properties",
+      "source_type": "modern",
+      "chapter": "Diuretic and renal effects",
+      "year": "2015",
+      "doi": "",
+      "id": "Source:Gokshura - Diuretic Properties"
+    },
+    {
+      "label": "Source",
+      "name": "Guduchi - Various Applications",
+      "source_type": "modern",
+      "chapter": "Multiple therapeutic applications",
+      "year": "2019",
+      "doi": "",
+      "id": "Source:Guduchi - Various Applications"
+    },
+    {
+      "label": "Source",
+      "name": "Guduchi - Basic Pharmacology",
+      "source_type": "modern",
+      "chapter": "Pharmacological review",
+      "year": "2017",
+      "doi": "",
+      "id": "Source:Guduchi - Basic Pharmacology"
+    },
+    {
+      "label": "Source",
+      "name": "Guduchi - COVID-19 Potential",
+      "source_type": "modern",
+      "chapter": "Immunomodulation for COVID-19",
+      "year": "2020",
+      "doi": "",
+      "id": "Source:Guduchi - COVID-19 Potential"
+    },
+    {
+      "label": "Source",
+      "name": "Neem - Skin Conditions",
+      "source_type": "modern",
+      "chapter": "Dermatological applications",
+      "year": "2015",
+      "doi": "",
+      "id": "Source:Neem - Skin Conditions"
+    },
+    {
+      "label": "Source",
+      "name": "Neem - Scalp & Skin Care",
+      "source_type": "modern",
+      "chapter": "Scalp and skin treatment",
+      "year": "2018",
+      "doi": "",
+      "id": "Source:Neem - Scalp & Skin Care"
+    },
+    {
+      "label": "Source",
+      "name": "Punarnava - Various Applications",
+      "source_type": "modern",
+      "chapter": "Multiple therapeutic uses",
+      "year": "2016",
+      "doi": "",
+      "id": "Source:Punarnava - Various Applications"
+    },
+    {
+      "label": "Source",
+      "name": "Shatavari - General Study",
+      "source_type": "modern",
+      "chapter": "Pharmacological overview",
+      "year": "2018",
+      "doi": "",
+      "id": "Source:Shatavari - General Study"
+    },
+    {
+      "label": "Source",
+      "name": "Shatavari - Reproductive Health",
+      "source_type": "modern",
+      "chapter": "Female reproductive health",
+      "year": "2016",
+      "doi": "",
+      "id": "Source:Shatavari - Reproductive Health"
+    },
+    {
+      "label": "Source",
+      "name": "Shatavari - PCOS Study",
+      "source_type": "modern",
+      "chapter": "PCOS management efficacy",
+      "year": "2019",
+      "doi": "",
+      "id": "Source:Shatavari - PCOS Study"
+    },
+    {
+      "label": "Source",
+      "name": "Triphala - Gastrointestinal",
+      "source_type": "modern",
+      "chapter": "Gastrointestinal health",
+      "year": "2017",
+      "doi": "",
+      "id": "Source:Triphala - Gastrointestinal"
+    },
+    {
+      "label": "Source",
+      "name": "Triphala - Therapeutic Uses",
+      "source_type": "modern",
+      "chapter": "Comprehensive therapeutic review",
+      "year": "2012",
+      "doi": "",
+      "id": "Source:Triphala - Therapeutic Uses"
+    },
+    {
+      "label": "Source",
+      "name": "Tulsi - Anticancer Properties",
+      "source_type": "modern",
+      "chapter": "Anticancer potential",
+      "year": "2013",
+      "doi": "",
+      "id": "Source:Tulsi - Anticancer Properties"
+    },
+    {
+      "label": "Source",
+      "name": "Tulsi - Various Applications",
+      "source_type": "modern",
+      "chapter": "Multiple health benefits",
+      "year": "2014",
+      "doi": "",
+      "id": "Source:Tulsi - Various Applications"
+    },
+    {
+      "label": "Source",
+      "name": "Turmeric - Various Properties",
+      "source_type": "modern",
+      "chapter": "Comprehensive curcumin review",
+      "year": "2017",
+      "doi": "",
+      "id": "Source:Turmeric - Various Properties"
+    },
+    {
+      "label": "Source",
+      "name": "Turmeric - Arthritis Treatment",
+      "source_type": "modern",
+      "chapter": "Anti-arthritic efficacy",
+      "year": "2016",
+      "doi": "",
+      "id": "Source:Turmeric - Arthritis Treatment"
+    },
+    {
+      "label": "Source",
+      "name": "Turmeric - Anti-inflammatory",
+      "source_type": "modern",
+      "chapter": "Anti-inflammatory mechanisms",
+      "year": "2015",
+      "doi": "",
+      "id": "Source:Turmeric - Anti-inflammatory"
     }
   ],
   "edges": [
@@ -990,6 +1233,31 @@
       "target": "Source:Bhavaprakasha Nighantu"
     },
     {
+      "relationship": "CITED_IN",
+      "source": "Herb:Ashwagandha",
+      "target": "Source:Ashwagandha - Arthritis Study"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Ashwagandha",
+      "target": "Source:Ashwagandha - Human Volunteers Trial"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Ashwagandha",
+      "target": "Source:Ashwagandha & Punarnava Synergy"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Ashwagandha",
+      "target": "Source:Ashwagandha - Sleep Quality"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Ashwagandha",
+      "target": "Source:Ashwagandha - Anxiety Reduction"
+    },
+    {
       "relationship": "CONTRAINDICATED_FOR",
       "source": "Herb:Brahmi",
       "target": "Condition:Pregnancy"
@@ -1020,6 +1288,26 @@
       "target": "Source:Bhavaprakasha Nighantu"
     },
     {
+      "relationship": "CITED_IN",
+      "source": "Herb:Brahmi",
+      "target": "Source:Brahmi - ADHD Study"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Brahmi",
+      "target": "Source:Brahmi - Cognitive Enhancement"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Brahmi",
+      "target": "Source:Brahmi - Memory in Boys"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Brahmi",
+      "target": "Source:Brahmi - Memory Formation"
+    },
+    {
       "relationship": "CONTRAINDICATED_FOR",
       "source": "Herb:Triphala",
       "target": "Condition:Pregnancy"
@@ -1048,6 +1336,16 @@
       "relationship": "CITED_IN",
       "source": "Herb:Triphala",
       "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Triphala",
+      "target": "Source:Triphala - Gastrointestinal"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Triphala",
+      "target": "Source:Triphala - Therapeutic Uses"
     },
     {
       "relationship": "CONTRAINDICATED_FOR",
@@ -1083,6 +1381,21 @@
       "relationship": "CITED_IN",
       "source": "Herb:Turmeric",
       "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Turmeric",
+      "target": "Source:Turmeric - Various Properties"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Turmeric",
+      "target": "Source:Turmeric - Arthritis Treatment"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Turmeric",
+      "target": "Source:Turmeric - Anti-inflammatory"
     },
     {
       "relationship": "CONTRAINDICATED_FOR",
@@ -1125,6 +1438,16 @@
       "target": "Condition:Low Blood Sugar"
     },
     {
+      "relationship": "CITED_IN",
+      "source": "Herb:Neem",
+      "target": "Source:Neem - Skin Conditions"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Neem",
+      "target": "Source:Neem - Scalp & Skin Care"
+    },
+    {
       "relationship": "CONTRAINDICATED_FOR",
       "source": "Herb:Tulsi",
       "target": "Condition:Pregnancy"
@@ -1160,6 +1483,16 @@
       "target": "Source:Bhavaprakasha Nighantu"
     },
     {
+      "relationship": "CITED_IN",
+      "source": "Herb:Tulsi",
+      "target": "Source:Tulsi - Anticancer Properties"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Tulsi",
+      "target": "Source:Tulsi - Various Applications"
+    },
+    {
       "relationship": "CONTRAINDICATED_FOR",
       "source": "Herb:Shatavari",
       "target": "Condition:Kidney disease"
@@ -1188,6 +1521,21 @@
       "relationship": "CITED_IN",
       "source": "Herb:Shatavari",
       "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Shatavari",
+      "target": "Source:Shatavari - General Study"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Shatavari",
+      "target": "Source:Shatavari - Reproductive Health"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Shatavari",
+      "target": "Source:Shatavari - PCOS Study"
     },
     {
       "relationship": "CONTRAINDICATED_FOR",
@@ -1223,6 +1571,21 @@
       "relationship": "CITED_IN",
       "source": "Herb:Guduchi",
       "target": "Source:Bhavaprakasha Nighantu"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Guduchi",
+      "target": "Source:Guduchi - Various Applications"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Guduchi",
+      "target": "Source:Guduchi - Basic Pharmacology"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Guduchi",
+      "target": "Source:Guduchi - COVID-19 Potential"
     },
     {
       "relationship": "CONTRAINDICATED_FOR",
@@ -1526,8 +1889,28 @@
     },
     {
       "relationship": "CITED_IN",
+      "source": "Herb:Gokshura",
+      "target": "Source:Gokshura - Basic Pharmacology"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Gokshura",
+      "target": "Source:Gokshura - Diuretic Properties"
+    },
+    {
+      "relationship": "CITED_IN",
       "source": "Herb:Punarnava",
       "target": "Source:Sushruta Samhita"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Punarnava",
+      "target": "Source:Punarnava - Various Applications"
+    },
+    {
+      "relationship": "CITED_IN",
+      "source": "Herb:Punarnava",
+      "target": "Source:Ashwagandha & Punarnava Synergy"
     }
   ]
 }

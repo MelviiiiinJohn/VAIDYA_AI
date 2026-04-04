@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import client from '../api/client';
+import supabase from '../lib/supabase';
 
 const DoshaCard = ({ type, description, selected, onClick }) => {
   const colors = {
@@ -9,9 +10,9 @@ const DoshaCard = ({ type, description, selected, onClick }) => {
     Kapha: { main: '#16A34A', bg: '#F0FDF4' }
   };
   const color = colors[type];
-  
+
   return (
-    <div 
+    <div
       onClick={onClick}
       onMouseEnter={(e) => {
         e.currentTarget.style.transform = 'translateY(-5px)';
@@ -40,11 +41,11 @@ const DoshaCard = ({ type, description, selected, onClick }) => {
         overflow: 'hidden'
       }}
     >
-      <div style={{ 
-        width: '3.5rem', 
-        height: '3.5rem', 
-        borderRadius: '50%', 
-        backgroundColor: `${color.main}15`, 
+      <div style={{
+        width: '3.5rem',
+        height: '3.5rem',
+        borderRadius: '50%',
+        backgroundColor: `${color.main}15`,
         marginBottom: '1.25rem',
         display: 'flex',
         alignItems: 'center',
@@ -63,7 +64,6 @@ const DoshaCard = ({ type, description, selected, onClick }) => {
 export default function Query() {
   const [symptoms, setSymptoms] = useState('');
   const [prakritiType, setPrakritiType] = useState('Vata');
-  const [language, setLanguage] = useState('en');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const navigate = useNavigate();
@@ -71,18 +71,43 @@ export default function Query() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!symptoms.trim()) return;
+
     setLoading(true);
     setError('');
+
     try {
-      const res = await client.post('/recommend', {
-        symptoms,
+      const payload = {
+        symptoms: symptoms,
         prakriti_type: prakritiType.toLowerCase(),
-        language
+        language: "en"
+      };
+
+      console.log("Sending:", payload);
+
+      const res = await client.post('/recommend', payload);
+      console.log("Response:", res.data);
+
+      // Save to Supabase (non-blocking)
+      supabase.auth.getUser().then(({ data: { user } }) => {
+        if (user) {
+          supabase.from('recommendations').insert([{
+            user_id: user.id,
+            symptoms: symptoms,
+            prakriti: prakritiType,
+            result: res.data
+          }]).then(({ error }) => {
+            if (error) console.error("DB save failed:", error);
+            else console.log("Saved to DB");
+          });
+        }
       });
+
       navigate('/results', { state: { result: res.data } });
+
     } catch (err) {
-      console.error(err);
-      setError('Connection issues. Please ensure the backend is running.');
+      console.error("FULL ERROR:", err);
+      const errorMsg = err?.response?.data?.detail || "Connection issues. Please ensure backend is running.";
+      setError(errorMsg);
     } finally {
       setLoading(false);
     }
@@ -91,16 +116,16 @@ export default function Query() {
   return (
     <div style={{ maxWidth: '1000px', margin: '0 auto', paddingBottom: '6rem' }}>
       <div style={{ textAlign: 'center', padding: '6rem 0 4rem' }}>
-        <h1 style={{ 
-          fontSize: '4rem', 
-          fontWeight: 900, 
-          letterSpacing: '-0.04em', 
-          color: '#1B4332', 
+        <h1 style={{
+          fontSize: '4rem',
+          fontWeight: 900,
+          letterSpacing: '-0.04em',
+          color: '#1B4332',
           marginBottom: '1.5rem',
           lineHeight: 1
         }}>
-          Describe how you feel,<br/>
-          <span style={{ 
+          Describe how you feel,<br />
+          <span style={{
             background: 'linear-gradient(120deg, #D4A017 0%, #E9C46A 100%)',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent'
@@ -111,139 +136,83 @@ export default function Query() {
         </p>
       </div>
 
-      <div style={{ 
-        backgroundColor: 'white', 
-        padding: '4rem', 
-        borderRadius: '3rem', 
+      <div style={{
+        backgroundColor: 'white',
+        padding: '4rem',
+        borderRadius: '3rem',
         boxShadow: '0 40px 80px rgba(27, 67, 50, 0.06)',
         border: '1px solid #F0F0EE',
         position: 'relative'
       }}>
         <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '3.5rem' }}>
-          <div>
-            <label style={{ display: 'block', fontSize: '1.1rem', fontWeight: 800, color: '#1B4332', marginBottom: '1.25rem' }}>
-              What symptoms are you experiencing?
-            </label>
-            <div style={{ position: 'relative' }}>
-              <textarea
-                value={symptoms}
-                onChange={(e) => setSymptoms(e.target.value)}
-                placeholder="I've been feeling a bit sluggish lately, especially in the mornings..."
-                style={{
-                  width: '100%',
-                  minHeight: '200px',
-                  borderRadius: '2rem',
-                  border: '2px solid #F5F0E8',
-                  padding: '2rem',
-                  background: '#FAFAF8',
-                  color: '#1B4332',
-                  fontSize: '1.15rem',
-                  outline: 'none',
-                  transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
-                  fontFamily: 'inherit',
-                  lineHeight: 1.6,
-                  resize: 'none',
-                  boxSizing: 'border-box'
-                }}
-                onFocus={(e) => {
-                  e.target.style.borderColor = '#1B4332';
-                  e.target.style.backgroundColor = 'white';
-                  e.target.style.boxShadow = '0 15px 30px rgba(27, 67, 50, 0.05)';
-                }}
-                onBlur={(e) => {
-                  e.target.style.borderColor = '#F5F0E8';
-                  e.target.style.backgroundColor = '#FAFAF8';
-                  e.target.style.boxShadow = 'none';
-                }}
-              />
-            </div>
+
+          <textarea
+            value={symptoms}
+            onChange={(e) => setSymptoms(e.target.value)}
+            placeholder="Describe your symptoms..."
+            style={{
+              width: '100%',
+              minHeight: '200px',
+              borderRadius: '2rem',
+              border: '2px solid #F5F0E8',
+              padding: '2rem',
+              background: '#FAFAF8',
+              color: '#1B4332',
+              fontSize: '1.15rem',
+              outline: 'none',
+              transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
+              fontFamily: 'inherit',
+              lineHeight: 1.6,
+              resize: 'none',
+              boxSizing: 'border-box'
+            }}
+            onFocus={(e) => {
+              e.target.style.borderColor = '#1B4332';
+              e.target.style.backgroundColor = 'white';
+              e.target.style.boxShadow = '0 15px 30px rgba(27, 67, 50, 0.05)';
+            }}
+            onBlur={(e) => {
+              e.target.style.borderColor = '#F5F0E8';
+              e.target.style.backgroundColor = '#FAFAF8';
+              e.target.style.boxShadow = 'none';
+            }}
+          />
+
+          <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap' }}>
+            <DoshaCard type="Vata" description="Creative" selected={prakritiType === 'Vata'} onClick={() => setPrakritiType('Vata')} />
+            <DoshaCard type="Pitta" description="Focused" selected={prakritiType === 'Pitta'} onClick={() => setPrakritiType('Pitta')} />
+            <DoshaCard type="Kapha" description="Calm" selected={prakritiType === 'Kapha'} onClick={() => setPrakritiType('Kapha')} />
           </div>
 
-          <div>
-            <label style={{ display: 'block', fontSize: '1.1rem', fontWeight: 800, color: '#1B4332', marginBottom: '1.5rem' }}>
-              Your body constitution (Prakriti)
-            </label>
-            <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap' }}>
-              <DoshaCard 
-                type="Vata" 
-                description="Creative, quick, but prone to anxiety." 
-                selected={prakritiType === 'Vata'} 
-                onClick={() => setPrakritiType('Vata')}
-              />
-              <DoshaCard 
-                type="Pitta" 
-                description="Focused, intelligent, but prone to heat." 
-                selected={prakritiType === 'Pitta'} 
-                onClick={() => setPrakritiType('Pitta')}
-              />
-              <DoshaCard 
-                type="Kapha" 
-                description="Calm, loyal, but prone to sluggishness." 
-                selected={prakritiType === 'Kapha'} 
-                onClick={() => setPrakritiType('Kapha')}
-              />
-            </div>
-          </div>
+          <button
+            type="submit"
+            disabled={loading || !symptoms.trim()}
+            style={{
+              padding: '1.25rem 3.5rem',
+              borderRadius: '999px',
+              border: 'none',
+              background: loading || !symptoms.trim() ? '#E5E5E0' : 'linear-gradient(135deg, #1B4332, #2D6A4F)',
+              color: 'white',
+              cursor: loading || !symptoms.trim() ? 'default' : 'pointer',
+              fontWeight: 800,
+              fontSize: '1.1rem',
+              transition: 'all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1)',
+              boxShadow: symptoms.trim() ? '0 20px 40px rgba(27, 67, 50, 0.2)' : 'none'
+            }}
+            onMouseEnter={(e) => { if (!loading && symptoms.trim()) e.currentTarget.style.transform = 'scale(1.05)'; }}
+            onMouseLeave={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
+          >
+            {loading ? 'Consulting Vaidya...' : 'Consult Vaidya AI'}
+          </button>
 
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '2rem', borderTop: '1px solid #F0F0EE', paddingTop: '3rem' }}>
-            <div style={{ display: 'flex', gap: '1rem' }}>
-              {['en', 'hi'].map((l) => (
-                <button 
-                  key={l}
-                  type="button"
-                  onClick={() => setLanguage(l)}
-                  style={{
-                    padding: '0.75rem 1.5rem',
-                    borderRadius: '1rem',
-                    border: '2px solid',
-                    borderColor: language === l ? '#1B4332' : '#E5E5E0',
-                    background: language === l ? '#1B4332' : 'white',
-                    color: language === l ? 'white' : '#1B4332',
-                    cursor: 'pointer',
-                    fontSize: '0.95rem',
-                    fontWeight: 700,
-                    transition: 'all 0.3s ease',
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '0.5rem'
-                  }}
-                >
-                  <span>{l === 'en' ? '🇺🇸' : '🇮🇳'}</span>
-                  <span>{l === 'en' ? 'English' : 'Hindi'}</span>
-                </button>
-              ))}
-            </div>
-
-            <button
-              type="submit"
-              disabled={loading || !symptoms.trim()}
-              style={{
-                padding: '1.25rem 3.5rem',
-                borderRadius: '999px',
-                border: 'none',
-                background: loading || !symptoms.trim() ? '#E5E5E0' : 'linear-gradient(135deg, #1B4332, #2D6A4F)',
-                color: 'white',
-                cursor: loading || !symptoms.trim() ? 'default' : 'pointer',
-                fontWeight: 800,
-                fontSize: '1.1rem',
-                transition: 'all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1)',
-                boxShadow: symptoms.trim() ? '0 20px 40px rgba(27, 67, 50, 0.2)' : 'none'
-              }}
-              onMouseEnter={(e) => { if (!loading && symptoms.trim()) e.currentTarget.style.transform = 'scale(1.05)'; }}
-              onMouseLeave={(e) => { e.currentTarget.style.transform = 'scale(1)'; }}
-            >
-              {loading ? 'Consulting Vaidya...' : 'Consult Vaidya AI'}
-            </button>
-          </div>
-          
           {error && (
-            <div style={{ 
-              padding: '1.5rem', 
-              background: '#FEF2F2', 
-              border: '2px solid #FECACA', 
-              borderRadius: '1.5rem', 
-              color: '#B91C1C', 
-              fontSize: '1rem', 
+            <div style={{
+              padding: '1.5rem',
+              background: '#FEF2F2',
+              border: '2px solid #FECACA',
+              borderRadius: '1.5rem',
+              color: '#B91C1C',
+              fontSize: '1rem',
               textAlign: 'center',
               fontWeight: 600
             }}>
@@ -255,4 +224,3 @@ export default function Query() {
     </div>
   );
 }
-
