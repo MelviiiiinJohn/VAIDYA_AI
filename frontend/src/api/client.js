@@ -1,11 +1,18 @@
 import axios from 'axios';
 
-// API is served by FastAPI on port 8002.
-// In dev, Vite proxies /api/* to http://127.0.0.1:8002.
+// Axios client for FastAPI backend
 const client = axios.create({
-  baseURL: 'http://127.0.0.1:8080',
-  timeout: 20000
+  baseURL: 'http://localhost:8002', // backend URL
+  timeout: 20000,
 });
 
-export default client;
+// Optional: response interceptor (helps debugging)
+client.interceptors.response.use(
+  response => response,
+  error => {
+    console.error('API Error:', error);
+    return Promise.reject(error);
+  }
+);
 
+export default client;
