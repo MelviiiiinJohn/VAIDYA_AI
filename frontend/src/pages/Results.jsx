@@ -224,8 +224,17 @@ export default function Results() {
                       <div style={{ fontSize: '0.85rem', color: '#6B705C', marginBottom: '0.4rem' }}>
                         Relevance Score <strong style={{ color: '#1B4332' }}>{((herb?.score || 0) * 100).toFixed(0)}%</strong>
                       </div>
-                      <div style={{ width: '150px', height: '8px', background: '#E5E5E0', borderRadius: '4px', overflow: 'hidden' }}>
+                      <div style={{ width: '150px', height: '8px', background: '#E5E5E0', borderRadius: '4px', overflow: 'hidden', marginLeft: 'auto' }}>
                         <div style={{ width: `${(herb?.score || 0) * 100}%`, height: '100%', background: '#1B4332' }}></div>
+                      </div>
+                      <div style={{ fontSize: '0.75rem', color: '#6B705C', marginTop: '0.5rem' }}>
+                        <div>Graph: {(herb?.graph_score || 0).toFixed(2)}</div>
+                        <div>Semantic: {(herb?.semantic_score || 0).toFixed(2)}</div>
+                        {herb?.hybrid_boost > 0 && (
+                          <div style={{ color: '#2D6A4F', fontWeight: 500 }}>
+                            Boost: +{herb.hybrid_boost.toFixed(2)}
+                          </div>
+                        )}
                       </div>
                     </div>
                   </div>

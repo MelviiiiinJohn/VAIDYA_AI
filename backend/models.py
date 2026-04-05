@@ -501,6 +501,10 @@ class HerbScore(BaseModel):
     name: str
     score: float = 0.0
     source: str = Field(default="graph", description="graph | semantic | both")
+    graph_score: float = 0.0
+    semantic_score: float = 0.0
+    hybrid_boost: float = 0.0
+    final_score: float = 0.0
 
 
 class Citation(BaseModel):

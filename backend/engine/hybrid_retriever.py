@@ -4,14 +4,35 @@ Ayurvedic Intelligence System — Hybrid Retriever
 Combines NetworkX knowledge-graph traversal with FAISS
 semantic search to produce merged, ranked recommendations.
 
-Scoring formula (default weights):
-  final = graph_weight × graph_score + semantic_weight × semantic_score
-  +0.2 boost when both sources agree on the same herb.
+Updated Scoring Logic:
 
-Query-type detection automatically adjusts weights:
-  - "factual"      → graph 0.7, semantic 0.3
-  - "explanatory"  → graph 0.3, semantic 0.7
-"""
+* Scores are computed using weighted fusion:
+  final_score = 0.3 × graph_score + 0.7 × semantic_score
+
+* Hybrid Boost:
+  If a herb is supported by BOTH graph and semantic sources:
+  boost = 0.1 × min(graph_score, semantic_score)
+  final_score += boost
+
+* All scores are normalized to range [0, 1]
+
+* Missing sources default to 0:
+  (graph-only or semantic-only herbs are handled correctly)
+
+* Final ranking is performed AFTER score fusion
+
+Query-type detection adjusts retrieval weights (NOT final scoring):
+
+* "factual"      → graph emphasized during retrieval
+* "explanatory"  → semantic emphasized during retrieval
+
+Notes:
+
+* Graph scores are derived from symptom–dosha–herb relationships
+* Semantic scores are derived from FAISS similarity across research data
+* Hybrid results are considered more reliable due to multi-source agreement
+  """
+
 
 from __future__ import annotations
 
@@ -47,6 +68,10 @@ class HerbRecommendation:
     relationship_path: list[str] = field(default_factory=list)
     contraindications: list[dict[str, str]] = field(default_factory=list)
     sources: list[dict[str, str]] = field(default_factory=list)
+    graph_score: float = 0.0
+    semantic_score: float = 0.0
+    hybrid_boost: float = 0.0
+    final_score: float = 0.0
 
 
 @dataclass
@@ -320,25 +345,13 @@ class HybridRetriever:
             average_score=round(avg_score, 4),
         )
 
-    # ── Hybrid Search ────────────────────────────────────────────
-
     def hybrid_search(
         self,
         symptoms: list[str],
         query: str,
         top_k: int = 8,
     ) -> HybridResults:
-        """
-        Run both graph and semantic search, merge results.
 
-        Scoring:
-          final = graph_weight × graph_score + semantic_weight × semantic_score
-          +0.2 boost when both sources agree on the same herb.
-
-        Fallbacks:
-          - If graph empty / no matches → semantic only
-          - If FAISS empty → graph only
-        """
         # ── Detect query type and set weights ──
         qtype = self.query_type_detection(query)
         if qtype == "factual":
@@ -363,29 +376,54 @@ class HybridRetriever:
         else:
             retrieval_source = "hybrid"
 
-        # ── Extract herb names mentioned in semantic chunks ──
+        # ─────────────────────────────────────────────
+        # ✅ NEW: Extract semantic herbs WITH SCORES
+        # ─────────────────────────────────────────────
         semantic_herb_names: set[str] = set()
+        semantic_herb_scores: dict[str, float] = {}
+
         known_herbs = {
             "ashwagandha", "brahmi", "triphala", "turmeric", "neem",
             "tulsi", "shatavari", "guduchi", "amalaki", "ginger",
             "haldi", "giloy", "amla", "adrak",
         }
+
+        # ✅ Proper normalization
+        max_chunk_score = max(
+            (c.score for c in semantic_res.supporting_chunks),
+            default=1.0
+        )
+
         for chunk in semantic_res.supporting_chunks:
             lower_text = chunk.text.lower()
+
+            chunk_score = (chunk.score / max_chunk_score) if max_chunk_score > 0 else 0.0
+            chunk_score = max(0.0, min(1.0, chunk_score))
+
             for herb in known_herbs:
                 if herb in lower_text:
-                    # Normalise to Sanskrit name
-                    semantic_herb_names.add(herb.title())
+                    h_name = herb.title()
+                    semantic_herb_names.add(h_name)
 
-        # ── Merge and score herbs ──
+                    semantic_herb_scores[h_name] = max(
+                        semantic_herb_scores.get(h_name, 0.0),
+                        chunk_score
+                    )
+
+        # ─────────────────────────────────────────────
+        # ✅ NEW: Merge + unified scoring
+        # ─────────────────────────────────────────────
         herb_scores: dict[str, HerbRecommendation] = {}
+        raw_graph_scores: dict[str, float] = {}
 
         # Graph herbs
         for rec in graph_res.recommended_herbs:
-            g_score = rec.score * graph_weight
+            g_score = max(0.0, min(1.0, rec.score))
+            raw_graph_scores[rec.herb_name] = g_score
+
             herb_scores[rec.herb_name] = HerbRecommendation(
                 herb_name=rec.herb_name,
-                score=round(g_score, 4),
+                score=0.0,
                 source="graph",
                 description=rec.description,
                 properties=rec.properties,
@@ -394,39 +432,50 @@ class HybridRetriever:
                 sources=rec.sources,
             )
 
-        # Check for semantic agreement and apply boosts
-        for herb_name, rec in herb_scores.items():
-            if herb_name in semantic_herb_names:
-                rec.score = round(rec.score + 0.2, 4)
-                rec.source = "both"
-
-        # Add herbs found only in semantic search (not in graph)
-        # Give them a score based on semantic confidence
+        # Add semantic-only herbs
         for herb_name in semantic_herb_names:
             if herb_name not in herb_scores:
                 herb_scores[herb_name] = HerbRecommendation(
                     herb_name=herb_name,
-                    score=round(semantic_res.average_score * semantic_weight, 4),
+                    score=0.0,
                     source="semantic",
                 )
 
-        # If only graph results, scale scores to graph_weight=1.0
-        if has_graph and not has_semantic:
-            for rec in herb_scores.values():
-                rec.score = round(rec.score / graph_weight, 4) if graph_weight else rec.score
+        # ─────────────────────────────────────────────
+        # ✅ FINAL SCORING (FIXED)
+        # ─────────────────────────────────────────────
+        for herb_name, rec in herb_scores.items():
+            g_score = raw_graph_scores.get(herb_name, 0.0)
+            f_score = semantic_herb_scores.get(herb_name, 0.0)
 
-        # If only semantic results, scale scores to semantic_weight=1.0
-        if has_semantic and not has_graph:
-            for rec in herb_scores.values():
-                rec.score = round(rec.score / semantic_weight, 4) if semantic_weight else rec.score
+            # Weighted fusion
+            base_score = 0.3 * g_score + 0.7 * f_score
 
-        # Sort by score descending
+            # Hybrid boost
+            boost = 0.0
+            if herb_name in raw_graph_scores and herb_name in semantic_herb_names:
+                boost = 0.1 * min(g_score, f_score)
+                rec.source = "both"
+
+            # Final score
+            final_score = min(1.0, base_score + boost)
+
+            # Store breakdown
+            rec.graph_score = round(g_score, 4)
+            rec.semantic_score = round(f_score, 4)
+            rec.hybrid_boost = round(boost, 4)
+            rec.final_score = round(final_score, 4)
+
+            rec.score = rec.final_score
+
+        # Sort AFTER scoring
         ranked_herbs = sorted(
-            herb_scores.values(), key=lambda r: r.score, reverse=True
+            herb_scores.values(),
+            key=lambda r: r.score,
+            reverse=True
         )[:top_k]
 
         # ── Graph confidence ──
-        # Normalised: proportion of symptoms that matched a graph node
         normalised_symptoms = [s.strip().title() for s in symptoms]
         matched_count = sum(
             1 for md in graph_res.matched_doshas

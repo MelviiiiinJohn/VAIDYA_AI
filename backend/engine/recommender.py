@@ -151,6 +151,10 @@ class Recommender:
                 "herb_name": h.herb_name,
                 "score": h.score,
                 "source": h.source,
+                "graph_score": getattr(h, "graph_score", 0.0),
+                "semantic_score": getattr(h, "semantic_score", 0.0),
+                "hybrid_boost": getattr(h, "hybrid_boost", 0.0),
+                "final_score": getattr(h, "final_score", 0.0),
                 "contraindications": h.contraindications,
                 "sources": h.sources,
                 "relationship_path": h.relationship_path,
@@ -213,7 +217,16 @@ class Recommender:
             "dosha_imbalance": dosha_imbalance,
             "severity_level": severity_level,
             "recommendations": [
-                {"name": h.get("herb_name"), "score": h.get("score"), "source": h.get("source")}
+                {
+                    "name": h.get("herb_name"),
+                    "score": h.get("score"),
+                    "source": h.get("source"),
+
+                    "graph_score": h.get("graph_score", 0.0),
+                    "semantic_score": h.get("semantic_score", 0.0),
+                    "hybrid_boost": h.get("hybrid_boost", 0.0),
+                    "final_score": h.get("final_score", 0.0),
+                }
                 for h in safe_herbs[:5]
             ],
             "groq_reasoning": groq_reasoning,
