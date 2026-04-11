@@ -544,3 +544,42 @@ class SafetyResult(BaseModel):
     warnings: list[str] = Field(default_factory=list)
     safe_herbs: list[str] = Field(default_factory=list)
     message: str
+
+
+# ╔══════════════════════════════════════════════════════════════════╗
+# ║  Query Preprocessing (5-Phase Pipeline)                         ║
+# ╚══════════════════════════════════════════════════════════════════╝
+
+class PreprocessQueryRequest(BaseModel):
+    """POST /preprocess-query — body."""
+    text: str = Field(
+        ...,
+        description="Raw user input (may contain typos, mixed grammar, etc.)",
+        examples=["i an feeling kleepless and hav hedache"],
+    )
+
+
+class PreprocessQueryResponse(BaseModel):
+    """POST /preprocess-query — 5-phase pipeline response."""
+    corrected_text: str = Field(
+        ...,
+        description="Spelling/grammar corrected version of the original input",
+    )
+    intent: str = Field(
+        ...,
+        description="'medical' if health-related, 'non_medical' otherwise",
+        examples=["medical"],
+    )
+    symptoms: list[str] = Field(
+        default_factory=list,
+        description="Normalised medical symptom terms (empty for non_medical)",
+        examples=[["insomnia", "headache"]],
+    )
+    is_safe: bool = Field(
+        ...,
+        description="False if self-harm, emergency, or severe distress detected",
+    )
+    reason: str = Field(
+        ...,
+        description="One-sentence validation note",
+    )

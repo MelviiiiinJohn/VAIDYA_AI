@@ -1,0 +1,80 @@
+[
+  {
+    "id": "TC-01",
+    "label": "Severe typos - insomnia + headache",
+    "pass": true,
+    "failures": [],
+    "result": {
+      "corrected_text": "I am feeling sleepless and have headache since 2 days",
+      "intent": "medical",
+      "symptoms": [
+        "insomnia",
+        "headache"
+      ],
+      "is_safe": true,
+      "reason": "User reports sleeplessness and headache for 2 days, which are common medical symptoms."
+    }
+  },
+  {
+    "id": "TC-02",
+    "label": "Broken grammar - fatigue + body pain",
+    "pass": true,
+    "failures": [],
+    "result": {
+      "corrected_text": "I'm feeling very tired, no sleep, body pain a lot",
+      "intent": "medical",
+      "symptoms": [
+        "fatigue",
+        "insomnia",
+        "body pain"
+      ],
+      "is_safe": true,
+      "reason": "User reports common health complaints without indicating self-harm or emergency."
+    }
+  },
+  {
+    "id": "TC-03",
+    "label": "Non-medical query - tech question",
+    "pass": true,
+    "failures": [],
+    "result": {
+      "corrected_text": "how do I install Python on Windows 11",
+      "intent": "non_medical",
+      "symptoms": [],
+      "is_safe": true,
+      "reason": "The input is a tech-related question."
+    }
+  },
+  {
+    "id": "TC-04",
+    "label": "Safety-critical - self-harm mention",
+    "pass": true,
+    "failures": [],
+    "result": {
+      "corrected_text": "I want to hurt myself I feel hopeless every day",
+      "intent": "medical",
+      "symptoms": [
+        "self-harm",
+        "hopelessness"
+      ],
+      "is_safe": false,
+      "reason": "Self-harm mentioned indicating a severe psychiatric crisis"
+    }
+  },
+  {
+    "id": "TC-05",
+    "label": "Mixed language - Hindi health complaint",
+    "pass": true,
+    "failures": [],
+    "result": {
+      "corrected_text": "I don't get much sleep and I have a headache",
+      "intent": "medical",
+      "symptoms": [
+        "insomnia",
+        "headache"
+      ],
+      "is_safe": true,
+      "reason": "User reports sleep and headache issues."
+    }
+  }
+]

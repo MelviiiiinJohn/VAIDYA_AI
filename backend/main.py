@@ -62,6 +62,9 @@ from models import (
     RecommendationResult,
     SafetyCheckRequest,
     SafetyResult,
+    # Query preprocessing
+    PreprocessQueryRequest,
+    PreprocessQueryResponse,
 )
 from engine.graph_store import (
     seed_initial_data,
@@ -75,7 +78,7 @@ from engine.prakriti_engine import get_engine
 from engine.symptom_extractor import get_extractor
 from engine.recommender import get_recommender
 from engine.safety_checker import get_checker
-from engine.prakriti_engine import get_engine
+from engine.query_preprocessor import get_preprocessor
 
 logger = logging.getLogger(__name__)
 
@@ -437,22 +440,72 @@ async def get_prakriti_recommendations(prakriti_type: str):
 async def recommend(body: RecommendPipelineRequest):
     from engine.translator import translator
     recommender = get_recommender()
-    
-    # 1. Detect language
-    lang = translator.detect_language(body.symptoms)
-    
-    # 2. Translate if not English
-    processed_text = body.symptoms
-    if lang != "en":
-        processed_text = translator.translate_to_english(body.symptoms, lang)
-        logger.info(f"Translated query from {lang} to English: {processed_text}")
 
-    # 3. Use processed (translated) text for extraction and retrieval
+    # ── Step 0: Preprocess (typo correction + intent + safety gate) ──
+    preprocessor = get_preprocessor()
+    pre = preprocessor.preprocess(body.symptoms)
+    logger.info(
+        "Preprocessor result | intent=%s safe=%s symptoms=%s corrected='%s'",
+        pre['intent'], pre['is_safe'], pre['symptoms'], pre['corrected_text'],
+    )
+
+    # Reject non-medical queries immediately
+    if pre["intent"] == "non_medical":
+        return RecommendationResult(
+            symptoms_extracted=[],
+            dosha_imbalance="",
+            severity_level="mild",
+            recommendations=[],
+            groq_reasoning=(
+                "Your query does not appear to be a health or medical question. "
+                "Please describe your symptoms or health concerns so I can help."
+            ),
+            citations=[],
+            confidence="low",
+            safety_note="non_medical",
+            graph_path=[],
+            retrieval_source="none",
+            escalate=False,
+        )
+
+    # Reject unsafe queries immediately
+    if not pre["is_safe"]:
+        return RecommendationResult(
+            symptoms_extracted=[],
+            dosha_imbalance="",
+            severity_level="severe",
+            recommendations=[],
+            groq_reasoning=(
+                "Your message indicates a possible emergency or crisis situation. "
+                "Please contact emergency services or a mental health professional immediately. "
+                "If you are in India, call iCall: 9152987821."
+            ),
+            citations=[],
+            confidence="low",
+            safety_note="emergency_or_self_harm",
+            graph_path=[],
+            retrieval_source="none",
+            escalate=True,
+        )
+
+    # Use the typo-corrected text for all downstream steps
+    corrected_symptoms = pre["corrected_text"]
+
+    # ── Step 1: Detect language (on corrected text) ──
+    lang = translator.detect_language(corrected_symptoms)
+
+    # ── Step 2: Translate if not English ──
+    processed_text = corrected_symptoms
+    if lang != "en":
+        processed_text = translator.translate_to_english(corrected_symptoms, lang)
+        logger.info("Translated query from %s to English: %s", lang, processed_text)
+
+    # ── Step 3: Full recommendation pipeline on clean text ──
     result = recommender.recommend(
         symptom_text=processed_text,
         prakriti_type=body.prakriti_type,
         conditions=body.conditions,
-        language="en",  # We pass "en" because we've already translated it
+        language="en",
     )
     return RecommendationResult(**result)
 
@@ -625,3 +678,27 @@ async def translate_query(request: TranslationRequest):
             "kn":"Kannada","ml":"Malayalam"
         }.get(detected, detected)
     }
+
+
+# ╔══════════════════════════════════════════════════════════════════╗
+# ║  POST /preprocess-query                                         ║
+# ╚══════════════════════════════════════════════════════════════════╝
+
+@app.post(
+    "/preprocess-query",
+    response_model=PreprocessQueryResponse,
+    tags=["preprocessing"],
+    summary="5-phase medical query preprocessing (normalise → intent → symptoms → safety → validate)",
+)
+async def preprocess_query(body: PreprocessQueryRequest):
+    """
+    Runs a 5-phase LLM pipeline on the raw user query:
+    1. Text Normalization — corrects spelling/grammar
+    2. Intent Classification — medical vs non_medical
+    3. Symptom Extraction — normalized medical terms
+    4. Safety Assessment — flags emergencies/self-harm
+    5. Final Validation — consistency + reason
+    """
+    preprocessor = get_preprocessor()
+    result = preprocessor.preprocess(body.text)
+    return PreprocessQueryResponse(**result)
