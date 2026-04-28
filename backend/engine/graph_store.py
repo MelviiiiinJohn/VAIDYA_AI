@@ -181,6 +181,9 @@ def add_herb(
     veerya: str = "",
     description: str = "",
     aliases: list[str] | None = None,
+    cautioned_age_groups: list[str] | None = None,
+    contraindicated_age_groups: list[str] | None = None,
+    age_notes: str = "",
 ) -> str:
     _add_node(
         "Herb",
@@ -193,6 +196,9 @@ def add_herb(
         veerya=veerya,
         description=description,
         aliases=aliases or [],
+        cautioned_age_groups=cautioned_age_groups or [],
+        contraindicated_age_groups=contraindicated_age_groups or [],
+        age_notes=age_notes,
     )
     _save_graph()
     return sanskrit_name
@@ -421,6 +427,9 @@ def _seed_taxonomy(taxonomy: dict[str, Any]) -> dict[str, int]:
             veerya=herb.get("veerya", ""),
             description=herb.get("description", ""),
             aliases=herb.get("aliases", []),
+            cautioned_age_groups=herb.get("cautioned_age_groups", []),
+            contraindicated_age_groups=herb.get("contraindicated_age_groups", []),
+            age_notes=herb.get("age_notes", ""),
         )
         for condition_name in herb.get("contraindications", []):
             if f"Condition:{condition_name}" not in get_graph():
@@ -551,6 +560,9 @@ def _ingest_pubmed_records(records: list[Any], taxonomy: dict[str, Any]) -> dict
                         f"Mentioned in PubMed paper {record.pmid}",
                     ),
                     aliases=herb_meta.get("aliases", []),
+                    cautioned_age_groups=herb_meta.get("cautioned_age_groups", []),
+                    contraindicated_age_groups=herb_meta.get("contraindicated_age_groups", []),
+                    age_notes=herb_meta.get("age_notes", ""),
                 )
 
             link_herb_to_source(herb_name, source_name)

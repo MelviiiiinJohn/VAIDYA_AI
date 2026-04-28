@@ -63,6 +63,7 @@ const DoshaCard = ({ type, description, selected, onClick }) => {
 
 export default function Query() {
   const [symptoms, setSymptoms] = useState('');
+  const [age, setAge] = useState('');
   const [prakritiType, setPrakritiType] = useState('Vata');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
@@ -79,6 +80,7 @@ export default function Query() {
       const payload = {
         symptoms: symptoms,
         prakriti_type: prakritiType.toLowerCase(),
+        age: age === '' ? null : Number(age),
         language: "en"
       };
 
@@ -177,6 +179,51 @@ export default function Query() {
               e.target.style.boxShadow = 'none';
             }}
           />
+
+          <div style={{ display: 'grid', gap: '0.75rem' }}>
+            <label style={{
+              fontSize: '0.9rem',
+              fontWeight: 700,
+              color: '#1B4332',
+              paddingLeft: '0.25rem'
+            }}>
+              Age
+            </label>
+            <input
+              type="number"
+              min="0"
+              max="130"
+              value={age}
+              onChange={(e) => setAge(e.target.value)}
+              placeholder="Enter your age for age-based herb safety filtering"
+              style={{
+                width: '100%',
+                borderRadius: '1.25rem',
+                border: '2px solid #F5F0E8',
+                padding: '1rem 1.25rem',
+                background: '#FAFAF8',
+                color: '#1B4332',
+                fontSize: '1rem',
+                outline: 'none',
+                transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
+                fontFamily: 'inherit',
+                boxSizing: 'border-box'
+              }}
+              onFocus={(e) => {
+                e.target.style.borderColor = '#1B4332';
+                e.target.style.backgroundColor = 'white';
+                e.target.style.boxShadow = '0 15px 30px rgba(27, 67, 50, 0.05)';
+              }}
+              onBlur={(e) => {
+                e.target.style.borderColor = '#F5F0E8';
+                e.target.style.backgroundColor = '#FAFAF8';
+                e.target.style.boxShadow = 'none';
+              }}
+            />
+            <div style={{ fontSize: '0.85rem', color: '#6B705C' }}>
+              Optional, but recommended so we can apply age-based safety screening.
+            </div>
+          </div>
 
           <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap' }}>
             <DoshaCard type="Vata" description="Creative" selected={prakritiType === 'Vata'} onClick={() => setPrakritiType('Vata')} />

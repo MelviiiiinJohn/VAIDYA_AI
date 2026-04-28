@@ -30,7 +30,10 @@
       "veerya": "Ushna",
       "description": "Adaptogenic herb for stress, strength, and vitality.",
       "aliases": ["withania somnifera", "winter cherry"],
-      "contraindications": ["Pregnancy", "Thyroid disorder", "Autoimmune condition"]
+      "contraindications": ["Pregnancy", "Thyroid disorder", "Autoimmune condition"],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": ["child"],
+      "age_notes": "Prefer clinician supervision at age extremes."
     },
     {
       "name": "Brahmi",
@@ -42,7 +45,10 @@
       "veerya": "Sheeta",
       "description": "Medhya Rasayana for memory, cognition, and focus.",
       "aliases": ["bacopa monnieri", "water hyssop"],
-      "contraindications": ["Pregnancy", "Low blood pressure"]
+      "contraindications": ["Pregnancy", "Low blood pressure"],
+      "cautioned_age_groups": ["child", "elderly"],
+      "contraindicated_age_groups": [],
+      "age_notes": "Use extra caution with very young or frail users."
     },
     {
       "name": "Triphala",
@@ -54,7 +60,10 @@
       "veerya": "Ushna",
       "description": "Detoxifying blend of Amalaki, Bibhitaki, and Haritaki.",
       "aliases": ["amalaki bibhitaki haritaki"],
-      "contraindications": ["Pregnancy", "Diabetes (on medication)"]
+      "contraindications": ["Pregnancy", "Diabetes (on medication)"],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": ["child"],
+      "age_notes": "Its cleansing action may be too strong for younger children."
     },
     {
       "name": "Turmeric",
@@ -66,7 +75,10 @@
       "veerya": "Ushna",
       "description": "Potent anti-inflammatory and blood-purifying herb.",
       "aliases": ["curcuma longa", "curcumin", "haldi"],
-      "contraindications": ["Gallstones", "Bleeding disorder", "Surgery (recent)"]
+      "contraindications": ["Gallstones", "Bleeding disorder", "Surgery (recent)"],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": ["child"],
+      "age_notes": "Use cautiously in older adults with multiple medicines."
     },
     {
       "name": "Neem",
@@ -78,7 +90,10 @@
       "veerya": "Sheeta",
       "description": "Bitter herb for skin conditions and blood purification.",
       "aliases": ["azadirachta indica"],
-      "contraindications": ["Pregnancy", "Diabetes (on medication)", "Autoimmune condition", "Low Blood Sugar"]
+      "contraindications": ["Pregnancy", "Diabetes (on medication)", "Autoimmune condition", "Low Blood Sugar"],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": ["child"],
+      "age_notes": "Generally avoid pediatric self-use because of stronger bitter activity."
     },
     {
       "name": "Tulsi",
@@ -90,7 +105,10 @@
       "veerya": "Ushna",
       "description": "Sacred adaptogen for respiratory health and immunity.",
       "aliases": ["ocimum tenuiflorum", "holy basil"],
-      "contraindications": ["Pregnancy", "Bleeding disorder", "Surgery (recent)"]
+      "contraindications": ["Pregnancy", "Bleeding disorder", "Surgery (recent)"],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": ["child"],
+      "age_notes": "Use cautiously in older adults when overall tolerance is reduced."
     },
     {
       "name": "Shatavari",
@@ -102,7 +120,10 @@
       "veerya": "Sheeta",
       "description": "Premier female rejuvenative and reproductive tonic.",
       "aliases": ["asparagus racemosus"],
-      "contraindications": ["Kidney disease", "Pregnancy"]
+      "contraindications": ["Kidney disease", "Pregnancy"],
+      "cautioned_age_groups": ["child", "elderly"],
+      "contraindicated_age_groups": [],
+      "age_notes": "Prefer more individualized dosing at age extremes."
     },
     {
       "name": "Guduchi",
@@ -114,7 +135,10 @@
       "veerya": "Ushna",
       "description": "Immunomodulator for fever, inflammation, and liver support.",
       "aliases": ["tinospora cordifolia", "giloy"],
-      "contraindications": ["Autoimmune condition", "Diabetes (on medication)", "Surgery (recent)"]
+      "contraindications": ["Autoimmune condition", "Diabetes (on medication)", "Surgery (recent)"],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": ["child"],
+      "age_notes": "Use under supervision in elderly people with complex medical histories."
     },
     {
       "name": "Amalaki",
@@ -126,7 +150,10 @@
       "veerya": "Sheeta",
       "description": "Rasayana and rich natural source of vitamin C.",
       "aliases": ["emblica officinalis", "amla", "indian gooseberry"],
-      "contraindications": ["Diabetes (on medication)"]
+      "contraindications": ["Diabetes (on medication)"],
+      "cautioned_age_groups": ["child", "elderly"],
+      "contraindicated_age_groups": [],
+      "age_notes": "Usually milder, but still better individualized for children and older adults."
     },
     {
       "name": "Amla",
@@ -138,7 +165,10 @@
       "veerya": "Sheeta",
       "description": "Common short name for Amalaki.",
       "aliases": ["amalaki", "emblica officinalis", "indian gooseberry"],
-      "contraindications": ["Diabetes (on medication)"]
+      "contraindications": ["Diabetes (on medication)"],
+      "cautioned_age_groups": ["child", "elderly"],
+      "contraindicated_age_groups": [],
+      "age_notes": "Usually milder, but still better individualized for children and older adults."
     },
     {
       "name": "Ginger",
@@ -150,7 +180,10 @@
       "veerya": "Ushna",
       "description": "Digestive stimulant that kindles agni.",
       "aliases": ["zingiber officinale", "adrak"],
-      "contraindications": ["Gallstones", "Bleeding disorder"]
+      "contraindications": ["Gallstones", "Bleeding disorder"],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": ["child"],
+      "age_notes": "Its heating nature can be harder to tolerate in young children."
     },
     {
       "name": "Gokshura",
@@ -158,7 +191,10 @@
       "hindi_name": "Gokshura",
       "description": "Traditionally used for urinary and renal support.",
       "aliases": ["tribulus terrestris", "gokhru"],
-      "contraindications": []
+      "contraindications": [],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": ["child"],
+      "age_notes": "Prefer supervised use in pediatric and geriatric contexts."
     },
     {
       "name": "Punarnava",
@@ -166,7 +202,10 @@
       "hindi_name": "Punarnava",
       "description": "Used in edema, renal, and inflammatory conditions.",
       "aliases": ["boerhavia diffusa"],
-      "contraindications": []
+      "contraindications": [],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": ["child"],
+      "age_notes": "Use conservatively where hydration and renal reserve may vary."
     },
     {
       "name": "Manjistha",
@@ -174,7 +213,10 @@
       "hindi_name": "Manjistha",
       "description": "Cooling blood purifier used in skin and inflammatory disorders.",
       "aliases": ["rubia cordifolia"],
-      "contraindications": []
+      "contraindications": [],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": ["child"],
+      "age_notes": "Prefer individualized use in children and older adults."
     },
     {
       "name": "Licorice",
@@ -182,7 +224,10 @@
       "hindi_name": "Mulethi",
       "description": "Soothing demulcent with pitta-pacifying actions.",
       "aliases": ["glycyrrhiza glabra", "mulethi"],
-      "contraindications": []
+      "contraindications": [],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": [],
+      "age_notes": "Use cautiously in elderly individuals because tolerance may vary."
     },
     {
       "name": "Trikatu",
@@ -190,7 +235,10 @@
       "hindi_name": "Trikatu",
       "description": "Heating blend used to stimulate digestion and clear kapha.",
       "aliases": ["pippali maricha shunthi"],
-      "contraindications": ["Acid Reflux", "Ulcers"]
+      "contraindications": ["Acid Reflux", "Ulcers"],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": ["child"],
+      "age_notes": "This heating blend is usually avoided in younger children."
     },
     {
       "name": "Cinnamon",
@@ -198,7 +246,10 @@
       "hindi_name": "Dalchini",
       "description": "Warming spice used in kapha disorders.",
       "aliases": ["cinnamomum verum", "dalchini"],
-      "contraindications": []
+      "contraindications": [],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": ["child"],
+      "age_notes": "Prefer limited use in pediatric self-care contexts."
     },
     {
       "name": "Varuna",
@@ -206,7 +257,10 @@
       "hindi_name": "Varuna",
       "description": "Traditionally used in urinary stone management.",
       "aliases": ["crataeva nurvala"],
-      "contraindications": []
+      "contraindications": [],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": ["child"],
+      "age_notes": "Prefer clinician-guided use for younger children and frail elders."
     },
     {
       "name": "Fenugreek",
@@ -214,7 +268,10 @@
       "hindi_name": "Methi",
       "description": "Metabolic and digestive support herb.",
       "aliases": ["trigonella foenum-graecum", "methi"],
-      "contraindications": []
+      "contraindications": [],
+      "cautioned_age_groups": ["elderly"],
+      "contraindicated_age_groups": [],
+      "age_notes": "Use more cautiously in older adults with multiple medical issues."
     },
     {
       "name": "Moringa",
@@ -222,7 +279,10 @@
       "hindi_name": "Moringa",
       "description": "Nutritive herb with antioxidant and metabolic support.",
       "aliases": ["moringa oleifera"],
-      "contraindications": []
+      "contraindications": [],
+      "cautioned_age_groups": ["child", "elderly"],
+      "contraindicated_age_groups": [],
+      "age_notes": "Prefer moderated use and individualized dosing at age extremes."
     }
   ],
   "symptoms": [

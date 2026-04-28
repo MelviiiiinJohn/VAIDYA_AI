@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Axios client for FastAPI backend
 const client = axios.create({
-  baseURL: 'http://localhost:8002', // backend URL
+  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:8000',
   timeout: 20000,
 });
 

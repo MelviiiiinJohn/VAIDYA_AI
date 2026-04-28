@@ -494,6 +494,12 @@ class RecommendPipelineRequest(BaseModel):
         default_factory=list,
         description="Known conditions for contraindication filtering (e.g. Pregnancy)",
     )
+    age: Optional[int] = Field(
+        None,
+        ge=0,
+        le=130,
+        description="Optional user age for age-based herb safety filtering.",
+    )
     language: str = Field(default="en", description="ISO-639-1 language code")
 
 
@@ -534,6 +540,7 @@ class SafetyCheckRequest(BaseModel):
     """POST /safety-check — body."""
     herbs: list[str] = Field(default_factory=list)
     conditions: list[str] = Field(default_factory=list)
+    age: Optional[int] = Field(default=None, ge=0, le=130)
     severity: str = Field(default="mild", examples=["mild", "moderate", "severe"])
 
 

@@ -318,7 +318,12 @@ async def safety_check(body: SafetyCheckRequest):
     checker = get_checker()
     # Minimal structure for the safety checker: [{'herb_name': ...}] so it can match contraindications if present.
     herbs = [{"herb_name": h} for h in body.herbs]
-    res = checker.check(herbs=herbs, user_conditions=body.conditions, severity_level=body.severity)
+    res = checker.check(
+        herbs=herbs,
+        user_conditions=body.conditions,
+        severity_level=body.severity,
+        age=body.age,
+    )
     return SafetyResult(
         safe=bool(res.get("safe", False)),
         escalate=bool(res.get("escalate", False)),
@@ -505,6 +510,7 @@ async def recommend(body: RecommendPipelineRequest):
         symptom_text=processed_text,
         prakriti_type=body.prakriti_type,
         conditions=body.conditions,
+        age=body.age,
         language="en",
     )
     return RecommendationResult(**result)

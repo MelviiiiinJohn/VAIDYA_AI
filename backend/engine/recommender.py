@@ -113,6 +113,7 @@ class Recommender:
         symptom_text: str,
         prakriti_type: str | None = None,
         conditions: list[str] | None = None,
+        age: int | None = None,
         language: str = "en",
     ) -> dict[str, Any]:
         """
@@ -158,6 +159,7 @@ class Recommender:
                 "contraindications": h.contraindications,
                 "sources": h.sources,
                 "relationship_path": h.relationship_path,
+                **(getattr(h, "properties", {}) or {}),
             }
             for h in (hybrid.recommended_herbs or [])
         ]
@@ -176,7 +178,12 @@ class Recommender:
 
         # Safety filtering by conditions
         checker = get_checker()
-        safety = checker.check(herbs=herbs, user_conditions=conditions, severity_level=severity_level)
+        safety = checker.check(
+            herbs=herbs,
+            user_conditions=conditions,
+            severity_level=severity_level,
+            age=age,
+        )
         safe_herbs = safety.get("safe_herbs", [])
 
         top_herbs = (safe_herbs or [])[:3]

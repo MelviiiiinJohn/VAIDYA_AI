@@ -272,7 +272,10 @@ class HybridRetriever:
                         properties={
                             k: v for k, v in h.items()
                             if k not in ("herb", "relationship", "description")
-                            and isinstance(v, str) and v
+                            and (
+                                (isinstance(v, str) and v)
+                                or (isinstance(v, list) and v)
+                            )
                         },
                         relationship_path=path,
                         contraindications=contras,
