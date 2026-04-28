@@ -1,0 +1,13 @@
+TITLE: A progressive review of Sandhana kalpana (Biomedical fermentation): An advanced innovative dosage form of Ayurveda.
+PMID: 22529661
+DOI: 10.4103/0974-8520.93925
+JOURNAL: Ayu
+YEAR: 2011
+AUTHORS: Anand Chaudhary; Neetu Singh; Madhuri Dalvi; Asmita Wele
+KEYWORDS: Arishta; Asava; Sandhana kalpana; ethyl alcohol; fermentation; quality control
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22529661/
+
+ABSTRACT:
+Sandhana kalpana (biomedical fermented formulations) are one of the best dosage forms of Ayurveda in practice since thousands of years. In order to prepare these medicaments, certain sets of conditions are prearranged, which lead to fermentation. Thus, products bequeath with self-generated ethyl alcohol, which potentiate these preparations (Asava-Arishta), pharmaceutically and therapeutically. Commonly, medicinal and commercial components of these formulations are prompting many researchers to contribute in manufacturing, quality control, safety, and efficacy of these formulations. To cope up with this, literature related to Asava-Arishta has been surveyed from the Vedic period to recent publications of Government of India, ie, Ayurvedic Formulary of India, and presented briefly here. In this review paper, we have discussed pioneering facts such as nature and amount of carbohydrate, type of containers, optimum temperature, variety and relevance of initiator of fermentation, manufacturing, regulatory rules, and business aspects of Asava-Arishta. After going through this basic information, any academician or researcher may show a way to further strengthen this dosage form.

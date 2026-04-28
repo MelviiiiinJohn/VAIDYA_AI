@@ -1,0 +1,12 @@
+TITLE: Ayurvedic medicine.
+PMID: 6660208
+DOI: 
+JOURNAL: The American journal of Chinese medicine
+YEAR: 1983
+AUTHORS: A A Concon
+KEYWORDS: 
+MESH_TERMS: Humans; Medicine, Ayurvedic
+PUBLICATION_TYPES: Letter
+URL: https://pubmed.ncbi.nlm.nih.gov/6660208/
+
+ABSTRACT:

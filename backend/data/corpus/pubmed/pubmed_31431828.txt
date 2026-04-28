@@ -1,0 +1,14 @@
+TITLE: Use of Ayurveda in the Treatment of Type 2 Diabetes Mellitus.
+PMID: 31431828
+DOI: 10.1177/2164956119861094
+JOURNAL: Global advances in health and medicine
+YEAR: 2019
+AUTHORS: Allison Gordon; Zankhana Buch; Vanessa Baute; Remy Coeytaux
+KEYWORDS: Ayurveda; Ayurvedic; diabetes; diet; lifestyle; type 2 diabetes mellitus
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/31431828/
+
+ABSTRACT:
+BACKGROUND: Ayurveda is an ancient medicine practice that is emerging in the United States as a complementary and alternative treatment for chronic illness. Type 2 diabetes is a chronic illness that has major long-term implications for individuals suffering from the disease as well as the health-care system as a whole. Modifications in diet, exercise, and lifestyle are all important factors in successful treatment of type 2 diabetes and are incorporated into the ancient Indian medicinal practice of Ayurveda.Review Summary: This review summarizes the available evidence for the use of Ayurvedic therapies in the treatment of type 2 diabetes. For the treatment of type 2 diabetes, Ayurvedic practices primarily emphasizes the use of herbal supplements; however, exercise, weight management, and various supplemental procedures are included in Ayurvedic practices. The goal of Ayurvedic practices on the treatment of type 2 diabetes like in Western medicine focuses on bringing the hemoglobin A1c (HbA1c) value into a therapeutic range. Where Ayurveda differs is that it looks at the functionality of a person in the context of striking a balance between the life forces or doshas that each individual possesses. Finally, this article includes a case study received from AyurVAID clinic in Bangalore, India that details the specific Ayurvedic intervention used in a patient, bringing his HbA1c from a level of 11.2 to 5.7 over the course of 9 months.
+CONCLUSION: Patients with type 2 diabetes may inquire about current complementary and alternative therapies available for the treatment of their disease. Awareness of such modalities is necessary for effective patient counseling and care. The benefits of offering a wide array of treatment options include possible reduction of HbA1c and of comorbidities with adjunct use of supplements and mind-body practices.

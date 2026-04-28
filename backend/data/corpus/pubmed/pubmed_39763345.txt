@@ -1,0 +1,13 @@
+TITLE: A Systematic Review on Safety and Efficacy of Ayurvedic Interventions in Hemiplegia (Pakshaghata).
+PMID: 39763345
+DOI: 10.1177/2515690X241304523
+JOURNAL: Journal of evidence-based integrative medicine
+YEAR: 2025
+AUTHORS: Akashlal M; Pratibha P Nair; Devi R Nair; Azeem Ahmad; B Chandrasekhararao; D Sudhakar; Srikanth Narayanam; Rabinarayan Acharya
+KEYWORDS: Ayurveda; CVA; Pakshaghata; hemiplegia; stroke; systematic review
+MESH_TERMS: Humans; Medicine, Ayurvedic; Hemiplegia; Randomized Controlled Trials as Topic
+PUBLICATION_TYPES: Journal Article; Systematic Review
+URL: https://pubmed.ncbi.nlm.nih.gov/39763345/
+
+ABSTRACT:
+The study's objective is to conduct a comprehensive systematic review for assessing the safety and efficacy of Ayurvedic interventions in managing hemiplegia/Pakshaghata. The study involved a search across multiple online databases and online clinical trial registries. Additionally, major Ayurveda postgraduate institutes were contacted to acquire unpublished trial data related to hemiplegia/Pakshaghata. The review covered articles published until July 2023. Two reviewers independently performed data extraction and risk of bias assessment. The risk of bias assessment utilised the RoB 2 tool for randomised trials and the ROBINS-I tool for non-randomised trials. The screening process identified 28 articles from online databases and two dissertations from online repositories. However, practical challenges prevented access to grey literature from Ayurveda institutes. The 30 studies selected for this review, comprises nine randomised controlled trials (RCTs), eight non-randomised comparative trials, and thirteen pre-post studies. Quantitative analysis was unfeasible due to inadequate studies, leading to a qualitative analysis. All studies, except one, exhibited substantial bias upon risk of bias assessment. Moreover, most studies demonstrated methodological weaknesses attributed to a lack of masking, improper sampling techniques, non-validated outcome measurement tools, inadequate follow-up procedures, and confounding factors. The trials frequently did not document safety parameters, adverse events (AE), and adverse drug reactions (ADR). Current review could not definitively establish the efficacy and safety of Ayurvedic interventions in hemiplegia/Pakshaghata. Hence, the authors strongly advocate for good quality research incorporating proper methodology.

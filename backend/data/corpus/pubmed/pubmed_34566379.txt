@@ -1,0 +1,17 @@
+TITLE: A compendious review of Chitraka Haritaki Avaleha - A polyherbal Ayurveda formulation for bronchial asthma.
+PMID: 34566379
+DOI: 10.4103/ayu.AYU_340_20
+JOURNAL: Ayu
+YEAR: 2020
+AUTHORS: Sagar Mahendrabhai Bhinde; Sonam Sagar Bhinde; Virendra K Kori; Kalpana S Patel
+KEYWORDS: Analytical study Chitraka Haritaki; confection; organoleptic parameter; pH value; physico-chemical
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/34566379/
+
+ABSTRACT:
+INTRODUCTION: Avaleha (confection) is an unique dosage form of Ayurvedic pharmaceutics, which is frequently prescribed in various disorders and especially in respiratory disorders. Chitraka Haritaki Avaleha (CHA) is one such formulation being used extensively by Ayurveda physicians for bronchial asthma, despite its classical use in various other disorders too. CHA was first time described by Vrindamadhava in the 9th century and had been amended for many times till today. Because of its demand, many pharmaceutical companies are also manufacturing it, and is freely available in the market.
+AIM: The aim is to screen and compile references pertaining to composition, method of preparation, therapeutic uses, organoleptic, and physico-chemical parameters of CHA from different classics and original research articles.
+MATERIALS AND METHODS: Description of CHA was extensively reviewed from Vrindamadhava, Chakradatta, Vangasena, Gadanigraha, Yogatarangini, Bhaishjya Ratnavali and Yogaratnakara. Synonyms, Rasapanchaka (Ayurveda principles of drug action), and Dosha Karma (therapeutic attributes) of ingredients were compiled from Bhavaprakasha Nighantu. Organoleptic and physicochemical parameters were compiled from original research articles, searched from PubMed, Google Scholar, and Research Gate.
+RESULTS: Variations in formulation name, ingredients, method of preparation, therapeutic indications and Anupana (adjuvant) was observed in the classical texts. Value of water-soluble extracts and pH of analytical study was found different than Ayurveda Pharmacopeia of India standards.
+CONCLUSION: Screening through various texts revealed that CHA has been mentioned in seven classical treatises and two gazetted texts with amendments which indicate its high demand and clinical efficacy in bronchial asthma along with other diseases. Disparity found in analytical parameters indicates the need of standardization of pharmaceutical process.

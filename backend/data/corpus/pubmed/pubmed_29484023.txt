@@ -1,0 +1,13 @@
+TITLE: Integrative Dermatology - The Use of Herbals and Nutritional Supplements to Treat Dermatological Conditions.
+PMID: 29484023
+DOI: 10.3889/oamjms.2018.041
+JOURNAL: Open access Macedonian journal of medical sciences
+YEAR: 2018
+AUTHORS: Michael Tirant; Torello Lotti; Serena Gianfaldoni; Georgi Tchernev; Uwe Wollina; Philip Bayer
+KEYWORDS: Ayurvedic Medicine; Complementary Medicine; Herbals; Integrative Dermatology; Integrative Medicine; Integrative Therapy; Nutritional Medicine; Traditional Chinese Medicine; Unconventional therapy; Western Herbal Medicine
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/29484023/
+
+ABSTRACT:
+From humble beginnings at the dawn of time to it's advanced and successful status today, this essay traces the history of natural medicine and the development of integrated dermatology to what it is today. Some of the most well-known natural (international and Australian) products with an application in dermatology are discussed. The history and functions of the Psoriasis Eczema Clinic and the products developed by its founder, Prof. Michael Tirant, are explained.

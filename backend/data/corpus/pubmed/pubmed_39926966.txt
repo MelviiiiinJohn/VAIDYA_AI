@@ -1,0 +1,13 @@
+TITLE: Management of Spinocerebellar Ataxia through Ayurveda-A Case Report.
+PMID: 39926966
+DOI: 10.4103/jpbs.jpbs_957_24
+JOURNAL: Journal of pharmacy & bioallied sciences
+YEAR: 2024
+AUTHORS: Punam Sawarkar; Natasha Yadav; Gaurav Sawarkar
+KEYWORDS: Ataxia; SARA; shaman chikitsa; shodhana chikitsa; spinocerebellar
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/39926966/
+
+ABSTRACT:
+Spinocerebellar ataxias (SCA) are neurodegenerative disorders marked by progressive cerebellar ataxia, impacting balance, motor coordination, and ocular function due to degeneration. This study evaluated Shodhana Chikitsa and Shaman Chikitsa (purification and symptomatic treatments) for SCA. A 27-year-old man with SCA, showing symptoms like swaying, poor balance, and slurred speech, was referred to the Panchakarma OPD at Ayurveda Hospital, Salod, Wardha. He underwent a comprehensive regimen, including full-body massage with herbal poultices (Patrapottali and Shashtishali Swedana), nasal instillation with medicated oil (Marsha Nasya), and a medicated enema with decoctions and oil, along with oral medications, such as Yogaraja Guggulu, Rasnasaptaka Qwath, Cap Neuron Plus, Agnitundi Vati, and Mahavatavidhwansa Rasa, for two months. Panchtikta Ksheer Vasti (medicated milk enema) was given for eight days. Significant improvements in symptoms and the Scale for Assessment and Rating of Ataxia (SARA) score were observed, suggesting that Ayurvedic treatments may be effective for SCA, warranting further research.

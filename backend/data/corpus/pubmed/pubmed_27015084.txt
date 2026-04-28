@@ -1,0 +1,13 @@
+TITLE: Highly Diastereoselective Route to α-Glucosidase Inhibitors, Neosalacinol and Neoponkoranol.
+PMID: 27015084
+DOI: 10.1021/acs.joc.5b02894
+JOURNAL: The Journal of organic chemistry
+YEAR: 2016
+AUTHORS: Genzoh Tanabe; Youya Matsuda; Misato Oka; Yousuke Kunikata; Nozomi Tsutsui; Weija Xie; Gorre Balakishan; Mumen F A Amer; Shinsuke Marumoto; Osamu Muraoka
+KEYWORDS: 
+MESH_TERMS: Cyclization; Glycoside Hydrolase Inhibitors; Plant Extracts; Salacia; Stereoisomerism; Structure-Activity Relationship; Sugar Alcohols; Sulfates; Sulfides; Thiophenes
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/27015084/
+
+ABSTRACT:
+A facile and highly diastereoselective route to potent natural α-glucosidase inhibitors, i.e., neosalacinol (4) and neoponkoranol (6), isolated from the traditional Ayurvedic medicine "Salacia" was developed by intramolecular cyclization of appropriately substituted sulfides (9 and 12).

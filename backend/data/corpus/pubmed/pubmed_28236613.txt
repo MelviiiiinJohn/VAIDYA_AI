@@ -1,0 +1,13 @@
+TITLE: Ayurvedic Profiling of Alzheimer's Disease.
+PMID: 28236613
+DOI: 
+JOURNAL: Alternative therapies in health and medicine
+YEAR: 2017
+AUTHORS: Dale E Bredesen; Rammohan V Rao
+KEYWORDS: 
+MESH_TERMS: Alzheimer Disease; Humans; India; Medicine, Ayurvedic
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/28236613/
+
+ABSTRACT:
+Alzheimer's disease (AD) is an age-associated, progressive neurodegenerative disease that is characterized by severe memory loss, personality changes, and an overall decline in cognitive function. The cause of AD is not yet completely defined and efforts to find a cure for it have so far been disappointing. AD is one of the most significant health care problems nationally and globally. Recently, we described a personalized therapeutic approach called metabolic enhancement for neurodegeneration (MEND) that successfully reversed the cognitive decline in patients with early AD. The magnitude of the improvement was exceptional, providing testimony to the fact that a personalized and programmatic approach to cognitive decline is highly effective. Ayurveda is a personalized system of traditional medicine native to India and the Indian subcontinent. Although a direct reference to AD in the ancient Ayurvedic literature is missing, concepts including forgetfulness, memory loss, and brain cell loss have been described. Using the clinical information and the metabolic profiling of AD individuals we recently reported using the MEND program, we now describe in this commentary, 3 subtypes of AD based on the Ayurvedic interpretation. Ayurvedic profiling of patients with AD reveals 3 readily distinguishable subtypes, namely Vata, Pitta, and Krimi, which will prove useful in patients with cognitive decline and those at risk for such decline from the standpoint of specific subtype-based Ayurvedic intervention.

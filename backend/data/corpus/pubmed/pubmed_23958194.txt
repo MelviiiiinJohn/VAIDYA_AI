@@ -1,0 +1,13 @@
+TITLE: Examining the cognitive effects of a special extract of Bacopa monniera (CDRI08: Keenmnd): a review of ten years of research at Swinburne University.
+PMID: 23958194
+DOI: 10.18433/j35g6m
+JOURNAL: Journal of pharmacy & pharmaceutical sciences : a publication of the Canadian Society for Pharmaceutical Sciences, Societe canadienne des sciences pharmaceutiques
+YEAR: 2013
+AUTHORS: Con Stough; Andrew Scholey; Vanessa Cropley; Keith Wesnes; Andrea Zangara; Matthew Pase; Karen Savage; Karen Nolidin; Justine Lomas; Luke Downey
+KEYWORDS: 
+MESH_TERMS: Animals; Australia; Bacopa; Cognition; Humans; Nootropic Agents; Plant Extracts; Universities
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/23958194/
+
+ABSTRACT:
+Bacopa monniera (EBm), an Indian aquatic herb, has been used in traditional Ayurvedic medicine for centuries for indications related to memory and inflammation. More recently specific extracts of EBm have emerged that have been subjected to rigorous in vitro, animal and now human clinical trials. In this paper we discuss some of these studies with special reference to mechanisms and efficacy of a special extract of Bacopa (CDRI08). Studies using this extract indicate that CDRI08 has several modes of action on the human brain. Promising indications for use in humans include improving cognition in the elderly and in patients with neurodegenerative disorders.

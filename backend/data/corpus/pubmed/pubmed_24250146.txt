@@ -1,0 +1,17 @@
+TITLE: The hypolipidemic activity of Ayurvedic medicine, Arogyavardhini vati in Triton WR-1339-induced hyperlipidemic rats: A comparison with fenofibrate.
+PMID: 24250146
+DOI: 10.4103/0975-9476.118707
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2013
+AUTHORS: Gajendra Kumar; Amita Srivastava; Surinder Kumar Sharma; Yogendra Kumar Gupta
+KEYWORDS: Arogyavardhini vati; Triton WR-1339; atherogenic index; hypolipidemia; oxidative stress
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/24250146/
+
+ABSTRACT:
+BACKGROUND: Hyperlipidemia is a major risk factor of coronary heart disease. Currently available hypolipidemic drugs have been associated with number of side effects. Arogyavardhini vati, an Ayurvedic polyherbal formulation has been used for liver disorders. Therefore, present study was designed to evaluate the effect of Arogyavardhini vati in Triton WR-1339-induced hyperlipidemia in rats.
+OBJECTIVES: Anti-hyperlipidemic activity evaluation of Arogyavardhini vati against Triton WR-1339-induced hyperlipidemia in rats.
+MATERIALS AND METHODS: Overnight fasted male Wistar rats (150-200 g) were randomly divided into normal control group [4% Dimethyl Sulfoxide (DMSO), i.p.], positive control group (Triton WR-1339 in 4% DMSO, 400 mg/kg, i.p.), standard drug treated (fenofibrate 65 mg/kg, p.o. for 7 days after inducing hyperlipidemia) and Arogyavardhini vati treated (50, 100, 200 mg/kg, p.o. for 7 days after inducing hyperlipidemia). Rat doses were calculated by extrapolating the equivalent human dose (therapeutic dose, sub-maximum, and maximum dose). Serum total cholesterol, triglyceride, low-density lipoprotein (LDL), high-density lipoprotein HDL, liver malondialdehyde (MDA), and glutathione (GSH) levels were estimated at end of experiments.
+RESULTS: Arogyavardhini vati significantly decreased serum cholesterol, triglyceride, LDL, and C-reactive protein (CRP) and significantly increased serum HDL in a dose-dependent manner. Decreased MDA and increased GSH levels in liver were observed at all doses of Arogyavardhini vati (50, 100, 200 mg/kg) and fenofibrate-treated groups when compared with Triton-treated group. Atherogenic Index (AI) level was significantly decreased in fenofibrate and Arogyavardhini vati (200 mg/kg) treated rats when compared with normal control.
+CONCLUSION: Arogyavardhini vati, a traditionally used Ayurvedic medicine may be a useful therapy for hypercholesterolemia through reducing oxidative stress (decreasing MDA and increasing GSH) and lipid levels.

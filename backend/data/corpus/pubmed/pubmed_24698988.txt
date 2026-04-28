@@ -1,0 +1,13 @@
+TITLE: Ayurveda for chemo-radiotherapy induced side effects in cancer patients.
+PMID: 24698988
+DOI: 
+JOURNAL: Journal of stem cells
+YEAR: 2013
+AUTHORS: Kashinath Metri; Hemant Bhargav; Praerna Chowdhury; Prasad S Koka
+KEYWORDS: 
+MESH_TERMS: Chemoradiotherapy; Humans; Medicine, Ayurvedic; Models, Biological; Neoplasms; Neoplastic Stem Cells
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/24698988/
+
+ABSTRACT:
+Chemotherapy drugs and radiotherapy are highly toxic and both damage adjacent healthy cells. Side effects may be acute (occurring within few weeks after therapy), intermediate or late (occurring months or years after the therapy). Some important side effects of chemotherapy are: nausea, vomiting, diarrhea, mucositis, alopecia, constipation etc; whereas radiation therapy though administered locally, can produce systemic side effects such as fatigue, anorexia, nausea, vomiting, alteration in the taste, sleep disturbance, headache, anemia, dry skin, constipation etc. Late complications of these therapies also include pharyngitis, esophagitis, laryngitis, persistent dysphagia, fatigue, hepatotoxicity, infertility and cognitive deficits. These arrays of side effects have a devastating effect on the quality of life of cancer survivors. Due to the inadequacy of most of the radio-protectors and chemo-protectors in controlling the side effects of conventional cancer therapy the complementary and alternative medicines have attracted the view of researchers and medical practitioners more recently. This review aims at providing a comprehensive management protocol of above mentioned chemo-radiotherapy induced side effects based on Ayurveda, which is an ancient system of traditional medicine practiced in Indian peninsula since 5000 BC. When the major side effects of chemo-radiotherapy are looked through an ayurvedic perspective, it appears that they are the manifestations of aggravated pitta dosha, especially under the group of disorders called Raktapitta (haemorrhage) or Raktadushti (vascular inflammation). Based on comprehensive review of ancient vedic literature and modern scientific evidences, ayurveda based interventions are put forth. This manuscript should help clinicians and people suffering from cancer to combat serious chemo-radiotherapy related side effects through simple but effective home-based ayurveda remedies. The remedies described are commonly available and safe. These simple ayurveda based solutions may act as an important adjuvant to chemo-radiotherapy and enhance the quality of life of cancer patients.

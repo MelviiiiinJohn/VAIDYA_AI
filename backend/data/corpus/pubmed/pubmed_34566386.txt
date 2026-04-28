@@ -1,0 +1,17 @@
+TITLE: Understanding the etiopathogenesis and diagnosis of malignancy in the framework of Ayurveda: A review based on experience of working in an institute of oncology.
+PMID: 34566386
+DOI: 10.4103/ayu.AYU_45_18
+JOURNAL: Ayu
+YEAR: 2020
+AUTHORS: B V Kumaraswamy
+KEYWORDS: Arbuda; Dushi Visha; Granthi; Gulma; cancer; malignancy
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/34566386/
+
+ABSTRACT:
+BACKGROUND: The etiopathogenesis and diagnosis of cancer has intrigued modern oncology researchers for decades, and it is still a rapidly growing area in medicine. Cancer is not a single disease, but rather a collection of related diseases which is diagnosed on the basis of aberrant cellular changes. Since this is established by the modern medical science, it becomes important to understand it from the perspective of Ayurveda. Despite the fact that there are a few endeavors in this area, there is no common agreement among the experts. The current article is an effort to fulfill this knowledge gap.
+AIMS AND OBJECTIVES: To understand the cancer systematically in the frame work of Ayurveda and propose its probable Samprapti (pathogenic process) based on clinical observations.
+MATERIALS AND METHODS: It is based on the clinical observation and detailed examination of 400 cancer patients, following modern and Ayurvedic methods in an institution dedicated to oncology.
+RESULTS: After careful study of each type of cases of cancer at its all stages to understand the natural history and clinical behavior, Ayurvedic pathogenesis, diagnosis with possible etiologic association has been arrived at. Three main conditions, namely Udara (enlargement of abdomen), Gulma (lump in abdomen) and Vidradhi (abscess) can be equated with cancer.
+CONCLUSION: Modern diagnosis of cancer cannot be equated with any single disease entity mentioned in the Ayurvedic literature. Udara-Gulma-Vidradhi is the abdominal tumors present as benign and possess cancerous potential.

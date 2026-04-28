@@ -1,0 +1,13 @@
+TITLE: Developing a culture-specific tool to assess postnatal depression in the Indian community.
+PMID: 12732834
+DOI: 10.12968/bjcn.2003.8.4.11194
+JOURNAL: British journal of community nursing
+YEAR: 2003
+AUTHORS: Fiona Mantle
+KEYWORDS: 
+MESH_TERMS: Attitude to Health; Depression, Postpartum; Female; Humans; India; Medicine, Ayurvedic; Nursing Assessment; Nursing Evaluation Research; Psychiatric Status Rating Scales; Transcultural Nursing; United Kingdom
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/12732834/
+
+ABSTRACT:
+Postnatal depression is a serious and debilitating condition which affects, at a conservative estimate, 10% of postnatal mothers. It can be difficult to identify due to the reluctance of some women to acknowledge their feelings. The Edinburgh Postnatal Depression Scale was developed to facilitate the elicitation of negative mood, however, it does not translate adequately into other languages or cultures. To address this problem the dosha assessment tool for postnatal depression was developed. This tool is aimed at women who are more familiar with the concepts of Ayurvedic medicine, one of the key medical systems of the Indian subcontinent. Although not yet evaluated, the tool goes some way towards the development of a culturally specific screening tool for this condition.

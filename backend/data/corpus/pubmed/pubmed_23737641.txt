@@ -1,0 +1,13 @@
+TITLE: Rasayana drugs from the Ayurvedic system of medicine as possible radioprotective agents in cancer treatment.
+PMID: 23737641
+DOI: 10.1177/1534735413490233
+JOURNAL: Integrative cancer therapies
+YEAR: 2013
+AUTHORS: Manjeshwar Shrinath Baliga; Sharake Meera; Lalit Kumar Vaishnav; Suresh Rao; Princy Louis Palatty
+KEYWORDS: Ayurveda; Rasayana drugs; cancer; polyherbal preparations; radiation protection
+MESH_TERMS: Animals; Humans; Medicine, Ayurvedic; Neoplasms; Phytotherapy; Plant Extracts; Radiation Tolerance; Radiation-Protective Agents
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/23737641/
+
+ABSTRACT:
+The use of ionizing radiation, which is the cornerstone of cancer treatment, is compromised by the radiosensitivity of normal tissues. A chemical that can give selective benefit to the normal cells against the deleterious effects of ionizing radiation has been a long-sought goal. However, most of the compounds studied have shown inadequate clinical application owing to their inherent toxicity, undesirable side effects, and high cost. Studies carried out in the past 2 decades have shown that some of the classical Indian Ayurvedic drugs (Amritaprasham, Ashwagandha Rasayana, Brahma Rasayana, Chyavanprasha, Narasimha Rasayana, and Triphala Churna) possess radioprotective effects. In the current review, an attempt is made to summarize the radioprotective observations of these Ayurvedic drugs and the mechanisms responsible for the radioprotective effects.

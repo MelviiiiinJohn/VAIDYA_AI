@@ -1,0 +1,13 @@
+TITLE: Lignin nanoparticles from Ayurvedic industry spent materials: Applications in Pickering emulsions for curcumin and vitamin D3 encapsulation.
+PMID: 38970952
+DOI: 10.1016/j.foodchem.2024.140284
+JOURNAL: Food chemistry
+YEAR: 2024
+AUTHORS: Billu Abraham; Heeba Shakeela; Leena P Devendra; K B Arun; K Vasanth Ragavan; Charles Brennan; Nitin Mantri; Benu Adhikari; P Nisha
+KEYWORDS: Ayurveda industry; Curcumin; Lignin nanoparticles; Pickering nanoemulsions; Vitamin D(3)
+MESH_TERMS: Curcumin; Nanoparticles; Lignin; Emulsions; Cholecalciferol; Mice; Particle Size; Animals; Drug Compounding; RAW 264.7 Cells; Plant Extracts; Waste Products; Rats; Industrial Waste
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/38970952/
+
+ABSTRACT:
+Lignin nanoparticles (LNP), extracted from spent materials of Dashamoola Arishta (Ayurvedic formulation), shared a molecular weight of 14.42 kDa with commercial lignin. Processed into LNPs (496.43 ± 0.54 nm) via planetary ball milling, they demonstrated stability at pH 8.0 with a zeta potential of -32 ± 0.27 mV. Operating as Pickering particles, LNP encapsulated curcumin and vitamin D3 in sunflower oil, forming LnE + Cu + vD3 nanoemulsions (particle size: 347.40 ± 0.71 nm, zeta potential: -42.27 ± 0.72 mV) with high encapsulation efficiencies (curcumin: 87.95 ± 0.21%, vitamin D3: 72.66 ± 0.11%). The LnE + Cu + vD3 emulsion exhibited stability without phase separation over 90 days at room (27 ± 2 °C) and refrigeration (4 ± 1 °C) temperatures. Remarkably, LnE + Cu + vD3 exhibited reduced toxicity, causing 29.32% and 34.99% cell death in L6 and RAW264.7 cells respectively, at the highest concentration (50 μg/mL). This underscores the potential valorization of Ayurvedic industry spent materials for diverse industrial applications.

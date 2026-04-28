@@ -1,0 +1,13 @@
+TITLE: Optimizing Health - Integrative Medicine & Poor Performance.
+PMID: 36244943
+DOI: 10.1016/j.cveq.2022.08.001
+JOURNAL: The Veterinary clinics of North America. Equine practice
+YEAR: 2022
+AUTHORS: Kimberly Henneman
+KEYWORDS: Acupuncture; Ayurvedic medicine; Chiropractic; Herbal medicine; Homeopathy; Manual therapy; Osteopathy; Traditional Asian (Chinese) veterinary medicine
+MESH_TERMS: Animals; Horses; Integrative Medicine; Complementary Therapies; Horse Diseases
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/36244943/
+
+ABSTRACT:
+Addressing poor performance issues in horses is a common yet challenging request to veterinarians. Often, there are limited field diagnostic or therapy choices. Growing lay popularity in integrative therapies, as well as increasing clinical incorporation, is creating more awareness of their clinical applications. Many modalities are showing increasing evidence of positive outcomes with minimal harm, but additional safety and efficacy evaluation is needed. Integrative modalities have unique ways of perceiving disease patterns that are different from more modern approaches, and these different perspectives can be used diagnostically and therapeutically either combined with more conventional approaches, or when those approaches fall short.

@@ -1,0 +1,13 @@
+TITLE: Rehabilitative potential of Ayurveda for neurological deficits caused by traumatic spinal cord injury.
+PMID: 24812477
+DOI: 10.4103/0975-9476.128868
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2014
+AUTHORS: Sanjeev Rastogi
+KEYWORDS: Practice-based evidence; patient centered outcome; quadriplegia; rehabilitation; spinal cord injury
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/24812477/
+
+ABSTRACT:
+Spinal cord injury (SCI) is associated with worst outcomes and requires a prolonged rehabilitation. Ayurvedic indigenous methods of rehabilitation are often utilized to treat such conditions. A case of SCI was followed up for 3 months upon an Ayurvedic composite intervention and subsequently reported. The composite treatment plan involved Ayurvedic oral medications as well as a few selected external and internal pancha karma procedures. A substantial clinical and patient centered outcome improvement in existing neurological deficits and quality of life was observed after 3 months of the Ayurvedic treatment given to this case.

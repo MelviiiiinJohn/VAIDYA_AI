@@ -1,0 +1,13 @@
+TITLE: Identification of authentic Phyllanthus amarus species in India.
+PMID: 38315581
+DOI: 10.1080/14786419.2024.2313190
+JOURNAL: Natural product research
+YEAR: 2025
+AUTHORS: Ashish A Chinchansure; Apurva Anugamini; Ananda L; Rekha Patel
+KEYWORDS: HPTLC; Phyllanthus amarus; authentication; identification; macroscopy; microscopy
+MESH_TERMS: Phyllanthus; India; Medicine, Ayurvedic; Chromatography, Thin Layer; Chromatography, High Pressure Liquid; Plants, Medicinal
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/38315581/
+
+ABSTRACT:
+The Phyllanthus is a plant used in the traditional Ayurvedic Medicine system and has more than 800 species. These species grow in the same area and there are chances of adulteration of other species and, incorrect identification may also lead to wrong reports. This study was attempted by Enovate Biolife Pvt. Ltd. to identify authentic Phyllanthus amarus. The nine raw material samples were collected from different populations/suppliers from various zones of India for the study. All the samples were analysed using microscopic and macroscopic ID, and by using the High Performance Thin Layer Chromatography (HPTLC) fingerprint method. The samples collected from the Central zone (Lucknow PA-08, Uttar Pradesh) and the Southern zone (Coimbatore PA-05, and Chennai PA-09, Tamil Nadu) of India were found to be authentic P. amarus by the mentioned identification methods.

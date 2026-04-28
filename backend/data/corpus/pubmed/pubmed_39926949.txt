@@ -1,0 +1,16 @@
+TITLE: Harnessing Ayurveda in Acute Management of Type 1 Trigeminal Neuralgia: Insights from a Single-Case Report.
+PMID: 39926949
+DOI: 10.4103/jpbs.jpbs_896_24
+JOURNAL: Journal of pharmacy & bioallied sciences
+YEAR: 2024
+AUTHORS: Rohit Arun Waskar; Ashvini Pardhekar; Mayuri Deshpande
+KEYWORDS: Anantavata; ayurveda; quality of life; trigeminal neuralgia
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/39926949/
+
+ABSTRACT:
+UNLABELLED: Trigeminal neuralgia causes severe facial pain, affecting daily life and leading to anxiety and depression. The latest classification differentiates between primary and secondary forms. Treatments, including anticonvulsants and surgery, have mixed results. Ayurveda links this condition to an excess of Vata dosha in the cranial nerves.
+AIM AND OBJECTIVES: To discover the potential of Ayurveda in the acute management of Type 1 trigeminal neuralgia.
+MATERIAL AND METHODS: A 41-year-old woman with intermittent pricking pain and tingling in the right lower jaw was diagnosed with Type 1 trigeminal neuralgia. She received Shamana and Shodhan Chikitsa as per Ayurvedic principles for 15 days.
+OBSERVATION AND RESULTS: Pain and shock-like sensations decreased, reducing the social fear of pain and improving quality of life. Transient numbness occurred early.

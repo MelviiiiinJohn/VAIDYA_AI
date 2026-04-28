@@ -1,0 +1,13 @@
+TITLE: Can the therapeutic gain of radiotherapy be increased by concurrent administration of Asian botanicals?
+PMID: 20042406
+DOI: 10.1177/1534735409356981
+JOURNAL: Integrative cancer therapies
+YEAR: 2010
+AUTHORS: Stephen M Sagar
+KEYWORDS: 
+MESH_TERMS: Animals; Antineoplastic Agents, Phytogenic; Chemotherapy, Adjuvant; Combined Modality Therapy; Drugs, Chinese Herbal; Humans; Models, Biological; Neoplasms; Radiation-Protective Agents; Radiation-Sensitizing Agents; Treatment Outcome
+PUBLICATION_TYPES: Evaluation Study; Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/20042406/
+
+ABSTRACT:
+Therapeutic gain by radiotherapy can be achieved through improved targeting, selectively sensitizing malignant cells, or protecting normal tissue. The majority of synthetic chemical radiation sensitizers and normal tissue protectors have proved to be too toxic at effective clinical doses. However, Asian botanicals (from both Chinese and Ayurvedic medicine) are being evaluated for their ability to improve therapeutic gain through the modulation of reactive oxygen species. An increase in the efficacy of radiotherapy on tumor tissue allows a reduction in the dose applied to normal tissues. In addition, some botanicals may selectively protect normal tissue or increase its repair following radiation therapy. The results are promising enough to consider clinical trials.

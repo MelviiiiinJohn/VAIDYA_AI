@@ -1,0 +1,13 @@
+TITLE: Ayurveda and gynecological disorders.
+PMID: 15652289
+DOI: 10.1016/j.jep.2004.10.020
+JOURNAL: Journal of ethnopharmacology
+YEAR: 2005
+AUTHORS: Atul N Jadhav; K K Bhutani
+KEYWORDS: 
+MESH_TERMS: Female; Genital Diseases, Female; Humans; Medicine, Ayurvedic; Phytotherapy; Plant Extracts; Plant Preparations; Plant Structures
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/15652289/
+
+ABSTRACT:
+The science of life--Ayurveda is practiced in India since time immemorial. Besides being cheap and easily available Ayurvedic drugs are considered safe. Moreover, there is surge in the interest in Ayurveda due to quest of alternative medicines. Many of the gynecological disorders being not reported to the physicians, are treated with household remedies in India. The science of Ayurveda deals with these issues in a systematic manner as evident from the classification of diseases available and the number of plant drugs or the combinations thereof available for the treatment. In the present article, Ayurvedic herbal formulations and single plant drugs used traditionally in treatment of gynecological disorders are described.

@@ -1,0 +1,13 @@
+TITLE: Rasayans and non-rasayans herbs: Future immunodrug - Targets.
+PMID: 24347916
+DOI: 10.4103/0973-7847.120506
+JOURNAL: Pharmacognosy reviews
+YEAR: 2013
+AUTHORS: Gaurav Mahesh Doshi; Hemant Devidas Une; Pradnya Palekar Shanbhag
+KEYWORDS: Active; cellular; humoral; immunization; innate; passive
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/24347916/
+
+ABSTRACT:
+Ayurvedic therapeutics describes vast number of medicinal herbs used as "Vyadhirodhak Chamatav" that has enlightened the application of herbs used as corner stone in various diseases especially those modulating the immune system. Ayurveda literature comprises of rasayana and non-rasayana herbs. Materia Medica entirely enriched with enormous data of rasayana medicinal herbs acting as immunomodulators in existence. However, as such there is no specific review of literature available for non-Rasayana herbs that have immense potential as immunomodulators. This review article empowers data on non-rasayana medicinal herbs as promising future target for immunotherapy.

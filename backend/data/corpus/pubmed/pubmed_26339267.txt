@@ -1,0 +1,13 @@
+TITLE: A Complex Multiherbal Regimen Based on Ayurveda Medicine for the Management of Hepatic Cirrhosis Complicated by Ascites: Nonrandomized, Uncontrolled, Single Group, Open-Label Observational Clinical Study.
+PMID: 26339267
+DOI: 10.1155/2015/613182
+JOURNAL: Evidence-based complementary and alternative medicine : eCAM
+YEAR: 2015
+AUTHORS: Manish V Patel; Kalapi B Patel; Shivenarain Gupta; Andreas Michalsen; Elmar Stapelfeldt; Christian S Kessler
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/26339267/
+
+ABSTRACT:
+Hepatic cirrhosis is one of the leading causes of death worldwide, especially if complicated by ascites. This chronic condition can be related to the classical disease entity jalodara in Traditional Indian Medicine (Ayurveda). The present paper aims to evaluate the general potential of Ayurvedic therapy for overall clinical outcomes in hepatic cirrhosis complicated by ascites (HCcA). In form of a nonrandomized, uncontrolled, single group, open-label observational clinical study, 56 patients fulfilling standardized diagnostic criteria for HCcA were observed during their treatment at the P. D. Patel Ayurveda Hospital, Nadiad, India. Based on Ayurvedic tradition, a standardized treatment protocol was developed and implemented, consisting of oral administration of single and compound herbal preparations combined with purificatory measures as well as dietary and lifestyle regimens. The outcomes were assessed by measuring liver functions through specific clinical features and laboratory parameters and by evaluating the Child-Pugh prognostic grade score. After 6 weeks of treatment and a follow-up period of 18 weeks, the outcomes showed statistically significant and clinically relevant improvements. Further larger and randomized trials on effectiveness, safety, and quality of the Ayurvedic approach in the treatment of HCcA are warranted to support these preliminary findings.

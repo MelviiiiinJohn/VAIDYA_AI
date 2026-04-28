@@ -1,0 +1,13 @@
+TITLE: Ayurveda: Science of life, genetics, and epigenetics.
+PMID: 29200745
+DOI: 10.4103/ayu.AYU_220_16
+JOURNAL: Ayu
+YEAR: 2016
+AUTHORS: Hari Sharma
+KEYWORDS: Ayurveda; Vedic; epigenetics; genetics
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/29200745/
+
+ABSTRACT:
+Ayurveda is a traditional system of medicine originated in the ancient Vedic times of India. This body of knowledge is found in well-documented texts such as the Charaka Samhita and Sushruta Samhita, and describes physiology and interrelated systems of the body, variations in human constitution, surgery, herbal use, and health-promoting recommendations. Ayurveda is translated as the "Science of Life;" Ayus = Life, and Veda = knowledge/science. The principles and treatment modalities have endured over time. For Ayurveda to be appreciated by Western medical researchers, this traditional system of medicine needs to be understood in terms of modern science. The current theories of physiology that support Ayurvedic approaches need to be explored. Herein, one approach of how the realm of epigenetics can help elucidate the mechanisms of Ayurveda has been described.

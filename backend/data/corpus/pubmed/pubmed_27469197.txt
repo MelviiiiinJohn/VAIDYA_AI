@@ -1,0 +1,17 @@
+TITLE: Screening of six Ayurvedic medicinal plants for anti-obesity potential: An investigation on bioactive constituents from Oroxylum indicum (L.) Kurz bark.
+PMID: 27469197
+DOI: 10.1016/j.jep.2016.07.070
+JOURNAL: Journal of ethnopharmacology
+YEAR: 2017
+AUTHORS: Priyanka Mangal; Pragyanshu Khare; Sneha Jagtap; Mahendra Bishnoi; Kanthi Kiran Kondepudi; Kamlesh Kumar Bhutani
+KEYWORDS: Adipogenesis; Ayurveda; Baicalein (PubChem CID: 5281605); Chrysin (PubChem CID: 5281607); Obesity; Oroxylin A (PubChem CID 5320315); Oroxylum indicum; Pancreatic lipase enzyme
+MESH_TERMS: 3T3-L1 Cells; Adipocytes; Adipogenesis; Animals; Anti-Obesity Agents; Bignoniaceae; CCAAT-Enhancer-Binding Protein-alpha; Cell Line; Flavanones; Flavonoids; India; Lipase; Medicine, Ayurvedic; Mice; Obesity; PPAR gamma; Plant Bark; Plant Extracts; Plants, Medicinal
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/27469197/
+
+ABSTRACT:
+ETHNOPHARMACOLOGICAL RELEVANCE: As an effort to identify newer anti-obesity lead(s) we have selected 13 plant materials from the six plant species which have been reported in Indian Ayurvedic medicine as remedy against complications affecting glucose and lipid homeostasis.
+AIM OF THE STUDY: In vitro screening of six Indian Ayurvedic medicinal plants on anti-adipogenic and pancreatic lipase (PL) inhibition potential followed by bioactivity guided isolation from most active plant material.
+MATERIALS AND METHODS: In vitro anti-adipogenic assay using 3T3-L1 preadipocytes and pancreatic lipase (PL) inhibition assay were performed for hexanes, dichloromethane, ethyl acetate and methanolic extracts of all the plant materials. Bioactivity guided isolation approach was used to identify active constituent for anti-adipogenesis and PL inhibition assay. Inhibition of lipid accumulation and adipogenic transcription factor was measured by oil Red 'O' staining and quantitative real-time PCR method respectively.
+RESULTS: Ethyl acetate extract of Oroxylum indicum bark was found to be most active in screening of anti-adipogenesis (59.12±1.66% lipid accumulation as compared to control at 50μg/mL dose) and PL inhibition (89.12±6.87% PL inhibition at 250μg/mL dose) assays. Further, three bioactive flavonoids were isolated and identified as oroxylin A, chrysin and baicalein from O. indicum bark. Oroxylin A, chrysin, and baicalein were inhibited lipid accumulation in 3T3-L1 preadipocytes (75.00±5.76%, 70.21±4.23% and 77.21±5.49% lipid accumulation respectively in comparison to control at 50μM dose) and PL enzyme (69.86±2.96%, 52.08±2.14% and 45.06±2.42% PL inhibition respectively at 250μg/mL dose). In addition, oroxylin A and chrysin also inhibited PPARγ and C/EBPα, major adipogenic transcription factors, in 3T3L-1 preadipocytes during adipogenesis process at 50μM dose.
+CONCLUSION: The present study augurs the anti-obesity potential of well practiced Ayurvedic herb O. indicum and its flavonoids.

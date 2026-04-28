@@ -1,0 +1,13 @@
+TITLE: Curiosity and Creative Experimentation Among Psychiatrists in India.
+PMID: 37713142
+DOI: 10.1007/s11013-023-09829-1
+JOURNAL: Culture, medicine and psychiatry
+YEAR: 2024
+AUTHORS: Claudia Lang; Murphy Halliburton
+KEYWORDS: Ayurveda; Creativity; India; Psychiatry; Ritual healing
+MESH_TERMS: Humans; India; Psychiatry; Medicine, Ayurvedic; Male; Psychiatrists
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/37713142/
+
+ABSTRACT:
+Medical anthropologists have not paid enough attention to the variation at the level of the individual practitioners of biomedicine, and anthropological critiques of biomedical psychiatry as it is practiced in settings outside the Global North have tended to depict psychiatrists in monolithic terms. In this article, we attempt to demonstrate that, at least in the case of India, some psychiatrists perceive limitations in the biomedical model and the cultural assumptions behind biomedical practices and ideologies. This paper focuses on three practitioners who supplement their own practices with local and alternative healing modalities derived from South Asian psychologies, philosophies, systems of medicine and religious and ritual practices. The diverging psychiatric practices in this paper represent a rough continuum. They range from a bold and confident psychiatrist who uses various techniques including ritual healing to another who yearns to incorporate more Indian philosophy and psychology in psychiatric practice and encourages students of ayurvedic medicine to more fully embrace the science they are learning to a less proactive psychiatrist who does not describe a desire to change his practice but who is respectful and accepting of ayurvedic treatments that some patients also undergo. Rather than simply applying a hegemonic biomedical psychiatry, these psychiatrists offer the possibility of a more locally-attuned, context sensitive psychiatric practice.

@@ -1,0 +1,13 @@
+TITLE: Confused mystification of Ayurvedic concepts.
+PMID: 40040399
+DOI: 10.20529/IJME.2024.083
+JOURNAL: Indian journal of medical ethics
+YEAR: 2025
+AUTHORS: G L Krishna
+KEYWORDS: 
+MESH_TERMS: Medicine, Ayurvedic; Humans; India
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/40040399/
+
+ABSTRACT:
+Charaka Samhita, the foremost of ayurvedic classics, categorically states that observations and inferences drawn therefrom are the primary means through which ayurvedic knowledge has been acquired and codified. It declares that, of all types of evidence, that vouched by direct observations is the most dependable. This being the case, it is baseless to suppose that ayurvedic knowledge was derived from the deep meditative experiences of ancient sages. The supposition, in addition to being a brazen insult to the reason-based (yukti-vyapashraya) character of classical ayurveda, has caused unspeakable damage to ayurveda's revival along evidence-based lines in current times.

@@ -1,0 +1,15 @@
+TITLE: Suspected Cutaneous Allergic Reactions with Ayurveda Medicine Punaranava Mandura: A Case Report.
+PMID: 38716496
+DOI: 10.2174/0115748863295706240409053145
+JOURNAL: Current drug safety
+YEAR: 2025
+AUTHORS: Suhitha Roseleena; Poonam Kholiya; N Chandan; Manish Barvaliya; Chandrashekhar Siddapur; Subarna Roy
+KEYWORDS: Allergy; ayurveda drugs; cutaneous adverse reaction; pharmacovigilance; punarnava mandura; rash.
+MESH_TERMS: Humans; Female; Medicine, Ayurvedic; Middle Aged
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/38716496/
+
+ABSTRACT:
+INTRODUCTION: With the increasing use of traditional medicine, there is a need to be vigilant in identifying and reporting adverse reactions associated with them. Punarnava Mandura is a commonly used Ayurvedic medicine for the treatment of anemia. It is well tolerated by the patients. To our knowledge, allergic reactions to Punarnava Mandura have not been reported in the literature. We reported a case of adverse cutaneous reaction, which was probably associated with Purnarnava Mandura.
+CASE PRESENTATION: A 60-year-old female patient developed skin rashes over her neck region after taking Punarnava Mandura and other drugs for osteoarthritis. She recovered upon withdrawal of all the medicines and treatment with anti-allergic drugs. The patient re-initiated treatment for joint pain except for Punarnava Mandura and completed the course without a recurrence of the event making the Punarnava Mandura the culprit drug.
+CONCLUSION: Punarnava Mandura may cause allergic reactions, and clinicians should keep such adverse reactions in mind when using traditional medicine and report them to increase the scientific literature in this area.

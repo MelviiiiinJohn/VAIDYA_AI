@@ -1,0 +1,13 @@
+TITLE: Ayurvedic Medicine for the Treatment of Dementia: Mechanistic Aspects.
+PMID: 29861767
+DOI: 10.1155/2018/2481076
+JOURNAL: Evidence-based complementary and alternative medicine : eCAM
+YEAR: 2018
+AUTHORS: Akhlaq A Farooqui; Tahira Farooqui; Anil Madan; Jolin Hwee-Jing Ong; Wei-Yi Ong
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/29861767/
+
+ABSTRACT:
+Ayurvedic medicine is a personalized system of traditional medicine native to India and the Indian subcontinent. It is based on a holistic view of treatment which promotes and supports equilibrium in different aspects of human life: the body, mind, and soul. Popular Ayurvedic medicinal plants and formulations that are used to slow down brain aging and enhance memory include Ashwagandha (Withania somnifera), Turmeric (Curcuma longa), Brahmi (Bacopa monnieri), Shankhpushpi (Convolvulus pluricaulis, Evolvulus alsinoides, and other species), gotu kola (Centella asiatica), and guggulu (Commiphora mukul and related species) and a formulation known as Brāhmī Ghṛita, containing Brahmi, Vacā (Acorus calamus), Kuṣṭha (Saussurea lappa), Shankhpushpi, and Purāṇa Ghṛita (old clarified butter/old ghee). The rationale for the utilization of Ayurvedic medicinal plants has depended mostly on traditional usage, with little scientific data on signal transduction processes, efficacy, and safety. However, in recent years, pharmacological and toxicological studies have begun to be published and receive attention from scientists for verification of their claimed pharmacological and therapeutic effects. The purpose of this review is to outline the molecular mechanisms, signal transduction processes, and sites of action of some Ayurvedic medicinal plants. It is hoped that this description can be further explored with modern scientific methods, to reveal new therapeutic leads and jump-start more studies on the use of Ayurvedic medicine for prevention and treatment of dementia.

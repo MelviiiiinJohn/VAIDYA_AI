@@ -1,0 +1,13 @@
+TITLE: Network Pharmacology of Ayurveda Formulation Triphala with Special Reference to Anti-Cancer Property.
+PMID: 26477351
+DOI: 10.2174/1386207318666151019093606
+JOURNAL: Combinatorial chemistry & high throughput screening
+YEAR: 2015
+AUTHORS: Uma Chandran; Neelay Mehendale; Girish Tillu; Bhushan Patwardhan
+KEYWORDS: 
+MESH_TERMS: Chemistry, Pharmaceutical; Computational Biology; Drug Discovery; Humans; Medicine, Ayurvedic; Neoplasms; Plant Extracts; Systems Biology
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/26477351/
+
+ABSTRACT:
+Network pharmacology is an emerging technique, which integrates systems biology and computational biology to study multi-component and multi-targeted formulations. Ayurveda, the traditional system of Indian medicine, uses intelligent formulations; however, their scientific rationale and mechanisms remain largely unexplored. This paper presents the potential of network pharmacology to understand the rationale of a commonly used Ayurveda formulation known as Triphala. We have developed pharmacology networks of Triphala based on the information gathered from different databases and using the software Cytoscape. The networks depict the interaction of bioactives with molecular targets and their relation with diseases, especially cancer. The network pharmacology analysis of Triphala has offered new relationships among bioactives, targets and putative applications of cancer etiology. This pioneering effort might open new possibilities to know pharmacodynamics of Ayurvedic drugs like Triphala and also help in the discovery of new leads and targets for various diseases.

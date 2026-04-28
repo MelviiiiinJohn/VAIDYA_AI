@@ -1,0 +1,17 @@
+TITLE: Safety evaluation of standardized Ayurvedic formulation-Panchvalkala, by subacute toxicity study.
+PMID: 37858749
+DOI: 10.1016/j.jep.2023.117332
+JOURNAL: Journal of ethnopharmacology
+YEAR: 2024
+AUTHORS: Shama Aphale; Kavita Shinde; Manjiri Karandikar; Vijaya A Pandit; J N Mishra; Ruchika Kaul-Ghanekar
+KEYWORDS: Ayurveda; Panchvalkala; Subacute toxicity; Swiss albino mice; Traditional polyherbal formulation
+MESH_TERMS: Mice; Female; Male; Animals; Plant Extracts; Water; Drinking; Liver; Toxicity Tests, Acute
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/37858749/
+
+ABSTRACT:
+ETHNOPHARMACOLOGICAL RELEVANCE: Panchvalkala is a conventional Ayurvedic medicine used as a douche in gynecological disorders such as leucorrhea, infertility, and endometriosis. Recently, we have reported the anticancer activity of Panchvalkala aqueous extract (PVaq) in cervical cancer cell lines, SiHa (HPV16+), HeLa (HPV18+), and mouse papilloma models.
+AIM OF THE STUDY: Here, we have evaluated the safety of the aqueous extract of Ayurvedic formulation, Panchvalkala (PVaq), in Swiss albino mice by performing subacute toxicity study.
+MATERIALS AND METHODS: Male and female Swiss albino mice (n = 5/sex/group) were gavaged orally with different doses of PVaq for 28 consecutive days. The mice were distributed into six groups: I (vehicle control), II (vehicle control reversal), III (PVaq 250 mg/kg), IV (PVaq 500 mg/kg), V (1000 mg/kg) and VI (1000 mg/kg high dose reversal). Animals were observed periodically to record any clinical signs of toxicity or mortality. After completion of treatment and recovery periods, animals were evaluated for the effect of PVaq on urine parameters, followed by hematological and biochemical parameters. Animals were sacrificed on day 29 for gross observation of vital organs and to study their histopathology. Reversal groups were maintained for further 14 days to observe any delayed onset of toxic side effects or reversal of toxicity, followed by sacrificing the mice on day 43.
+RESULTS: In the subacute toxicity study, PVaq did not show any significant change in food, water consumption, and body weights. There were no significant alterations in hematology, biochemistry, urine parameters, and histopathology of the analyzed tissues (brain, heart, liver, lung, spleen, thymus, kidney, epididymis/ovaries, and testis/uterus). The parameters were comparable to their respective controls in both the female as well as the male mice groups. Upon macroscopic and microscopic observation of vital organs, no abnormality was detected compared to the respective control groups.
+CONCLUSION: The subacute toxicity study demonstrated that oral administration of PVaq was safe in female and male Swiss albino mice.

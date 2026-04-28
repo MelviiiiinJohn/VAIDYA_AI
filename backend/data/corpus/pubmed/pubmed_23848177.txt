@@ -1,0 +1,16 @@
+TITLE: Navarakizhi and pinda sweda as muscle-nourishing Ayurveda procedures in hemiplegia: double-blind randomized comparative pilot clinical trial.
+PMID: 23848177
+DOI: 10.1089/acm.2012.0919
+JOURNAL: Journal of alternative and complementary medicine (New York, N.Y.)
+YEAR: 2014
+AUTHORS: Madhur Guruprasad Aggithaya; Saravu R Narahari; Shanthakumari Vijaya; Kandathu Valappil Sushma; Nadesa Panicker Anil Kumar; Parameswaran Prajeesh
+KEYWORDS: 
+MESH_TERMS: Aged; Double-Blind Method; Female; Hemiplegia; Humans; India; Lower Extremity; Male; Massage; Medicine, Ayurvedic; Middle Aged; Muscle Strength; Pilot Projects; Reflex; Statistics, Nonparametric; Upper Extremity
+PUBLICATION_TYPES: Journal Article; Randomized Controlled Trial; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/23848177/
+
+ABSTRACT:
+INTRODUCTION: Hemiplegia and the Ayurvedic description of ardhanga disease presents with comparable clinical features. This pilot trial compared two traditional procedure-based treatments: Navarakizhi, a massage of cooked navara rice in a medicated hot bolus, and pinda sweda, a similar massage made of a different type of rice. This article also describes the steps of a double-blind trial in Ayurveda, which was hitherto considered difficult to perform.
+METHODS: Eighteen (18) patients suffering from hemiplegia with disease duration of 6 months to 2 years received treatment with navarakizhi or pinda sweda for 7 days. Both groups received the same Ayurvedic oral medications for 14 days. All steps of randomization and blinding of procedure-based therapy in Ayurveda are described. The physiotherapist evaluated muscle tone, muscle strength, tendon reflexes, range of movement, and balance of functional abilities at baseline, 7 days, and 14 days after starting therapy. Both patient and the assessing physiotherapist were blinded.
+RESULTS: Intraquartile range values showed better range in patients who received navarakizhi than those who received pinda sweda.
+DISCUSSION: A larger trial is needed to confirm the superiority of navarakizhi over the rice varieties in treating hemiplegia. This study demonstrates that double-blind randomized clinical trials are possible in Ayurvedic settings, ending the long-debated controversy in trial methodology involving procedure-based traditional medicines.

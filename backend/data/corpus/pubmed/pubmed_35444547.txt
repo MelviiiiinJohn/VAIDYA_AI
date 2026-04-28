@@ -1,0 +1,13 @@
+TITLE: Nanoscale Diamond-Based Formulation as an Immunomodulator and Potential Therapeutic for Lymphoma.
+PMID: 35444547
+DOI: 10.3389/fphar.2022.852065
+JOURNAL: Frontiers in pharmacology
+YEAR: 2022
+AUTHORS: Ankush Paladhi; Abhinandan Rej; Debanjan Sarkar; Ranjeet Singh; Sankar Bhattacharyya; Prasanta Kumar Sarkar; Pulak Kanti Kar; Partha Pratim Manna; Sumit Kumar Hira
+KEYWORDS: Heerak Bhasma; T cell; ayurveda; dendritic cell; lymphoma; nanodiamond
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/35444547/
+
+ABSTRACT:
+Integrative medicine practices, such as Ayurveda, are popular in India and many South Asian countries, yet basic research to investigate the concepts, procedures, and medical benefits of ayurvedic products has received little attention and is not fully understood. Here, we report a functional nanodiamond-based traditional Ayurvedic herbomineral formulation, Heerak Bhasma (Ayu_ND), for the treatment of solid tumors called Dalton's lymphoma generated in CD1 mice. Ayu_ND-mediated immunostimulation significantly reduces tumor cell proliferation and induces apoptosis aided by the active participation of dendritic cells. Immunomodulatory Ayu_ND treatment is highly immunostimulatory and drives dendritic cells to produce TNF-α. Treatment with Ayu_ND significantly reduces the tumor volume, inhibits metastasis in distant vascularized organs, and increases the life span of tumor-bearing animals compared with untreated littermates. These events were associated with elevated serum levels of the protective cytokines IFN-γ and TNF-α and downregulated the disease, exacerbating TGF-β. Ayu_ND-mediated therapeutic success was also accompanied by the depletion of regulatory T cells and enhanced vaccine-induced T-cell immunity, guided by the restoration of the memory CD8+ T-cell pool and prevention of PD-1-mediated T cell exhaustion. The results provide a basis for further evaluation of ayurvedic formulations and drug efficacy in treating cancers.

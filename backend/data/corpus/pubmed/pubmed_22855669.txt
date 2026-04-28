@@ -1,0 +1,13 @@
+TITLE: Critical evaluation of ayurvedic plants for stimulating intrinsic antioxidant response.
+PMID: 22855669
+DOI: 10.3389/fnins.2012.00112
+JOURNAL: Frontiers in neuroscience
+YEAR: 2012
+AUTHORS: Sunil Dutt Shukla; Maheep Bhatnagar; Sukant Khurana
+KEYWORDS: aging; antioxidants; ayurveda; central nervous system; herbs; rasayana chikitsa; reactive oxygen species; traditional medicine
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22855669/
+
+ABSTRACT:
+Oxidative damage caused by free radicals plays an important role in the causation and progression of many diseases, including aging. Free-radical damage is countered by many mechanisms, including both active antioxidant enzymatic activity in our body and passive antioxidants. Antioxidant response of our body can accommodate increased oxidative damage in diseased states to a level but beyond that level, additional antioxidants are required to combat the increased stress. Apart from the regular dietary sources of antioxidants, many traditional herbal medicines demonstrate a potential to boost antioxidant activity. Rasayana chikitsa that deals with rejuvenation and revitalization is a branch of the Indian traditional medical system of ayurveda. We review some select herbs described in rasayana chikitsa that have been assessed by modern means for stimulating intrinsic antioxidant responses in humans. A critical evaluation of rasayana chikitsa will likely provide urgently needed, actual stimulants of our physiological antioxidant responses and not just more passive antioxidants to add to an already large catalog.

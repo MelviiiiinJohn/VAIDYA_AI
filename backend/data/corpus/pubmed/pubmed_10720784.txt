@@ -1,0 +1,13 @@
+TITLE: Hypoglycaemic and other related actions of Tinospora cordifolia roots in alloxan-induced diabetic rats.
+PMID: 10720784
+DOI: 10.1016/s0378-8741(99)00136-1
+JOURNAL: Journal of ethnopharmacology
+YEAR: 2000
+AUTHORS: P Stanely; M Prince; V P Menon
+KEYWORDS: 
+MESH_TERMS: Animals; Blood Glucose; Brain Chemistry; Cholesterol; Diabetes Mellitus, Experimental; Enzymes; Fatty Acids, Nonesterified; Hemoglobins; Hypoglycemic Agents; India; Lipid Metabolism; Liver; Male; Phospholipids; Plant Roots; Plants, Medicinal; Rats; Rats, Wistar
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/10720784/
+
+ABSTRACT:
+Tinospora cordifolia is widely used in Indian Ayurvedic medicine for treating diabetes mellitus. Oral administration of an aqueous T. cordifolia root extract (TCREt) to alloxan diabetic rats caused a significant reduction in blood glucose and brain lipids. The extract caused an increase in body weight, total haemoglobin and hepatic hexokinase. The root extract also lowers hepatic glucose-6-phosphatase and serum acid phosphatase, alkaline phosphatase, and lactate dehydrogenase in diabetic rats. Thus TCREt has hypoglycaemic and hypolipidaemic effect.

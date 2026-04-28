@@ -1,0 +1,15 @@
+TITLE: Identification and estimation of bioactive constituents Negundoside, Berberine chloride, and Marmelosin by HPLC and HPTLC for development of quality control protocols for Ayurvedic medicated oil formulation.
+PMID: 34466412
+DOI: 10.1186/s43094-021-00322-3
+JOURNAL: Future journal of pharmaceutical sciences
+YEAR: 2021
+AUTHORS: Ajay Kumar Meena; P Rekha; Ayyam Perumal; R Ilavarasan; Ravindra Singh; N Srikant; K S Dhiman
+KEYWORDS: Anu Taila; Ayurveda; HPLC; HPTLC; Medicated oil; Nasya
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/34466412/
+
+ABSTRACT:
+BACKGROUND: Anu Taila is an ancient medicated oil Ayurvedic preparation that is commonly used for nasya karma. It contains more than 25 herbs and goat milk as per the Ayurvedic Formulary of India (AFI). It strengthens the neck, shoulder, and chest muscles and improves the capacity of sense organs. It delays the aging process and reduces hair fall. Recent studies showed that it is also useful in COVID-19. In the current study, an attempt to develop quality control protocols and evaluate the standardization parameters like refractive index, iodine value, saponification value, peroxide value, acid value, rancidity, HPTLC fingerprint profile along with major bioactive compound and quantification of Berberine chloride, Negundoside, and Marmelosin by HPLC. Establishing quality protocol and standard parameters like physicochemical parameters and estimation of bioactive compounds of this preparation is significant for quality control.
+RESULTS: In this study, HPTLC identifies bioactive chemical compounds like Berberine chloride, Marmelosin, Negundoside, glycyrrhizin, and para hydroxybenzoic acid (PHBA), Lupeol, Embelin, and Solasodine, which were present in the Anu Taila formulation. HPLC was used to estimate the bioactive marker compounds Negundoside, Berberine chloride, and Marmelosin were present in the Anu Taila formulation. The quantitative evaluation of Berberine chloride (0.0013%), Marmelosin (0.0366%), Negundoside (0.0086%) is present in Anu Taila formulation.
+CONCLUSION: The study reveals that sufficient quality control parameters were followed during the preparation of the formulation. Physicochemical analysis was carried out as per the guidelines of Ayurvedic Pharmacopeia of India. HPTLC and HPLC profiles generated in this particular study can be considered as a preliminary tool ascertaining the authenticity of Anu Taila.

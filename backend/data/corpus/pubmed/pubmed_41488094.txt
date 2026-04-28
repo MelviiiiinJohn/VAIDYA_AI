@@ -1,0 +1,15 @@
+TITLE: Prakriti phenotyping in Central Serous Retinopathy (CSR): case series on Ayurvedic therapeutic outcomes in Vata individuals.
+PMID: 41488094
+DOI: 10.3389/fmed.2025.1722235
+JOURNAL: Frontiers in medicine
+YEAR: 2025
+AUTHORS: Shanti K; Gopinathan G
+KEYWORDS: Ayurveda; CSCR; Shopha; macular edema; personalized medicine
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/41488094/
+
+ABSTRACT:
+BACKGROUND: Central Serous Retinopathy (CSR) is a retinal disorder characterized by serous detachment of the neurosensory retina, commonly associated with psychological stress and Type A personality traits. From an Ayurvedic perspective, these features correspond to Vata predominance, marked by hyperactivity, anxiety, and autonomic instability. Such individuals may be constitutionally predisposed to disorders of Vata imbalance, including retinal pathologies resembling Vataja Shopha. This case series explores therapeutic outcomes of Ayurvedic management in CSR among individuals with Vata Prakriti.
+CASE PRESENTATION: Three patients-two males (aged 65 and 46 years) and one female (aged 40 years), diagnosed with CSR and confirmed as Vata Prakriti through a standardized questionnaire, were treated with an identical Ayurvedic regimen comprising Ashwagandha tablets, Punarnavadi Kashaya, Tiktaka Ghrita, Kalyanaka Ghrita, and Triphala Churna. Local ocular therapies included Shiro Pichu with Brahmi Ghrita, Pratimarsha Nasya with Anu Taila, and Anjana Karma with Elaneer Kozhumbu. Lifestyle advice emphasized regular sleep, timely meals, guided meditation, and reduced screen exposure. All three patients demonstrated marked improvement in visual acuity and complete anatomical resolution of macular fluid on Optical Coherence Tomography within 4-17 months. No recurrence was observed over 1 year of follow-up.
+CONCLUSION: This case series highlights a possible association between CSR and Vata Prakriti. Vata pacifying and Rasayana based Ayurvedic interventions showed favorable visual and structural outcomes. Incorporating Prakriti phenotyping in ocular disease management may enhance personalized, integrative approaches to retinal disorders.

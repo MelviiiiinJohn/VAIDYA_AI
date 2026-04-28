@@ -1,0 +1,14 @@
+TITLE: Ayurvedic Management of Prurigo nodularis at scalp: A case report.
+PMID: 36455368
+DOI: 10.1016/j.jaim.2022.100668
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2022
+AUTHORS: Danish Javed
+KEYWORDS: Alasaka; Ayurveda; Case report; Prurigo nodularis
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/36455368/
+
+ABSTRACT:
+INTRODUCTION: Prurigo nodularis (PN) is a chronic skin disorder of unknown origin which has the features of small nodules and papules along with intolerable itch leading to ulcers, bleeding and sensory neural loss in affected area. PN has quite resemblance with Alasaka in Ayurveda, which is a vata-kapha pradhan kshudra kushtha.
+CASE SUMMARY: A 50 years old male patient suffering from PN was being treated on the line of Ayurveda just before the beginning of COVID pandemic. Due to sudden surge of first wave of corona virus pandemic and lockdown in India, the planed virechana (purgation) therapy was interrupted. We shifted our plan to mild type of virechana and conservative therapy after a short break of 10 days at patients' home. However, the case was responded very well and significant clinical improvement was observed in Dynamic Pruritus Score (DPS), Numerical Rating Scale (NRS), Visual Analogue Scale (VAS), Verbal Rating Scale (VRS), Pruritus Severity Scale (PSS), Hamilton Depression Rating Scale (HDRS) and Dermatology Life Quality Index (DLQI).

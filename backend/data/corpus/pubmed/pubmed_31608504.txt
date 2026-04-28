@@ -1,0 +1,13 @@
+TITLE: The use of curcumin as an effective adjuvant to cancer therapy: A short review.
+PMID: 31608504
+DOI: 10.1002/bab.1836
+JOURNAL: Biotechnology and applied biochemistry
+YEAR: 2020
+AUTHORS: Hadi Bashang; Seetha Tamma
+KEYWORDS: 8-oxodeoxyguanine; CDK1/Cyclin B1 Complex; DNA Polymerase B; GADD153; curcuma longa
+MESH_TERMS: Animals; Antineoplastic Agents, Phytogenic; Apoptosis; Cell Proliferation; Curcuma; Curcumin; Humans; Molecular Structure; Neoplasms
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/31608504/
+
+ABSTRACT:
+Turmeric (Curcuma longa) is a popular spice that has been used in Ayurvedic medicine for its ability to treat various common ailments. There have been statistical correlations between turmeric consumption and lower incidences of cancer development, prompting research into its primary component curcumin. Several in vitro and in vivo studies over the last decade into cancer treatment have provided experimental evidence that curcumin contains antiproliferative, antiangiogenic, and apoptotic properties. The results of human clinical trials however, have proven mostly to be inconclusive. This short review provides an insight into the properties of curcumin including its bioavailability, biological activity, and potential usage in clinical trials as a chemotherapeutic drug.

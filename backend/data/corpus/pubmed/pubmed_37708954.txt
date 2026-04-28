@@ -1,0 +1,16 @@
+TITLE: Mechanistic role and potential of Ayurvedic herbs as anti-aging therapies.
+PMID: 37708954
+DOI: 10.1515/dmpt-2023-0024
+JOURNAL: Drug metabolism and personalized therapy
+YEAR: 2023
+AUTHORS: Kirti Raina; Ruchika Kumari; Palak Thakur; Rohit Sharma; Randeep Singh; Abhinay Thakur; Vikas Anand; Rohit Sharma; Ashun Chaudhary
+KEYWORDS: Ayurveda; Rasayana; anti-aging; antioxidant; inflammation; phytochemical; telomere
+MESH_TERMS: Humans; Aging; Oxidative Stress
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/37708954/
+
+ABSTRACT:
+INTRODUCTION: Medicinal plants and herbs are the most important part of the Ayurveda. The term Rasayana in Charaka Samhita confers long life, youthfulness, strong body, freedom from diseases and the plants mentioned in Rsayana possess antiaging property. Aging is the collective term used for the complex detrimental physiological changes that reduce the functional ability of the cell. Oxidative stress, telomeres shortening, inflammation, and mitochondrial dysfunction are the main factors that regulate the aging process. Chronological aging is an irreversible process but the factors causing biological aging can be controlled. Ayurvedic herbs are better for the management of age-related problems. There are several natural bioactive agents present in plants that can delay the aging process in humans. They trigger actions like enhancing gene longevity and telomerase activity, ROS scavenging furthermore regeneration of tissues.
+CONTENT: The plants mentioned in the Rasayana of Ayurveda have antiaging potential and can be used to solve modern problems related to aging. Some Ayurvedic plants and their antiaging potential has explained in this review. The main causes of aging, medicinal plants and their use as potential antiaging mediator are covered in this study.
+SUMMARY: The process of aging is still an enigma. It is a complex, irretrievable, dynamic process that involves a number of factors and is subject to a number of environmental and genetic influences. Rasayana aspect has not been much investigated in clinical trials. Aging is considered to result from free radical damage. According to Charaka, Rasayana drugs open the partially or fully blocked channels. Many Rasayanas show free radical scavenging activity and has the potential to mitigate the effects of aging. It gives an overview of the significance of Ayurvedic medicinal plants as a source of inspiration and the use of these plants as remedies for antiaging.
+OUTLOOK: This study briefly outlooks the causes of aging and how medicinal plants can be used to reverse the aging process. In this study, we discussed the antiaging potential and mechanistic roles of Ayurvedic herbs. These herbs have the properties to slow down the natural process of aging and can successfully manage common age-related problems.

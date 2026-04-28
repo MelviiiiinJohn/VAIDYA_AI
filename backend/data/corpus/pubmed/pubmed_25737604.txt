@@ -1,0 +1,13 @@
+TITLE: Role of indigenous herbs in the management of Alzheimer's disease.
+PMID: 25737604
+DOI: 10.4103/0257-7941.150763
+JOURNAL: Ancient science of life
+YEAR: 2014
+AUTHORS: K Nishteswar; Hemang Joshi; Rahul Dutt Karra
+KEYWORDS: Alzheimer's disease; cognitive disorders; memory enhancing drugs
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/25737604/
+
+ABSTRACT:
+Ageing is a natural phenomenon and decline of physiological and structural changes are incurable in advancing years of human life. When such degenerative changes occur in the brain they may lead to dementia and other memory related conditions. The Ayurvedic classics identified the importance of higher faculties dealing with memory and introduced a separate group of drugs namely Medhya Rasayanas. Regular intake of such drugs will help to prevent the onset of degenerative changes in the brain prematurely. Ayurveda can play a useful role in the management of such geriatric conditions. The current review has been done with a view to update documented Ayurvedic therapeutic modalities for certain geriatric conditions suggested by Ayurvedic classics in the management of diseases called Vātavyādhi (nervous system disorders), which also include conditions related to memory functions. Recent studies have started validating the claims recorded in Ayurvedic texts. The pathogenesis and remedies for Vātavyādhi documented in Ayurvedic classics have been reviewed with special emphasis on disorders related to dementia. A review of recent researches on the herbs mentioned in management of vāta disorders including dementia have been done to understand their role in management of Alzheimer's disease (AD). There are many herbs of ethno-medicinal source studied experimentally for their potential in treatment of AD. A judicious combination of modern research methodology and Ayurvedic principles could go a long way in the management and care of AD which is going to be a heavy burden on the society in the future.

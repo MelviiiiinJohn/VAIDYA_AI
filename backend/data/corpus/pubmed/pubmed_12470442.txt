@@ -1,0 +1,13 @@
+TITLE: An assessment of the ayurvedic concept of cancer and a new paradigm of anticancer treatment in Ayurveda.
+PMID: 12470442
+DOI: 10.1089/107555302320825129
+JOURNAL: Journal of alternative and complementary medicine (New York, N.Y.)
+YEAR: 2002
+AUTHORS: Ram Harsh Singh
+KEYWORDS: 
+MESH_TERMS: Antineoplastic Agents, Phytogenic; Humans; Medicine, Ayurvedic; Mind-Body Relations, Metaphysical; Neoplasms; Phytotherapy; Plant Extracts; Plants, Medicinal
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/12470442/
+
+ABSTRACT:
+This paper critically examines the Ayurvedic concept of cancer diathesis and its pathogenesis in terms of the theory of Tridosa, Sapta Dhātus (body tissues), the Agni or body's biologic fire, Srotámsi (i.e., channels of the body), and the generic sequence of events in the genesis of a disease (e.g., Satkriyākala). All this depicts a new paradigm of the disease state. This paper also examines the scope of plant drugs used in the treatment of cancer. A retrospective meta-analysis of observations on 85 plant drugs reported to have an anticancer effect indicates that herbs with Katu, Tikta, Kasāya Rasa (bitter, pungent, and astringent taste), Usna Virya (e.g., hot biopotency), and Katu Vipāka (catabolic active metabolites), and herbs with dry, coarse, light, and sharp biophysical properties have significantly greater possibilities of producing anticancer effects.

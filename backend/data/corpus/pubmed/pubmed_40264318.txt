@@ -1,0 +1,13 @@
+TITLE: Exploring the Efficacy of Integrating Yoga and Ayurveda for Hypertension Treatment.
+PMID: 40264318
+DOI: 10.2174/0115734021350052250406161932
+JOURNAL: Current hypertension reviews
+YEAR: 2025
+AUTHORS: Acharya Balkrishna; Ankita Kukreti; Deepika Srivastava; Ashwani Kumar; Vedpriya Arya
+KEYWORDS: Hypertension; ayurveda; blood pressure; calcium channel blockers.; integration; ngiotensin-converting enzyme
+MESH_TERMS: Humans; Yoga; Medicine, Ayurvedic; Hypertension; Blood Pressure; Treatment Outcome
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/40264318/
+
+ABSTRACT:
+Hypertension, a condition affecting 1.28 billion adults globally, poses significant health risks, including damage to the heart, kidneys, and brain. Factors such as unhealthy lifestyles, poor dietary habits, obesity, and diabetes contribute to its prevalence. While pharmaceutical interventions are effective in controlling blood pressure, their adverse effects have led to growing interest in alternative therapies such as Ayurveda and Yoga. This review explores the potential of these traditional practices, individually and in combination, for managing hypertension. A thorough literature review was conducted using databases like PubMed and Google Scholar to analyze peerreviewed studies up to 2024. Ayurvedic treatments, including therapies like Basti and Shirodhara and herbal formulations such as Raktadabashamak Ghana Vati and Sarpagandha Vati, have shown promise in reducing blood pressure. Similarly, Yoga practices, including OM chanting and Yoga Nidra, have demonstrated stress-reducing and blood pressure-lowering effects. Despite evidence supporting their efficacy, research on their integrated use remains limited. This review underscores the importance of combining Ayurveda and Yoga for holistic hypertension management. Further scientific studies are necessary to validate this integrative approach, which has the potential to offer a safer, non-pharmacological alternative for managing hypertension and improving overall wellbeing.

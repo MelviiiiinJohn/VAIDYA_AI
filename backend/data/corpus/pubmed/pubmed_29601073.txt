@@ -1,0 +1,13 @@
+TITLE: Do Ayurveda drugs induce liver injury?
+PMID: 29601073
+DOI: 10.4254/wjh.v10.i3.400
+JOURNAL: World journal of hepatology
+YEAR: 2018
+AUTHORS: Galib Ruknuddin
+KEYWORDS: Ayurveda; Guggulu; Posology; Punarnava Mandura; Safety; Traditional medicines
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Comment
+URL: https://pubmed.ncbi.nlm.nih.gov/29601073/
+
+ABSTRACT:
+Drugs fulfilling the criterion of a standard drug will always become panacea provided, if they are used properly. On the other hand, a poorly manufactured drug however used skillfully, will prove to be a poison. Texts of Ayurveda, do mention hazards of drugs, which are not properly manufactured or administered. Art of drug administration is unique in this ancient medical science that cautions towards concentrating on dose, indications, contra-indications, suitable vehicle, specific diet, certain restrictions etc., while administering medicines in suitable individuals. Though a huge amount of information is available and evidences are being generated on the usefulness of traditional practices in global healthcare; there is a need of generating awareness on Promoting rational use of traditional medicines in particular to Ayurvedic drugs. Conventional researchers wish to work on traditional formulations have to understand traditional principles and involve traditional physicians in their researches in the benefit of mankind.

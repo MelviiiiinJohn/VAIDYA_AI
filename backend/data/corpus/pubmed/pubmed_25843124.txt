@@ -1,0 +1,17 @@
+TITLE: A cluster of lead poisoning among consumers of Ayurvedic medicine.
+PMID: 25843124
+DOI: 10.1179/2049396715Y.0000000009
+JOURNAL: International journal of occupational and environmental health
+YEAR: 2015
+AUTHORS: Laura Breeher; Marek A Mikulski; Thomas Czeczok; Kathy Leinenkugel; Laurence J Fuortes
+KEYWORDS: Ayurvedic medicine; Complementary and alternative medicine; Lead toxicity; Mercury toxicity; Public health response
+MESH_TERMS: Adult; Aged; Female; Humans; Iowa; Lead; Lead Poisoning; Male; Medicine, Ayurvedic; Mercury; Mercury Poisoning; Middle Aged; Plant Preparations
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/25843124/
+
+ABSTRACT:
+BACKGROUND: Use of alternative medications and herbal remedies is widespread in the United States and across the globe. These traditional medications can be contaminated with toxic metals. Despite several case reports of poisoning from such contamination, the epidemiological data are still limited.
+OBJECTIVES: To report on a cluster of lead and mercury toxicity cases in 2011 among a community of adherents of traditional medical practice of Ayurveda.
+METHODS: Adherents of Ayurveda were offered heavy metals screening following the identification of the index case.
+RESULTS: Forty-six of 115 participants (40%) had elevated blood lead levels (BLLs) of 10 μg/dl or above, with 9.6% of BLLs at or above 50 μg/dl.
+CONCLUSIONS: This is the largest cluster of lead and mercury toxicity following use of Ayurvedic supplements described in the literature in the US. Contamination of herbal products is a public health issue of global significance. There are few regulations addressing contamination of "natural" products or supplements.

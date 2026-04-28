@@ -1,0 +1,282 @@
+{
+  "doshas": [
+    {
+      "name": "Vata",
+      "qualities": ["dry", "light", "cold", "rough", "subtle", "mobile", "clear"],
+      "sub_types": ["Prana", "Udana", "Samana", "Apana", "Vyana"],
+      "pacifying_herbs": ["Ashwagandha", "Shatavari", "Ginger", "Guduchi", "Brahmi", "Gokshura"]
+    },
+    {
+      "name": "Pitta",
+      "qualities": ["hot", "sharp", "light", "liquid", "spreading", "oily"],
+      "sub_types": ["Pachaka", "Ranjaka", "Sadhaka", "Alochaka", "Bhrajaka"],
+      "pacifying_herbs": ["Brahmi", "Amalaki", "Neem", "Shatavari", "Manjistha", "Licorice", "Amla"]
+    },
+    {
+      "name": "Kapha",
+      "qualities": ["heavy", "slow", "cool", "oily", "smooth", "dense", "soft", "stable"],
+      "sub_types": ["Kledaka", "Avalambaka", "Bodhaka", "Tarpaka", "Shleshaka"],
+      "pacifying_herbs": ["Triphala", "Turmeric", "Tulsi", "Ginger", "Trikatu", "Cinnamon", "Punarnava", "Varuna", "Fenugreek", "Moringa", "Gokshura"]
+    }
+  ],
+  "herbs": [
+    {
+      "name": "Ashwagandha",
+      "common_name": "Withania somnifera",
+      "hindi_name": "Ashwagandha",
+      "rasa": "Tikta, Katu, Madhura",
+      "guna": "Laghu, Snigdha",
+      "vipaka": "Madhura",
+      "veerya": "Ushna",
+      "description": "Adaptogenic herb for stress, strength, and vitality.",
+      "aliases": ["withania somnifera", "winter cherry"],
+      "contraindications": ["Pregnancy", "Thyroid disorder", "Autoimmune condition"]
+    },
+    {
+      "name": "Brahmi",
+      "common_name": "Bacopa monnieri",
+      "hindi_name": "Brahmi",
+      "rasa": "Tikta, Kashaya, Madhura",
+      "guna": "Laghu",
+      "vipaka": "Madhura",
+      "veerya": "Sheeta",
+      "description": "Medhya Rasayana for memory, cognition, and focus.",
+      "aliases": ["bacopa monnieri", "water hyssop"],
+      "contraindications": ["Pregnancy", "Low blood pressure"]
+    },
+    {
+      "name": "Triphala",
+      "common_name": "Three-fruit blend",
+      "hindi_name": "Triphala",
+      "rasa": "Pancharasa (all five except Lavana)",
+      "guna": "Laghu, Ruksha",
+      "vipaka": "Madhura",
+      "veerya": "Ushna",
+      "description": "Detoxifying blend of Amalaki, Bibhitaki, and Haritaki.",
+      "aliases": ["amalaki bibhitaki haritaki"],
+      "contraindications": ["Pregnancy", "Diabetes (on medication)"]
+    },
+    {
+      "name": "Turmeric",
+      "common_name": "Curcuma longa",
+      "hindi_name": "Haldi",
+      "rasa": "Tikta, Katu",
+      "guna": "Laghu, Ruksha",
+      "vipaka": "Katu",
+      "veerya": "Ushna",
+      "description": "Potent anti-inflammatory and blood-purifying herb.",
+      "aliases": ["curcuma longa", "curcumin", "haldi"],
+      "contraindications": ["Gallstones", "Bleeding disorder", "Surgery (recent)"]
+    },
+    {
+      "name": "Neem",
+      "common_name": "Azadirachta indica",
+      "hindi_name": "Neem",
+      "rasa": "Tikta, Kashaya",
+      "guna": "Laghu, Ruksha",
+      "vipaka": "Katu",
+      "veerya": "Sheeta",
+      "description": "Bitter herb for skin conditions and blood purification.",
+      "aliases": ["azadirachta indica"],
+      "contraindications": ["Pregnancy", "Diabetes (on medication)", "Autoimmune condition", "Low Blood Sugar"]
+    },
+    {
+      "name": "Tulsi",
+      "common_name": "Ocimum tenuiflorum",
+      "hindi_name": "Tulsi",
+      "rasa": "Katu, Tikta",
+      "guna": "Laghu, Ruksha",
+      "vipaka": "Katu",
+      "veerya": "Ushna",
+      "description": "Sacred adaptogen for respiratory health and immunity.",
+      "aliases": ["ocimum tenuiflorum", "holy basil"],
+      "contraindications": ["Pregnancy", "Bleeding disorder", "Surgery (recent)"]
+    },
+    {
+      "name": "Shatavari",
+      "common_name": "Asparagus racemosus",
+      "hindi_name": "Shatavari",
+      "rasa": "Madhura, Tikta",
+      "guna": "Guru, Snigdha",
+      "vipaka": "Madhura",
+      "veerya": "Sheeta",
+      "description": "Premier female rejuvenative and reproductive tonic.",
+      "aliases": ["asparagus racemosus"],
+      "contraindications": ["Kidney disease", "Pregnancy"]
+    },
+    {
+      "name": "Guduchi",
+      "common_name": "Tinospora cordifolia",
+      "hindi_name": "Giloy",
+      "rasa": "Tikta, Kashaya",
+      "guna": "Laghu",
+      "vipaka": "Madhura",
+      "veerya": "Ushna",
+      "description": "Immunomodulator for fever, inflammation, and liver support.",
+      "aliases": ["tinospora cordifolia", "giloy"],
+      "contraindications": ["Autoimmune condition", "Diabetes (on medication)", "Surgery (recent)"]
+    },
+    {
+      "name": "Amalaki",
+      "common_name": "Emblica officinalis",
+      "hindi_name": "Amla",
+      "rasa": "Pancharasa (predominantly Amla)",
+      "guna": "Laghu, Ruksha",
+      "vipaka": "Madhura",
+      "veerya": "Sheeta",
+      "description": "Rasayana and rich natural source of vitamin C.",
+      "aliases": ["emblica officinalis", "amla", "indian gooseberry"],
+      "contraindications": ["Diabetes (on medication)"]
+    },
+    {
+      "name": "Amla",
+      "common_name": "Emblica officinalis",
+      "hindi_name": "Amla",
+      "rasa": "Pancharasa (predominantly Amla)",
+      "guna": "Laghu, Ruksha",
+      "vipaka": "Madhura",
+      "veerya": "Sheeta",
+      "description": "Common short name for Amalaki.",
+      "aliases": ["amalaki", "emblica officinalis", "indian gooseberry"],
+      "contraindications": ["Diabetes (on medication)"]
+    },
+    {
+      "name": "Ginger",
+      "common_name": "Zingiber officinale",
+      "hindi_name": "Adrak",
+      "rasa": "Katu",
+      "guna": "Laghu, Snigdha",
+      "vipaka": "Madhura",
+      "veerya": "Ushna",
+      "description": "Digestive stimulant that kindles agni.",
+      "aliases": ["zingiber officinale", "adrak"],
+      "contraindications": ["Gallstones", "Bleeding disorder"]
+    },
+    {
+      "name": "Gokshura",
+      "common_name": "Tribulus terrestris",
+      "hindi_name": "Gokshura",
+      "description": "Traditionally used for urinary and renal support.",
+      "aliases": ["tribulus terrestris", "gokhru"],
+      "contraindications": []
+    },
+    {
+      "name": "Punarnava",
+      "common_name": "Boerhavia diffusa",
+      "hindi_name": "Punarnava",
+      "description": "Used in edema, renal, and inflammatory conditions.",
+      "aliases": ["boerhavia diffusa"],
+      "contraindications": []
+    },
+    {
+      "name": "Manjistha",
+      "common_name": "Rubia cordifolia",
+      "hindi_name": "Manjistha",
+      "description": "Cooling blood purifier used in skin and inflammatory disorders.",
+      "aliases": ["rubia cordifolia"],
+      "contraindications": []
+    },
+    {
+      "name": "Licorice",
+      "common_name": "Glycyrrhiza glabra",
+      "hindi_name": "Mulethi",
+      "description": "Soothing demulcent with pitta-pacifying actions.",
+      "aliases": ["glycyrrhiza glabra", "mulethi"],
+      "contraindications": []
+    },
+    {
+      "name": "Trikatu",
+      "common_name": "Three-pungent blend",
+      "hindi_name": "Trikatu",
+      "description": "Heating blend used to stimulate digestion and clear kapha.",
+      "aliases": ["pippali maricha shunthi"],
+      "contraindications": ["Acid Reflux", "Ulcers"]
+    },
+    {
+      "name": "Cinnamon",
+      "common_name": "Cinnamomum verum",
+      "hindi_name": "Dalchini",
+      "description": "Warming spice used in kapha disorders.",
+      "aliases": ["cinnamomum verum", "dalchini"],
+      "contraindications": []
+    },
+    {
+      "name": "Varuna",
+      "common_name": "Crataeva nurvala",
+      "hindi_name": "Varuna",
+      "description": "Traditionally used in urinary stone management.",
+      "aliases": ["crataeva nurvala"],
+      "contraindications": []
+    },
+    {
+      "name": "Fenugreek",
+      "common_name": "Trigonella foenum-graecum",
+      "hindi_name": "Methi",
+      "description": "Metabolic and digestive support herb.",
+      "aliases": ["trigonella foenum-graecum", "methi"],
+      "contraindications": []
+    },
+    {
+      "name": "Moringa",
+      "common_name": "Moringa oleifera",
+      "hindi_name": "Moringa",
+      "description": "Nutritive herb with antioxidant and metabolic support.",
+      "aliases": ["moringa oleifera"],
+      "contraindications": []
+    }
+  ],
+  "symptoms": [
+    {"name": "Anxiety", "description": "Vata-related: anxiety", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Vata"]},
+    {"name": "Insomnia", "description": "Vata-related: insomnia", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Vata"]},
+    {"name": "Dry skin", "description": "Vata-related: dry skin", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Vata"]},
+    {"name": "Constipation", "description": "Vata-related: constipation", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Vata"]},
+    {"name": "Joint pain", "description": "Vata-related: joint pain", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Vata"]},
+    {"name": "Kidney Stones", "description": "Vata/Kapha-related urinary stone symptoms", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Kapha", "Vata"]},
+    {"name": "Bloating", "description": "Vata-related: bloating", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Vata"]},
+    {"name": "Gas", "description": "Vata-related: gas", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Vata"]},
+    {"name": "Poor Memory", "description": "Vata-related: poor memory", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Vata"]},
+    {"name": "Arthritis", "description": "Vata-related: arthritis", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Vata"]},
+    {"name": "Acidity", "description": "Pitta-related: acidity", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Skin rashes", "description": "Pitta-related: skin rashes", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Excessive heat", "description": "Pitta-related: excessive heat", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Anger", "description": "Pitta-related: anger", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Inflammation", "description": "Pitta-related: inflammation", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Urinary Pain", "description": "Pitta-related urinary pain", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Burning Urination", "description": "Pitta-related burning urination", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Acne", "description": "Pitta-related acne", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Eczema", "description": "Pitta-related eczema", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Psoriasis", "description": "Pitta-related psoriasis", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Hair Loss", "description": "Pitta-related hair loss", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Acid Reflux", "description": "Pitta-related acid reflux", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Heartburn", "description": "Pitta-related heartburn", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Mood Swings", "description": "Pitta-related mood swings", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Fever", "description": "Pitta-related fever", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Pitta"]},
+    {"name": "Lethargy", "description": "Kapha-related: lethargy", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Kapha"]},
+    {"name": "Weight gain", "description": "Kapha-related: weight gain", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Kapha"]},
+    {"name": "Congestion", "description": "Kapha-related: congestion", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Kapha"]},
+    {"name": "Excessive mucus", "description": "Kapha-related: excessive mucus", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Kapha"]},
+    {"name": "Sluggish digestion", "description": "Kapha-related: sluggish digestion", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Kapha"]},
+    {"name": "Urinary Issues", "description": "Kapha-related urinary issues", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Kapha"]},
+    {"name": "Dandruff", "description": "Kapha-related dandruff", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Kapha"]},
+    {"name": "Poor Appetite", "description": "Kapha-related poor appetite", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Kapha"]},
+    {"name": "Brain Fog", "description": "Kapha-related brain fog", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Kapha"]},
+    {"name": "Depression", "description": "Kapha-related depression", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Kapha"]},
+    {"name": "Fatigue", "description": "Kapha-related fatigue", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Kapha"]},
+    {"name": "Cough", "description": "Kapha-related cough", "severity_indicators": ["mild", "moderate", "severe"], "doshas": ["Kapha"]}
+  ],
+  "conditions": [
+    {"name": "Pregnancy", "description": "Pregnancy or breastfeeding", "risk_level": "high"},
+    {"name": "Diabetes (on medication)", "description": "Currently taking diabetic medication", "risk_level": "high"},
+    {"name": "Thyroid disorder", "description": "Hypo/hyperthyroidism under treatment", "risk_level": "medium"},
+    {"name": "Autoimmune condition", "description": "Active autoimmune disease", "risk_level": "high"},
+    {"name": "Bleeding disorder", "description": "Hemophilia or anticoagulant therapy", "risk_level": "high"},
+    {"name": "Low blood pressure", "description": "Chronic hypotension", "risk_level": "medium"},
+    {"name": "Gallstones", "description": "Active gallstone condition", "risk_level": "medium"},
+    {"name": "Kidney disease", "description": "Chronic kidney disease", "risk_level": "high"},
+    {"name": "Liver disease", "description": "Active hepatic condition", "risk_level": "high"},
+    {"name": "Surgery (recent)", "description": "Within 2 weeks of surgery", "risk_level": "high"},
+    {"name": "Low Blood Sugar", "description": "Low blood sugar or hypoglycemia risk", "risk_level": "medium"},
+    {"name": "Acid Reflux", "description": "Reflux symptoms aggravated by heating herbs", "risk_level": "medium"},
+    {"name": "Ulcers", "description": "Existing gastric or intestinal ulcers", "risk_level": "high"}
+  ]
+}

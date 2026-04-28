@@ -1,0 +1,13 @@
+TITLE: 'Swapna' in the Indian classics: Mythology or science?
+PMID: 22131706
+DOI: 10.4103/0974-8520.72380
+JOURNAL: Ayu
+YEAR: 2010
+AUTHORS: Sonali S Tendulkar; R R Dwivedi
+KEYWORDS: Indian classics; Swapna; ayurveda; dreams; mythology; science; upanishad
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22131706/
+
+ABSTRACT:
+There are many concepts in Ayurveda as well as the ancient sciences that are untouched or unexplored. One such concept is that of the Swapna (dreams). Being an abstract phenomenon it makes it difficult to be explained and understood; probably because of this the descriptions related to Swapna in the Indian classics are supported by mythology, to make them acceptable. Variations in these explanations are seen according to the objective of the school of thought; that is, in the ancient texts where dreams are used to delve into the knowledge of the Atman and are related to spirituality, its description in the Ayurvedic texts evolves around the Sharira and Manas. Although all these explanations seem to be shrouded in uncertainty and mythology; there definitely seems to be a logical and rational science behind these quotations. They only need research, investigation, and explanation on the basis of logic, and a laboratory.

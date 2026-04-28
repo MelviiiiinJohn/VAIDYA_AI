@@ -1,0 +1,17 @@
+TITLE: Antioxidant Studies of Ayurvedic Medicine, Dhanwanthararishtam.
+PMID: 40061653
+DOI: 10.4103/jpbs.jpbs_875_24
+JOURNAL: Journal of pharmacy & bioallied sciences
+YEAR: 2024
+AUTHORS: Barri Indira Devi; J Kalaivannan; Sumathi Jones; C S Janaki; Dhastagir Sheriff; K Prabhu; Deepalakkshmi Balakrishnan; Angelin David Selvam
+KEYWORDS: ABTS; Ayurvedic; DPPH; Dhanwanthararishtam; FRAP; antioxidant
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/40061653/
+
+ABSTRACT:
+BACKGROUND: Dhanwanthararishtam is a classical Ayurvedic medicine, primarily used for postnatal care and rejuvenation.
+AIM: The present study evaluates the antioxidant properties of the Ayurvedic medicine Dhanwanthararishtam, traditionally used for postnatal care to rejuvenate and strengthen the mother.
+METHODS: ABTS, DPPH, and FRAP, were the antibiotic assays carried out following standard protocols.
+RESULTS: Among these assays, Dhanwanthararishtam exhibited exceptional results at very low concentrations in the FRAP assay, while the ABTS and DPPH assays showed moderate antioxidant activities.
+CONCLUSION: These findings clearly demonstrate the antioxidant potential of Dhanwanthararishtam, supporting its medicinal efficacy.

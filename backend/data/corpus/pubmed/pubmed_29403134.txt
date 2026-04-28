@@ -1,0 +1,16 @@
+TITLE: A Pilot Study of Correlation between Intelligence Quotient, Social Quotient, and Ayurveda Parameters in Children.
+PMID: 29403134
+DOI: 10.4103/IJPSYM.IJPSYM_227_17
+JOURNAL: Indian journal of psychological medicine
+YEAR: 2018
+AUTHORS: Satyam Sharma; Anuradha Balsavar; R P Beniwal; Triptish Bhatia; Smita N Deshpande
+KEYWORDS: Dosha; Prakriti; intelligence quotient; maladaptive behavior; performance quotient; social quotient
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/29403134/
+
+ABSTRACT:
+BACKGROUND: Intelligence quotient (IQ) and social quotient (SQ) are comparable in predicting intelligence status. The latter is assessed whenever IQ testing is not possible. According to Ayurveda, Buddhi (intelligence) is affected by Prakriti (body constitution) which depends on the predominance of Tridosha and Triguna. There is a paucity of studies to examine their association. The study was designed to examine correlation among IQ, SQ, performance quotient (PQ) and maladaptive behaviour; and to find out their relationship with primary (Anubandhya) and secondary (Anubandha) doshas with intelligence in children with mild to moderate intellectual disability.
+METHODOLOGY: Children (n = 120) were recruited from outpatient department of a tertiary care hospital as part of a clinical trial of a novel Ayurveda formulation. Stanford Binet Scale, Vineland Social Maturity Scale, Seguin Form Board Test, and Maladaptive Behavior Schedule-II were administered. Ayurvedic parameters were assessed clinically by Ayurveda practitioner. Separate regression analyses were carried out to look for associations.
+RESULTS: IQ and SQ were positively correlated (P = 0.01). Maladaptive behavior and SQ were negatively correlated (0.05). SQ was associated with secondary dosha (P = 0.002) and stage of disease (Roga Kriyakala) (P = 0.015). IQ was also associated with secondary dosha (P = 0.008).
+CONCLUSION: SQ and IQ are positively correlated. The correlation of Anubandha (secondary) dosha was high on IQ and SQ.

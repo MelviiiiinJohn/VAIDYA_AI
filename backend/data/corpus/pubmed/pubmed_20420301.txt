@@ -1,0 +1,13 @@
+TITLE: Feminization and marginalization? Women Ayurvedic doctors and modernizing health care in Nepal.
+PMID: 20420301
+DOI: 10.1111/j.1548-1387.2010.01084.x
+JOURNAL: Medical anthropology quarterly
+YEAR: 2010
+AUTHORS: Mary Cameron
+KEYWORDS: 
+MESH_TERMS: Anthropology, Cultural; Attitude to Health; Delivery of Health Care; Female; Gender Identity; Health Care Reform; Humans; Medicine, Traditional; Nepal; Physician-Patient Relations; Physicians, Women; Social Change; Women, Working
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/20420301/
+
+ABSTRACT:
+The important diversity of indigenous medical systems around the world suggests that gender issues, well understood for Western science, may differ in significant ways for non-Western science practices and are an important component in understanding how social dimensions of women's health care are being transformed by global biomedicine. Based on ethnographic research conducted with formally trained women Ayurvedic doctors in Nepal, I identify important features of medical knowledge and practice beneficial to women patients, and I discuss these features as potentially transformed by modernizing health care development. The article explores the indirect link between Ayurveda's feminization and its marginalization, in relation to modern biomedicine, which may evolve to become more direct and consequential for women's health in the country.

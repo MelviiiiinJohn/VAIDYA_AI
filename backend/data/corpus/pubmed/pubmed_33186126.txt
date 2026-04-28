@@ -1,0 +1,17 @@
+TITLE: Lived Experiences of Stroke Survivors Undergoing Ayurvedic Rehabilitation Therapy in India.
+PMID: 33186126
+DOI: 
+JOURNAL: Advances in mind-body medicine
+YEAR: 2020
+AUTHORS: Priya Baby; Rakesh V R; Hemant Kumar Gupta; Raghavendra Naik
+KEYWORDS: 
+MESH_TERMS: Humans; India; Interviews as Topic; Medicine, Ayurvedic; Patient Satisfaction; Qualitative Research; Recovery of Function; Stroke; Stroke Rehabilitation; Survivors
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/33186126/
+
+ABSTRACT:
+BACKGROUND: The traditional medical system of Ayurveda is widely practiced in India. Using the treatment principles of Panchakarma, Ayurveda offers rehabilitation therapy for patients with stroke. Although Ayurvedic rehabilitation is popular and has proven benefits, the experiences of stroke survivors undergoing Ayurvedic rehabilitation have not yet been documented in the literature.
+PURPOSE: To explore the experience of stroke survivors during rehabilitation in an inpatient Ayurvedic facility.
+METHODS: A qualitative approach with a phenomenological method was used for the study. Semi-structured interviews were conducted with 6 patients who were post-stroke and receiving inpatient rehabilitation therapy in an Ayurvedic facility in India. Thematic analyses of the verbatim transcripts were done using Lindseth & Norberg's phenomenological methodology.
+RESULTS: The main themes that emerged were "aspiring for self-efficacy," "hopefulness" and "treatment acceptance," with subthemes such as "self-reliance," resilience," "finding meaning in life," "optimism," "spirituality," "therapeutic mileu" and "perceived social support."
+CONCLUSION: The study indicates that stroke survivors undergoing Ayurvedic rehabilitation therapy look forward to improved self-reliance and experience enhanced feelings of hope. The treatment modalities used for rehabilitation are acceptable to patients. Essentially, rehabilitation in an Ayurvedic facility provides a holistic uplift in the well-being stroke survivors.

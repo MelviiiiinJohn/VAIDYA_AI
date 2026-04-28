@@ -1,0 +1,13 @@
+TITLE: Role of Liv-52 in protection against beryllium intoxication.
+PMID: 7946913
+DOI: 10.1007/BF02917423
+JOURNAL: Biological trace element research
+YEAR: 1994
+AUTHORS: S Mathur
+KEYWORDS: 
+MESH_TERMS: Animals; Berylliosis; Drug Combinations; Female; Kidney Tubules; Liver; Plant Extracts; Plants, Medicinal; Rats; Rats, Sprague-Dawley
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/7946913/
+
+ABSTRACT:
+An ayurvedic medicine, Liv-52, was studied as a prophylactic agent against beryllium-induced toxicity in rats. Administration of beryllium per se caused severe degenerative and necrotic changes in kidneys, liver, and uterus. Beryllium exposure also reduced glycogen content, activities of alkaline phosphatase, succinate-dehydrogenase, and adenosine-triphosphatase in these organs. On the contrary, activities of acid phosphatase and glucose-6-phosphatase showed marginal increase. Liv-52-primed rats exhibited comparatively less marked toxic effects.

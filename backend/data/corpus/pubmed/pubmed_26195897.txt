@@ -1,0 +1,13 @@
+TITLE: Contribution of Ayurveda in foundation of basic tenets of bioethics.
+PMID: 26195897
+DOI: 10.4103/0974-8520.158982
+JOURNAL: Ayu
+YEAR: 2014
+AUTHORS: Kiran A Tawalare; Kalpana D Nanote; Vijay U Gawai; Ashish Y Gotmare
+KEYWORDS: Ayurveda; Chatushpada; Sadvritta; Vaidyavritti; Yogya; bioethics
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/26195897/
+
+ABSTRACT:
+Ethics deal with the set of principles of right conduct. The four basic principles of bioethics - autonomy, beneficence, non-maleficence and justice are known as "principlism". Though these four principles are influenced by the western world; in the medical field they are adapted as universal ethics. Originally, Ayurveda, the Indian medical system, has strongly advocated ethical code of conduct for physicians, but does not get its due recognition till this date. Proposed article aims to compare universally accepted basic tenets of bioethics and ancient Ayurvedic ethics. For this purpose classical texts of Ayurveda and literature regarding principlism was collected and analyzed thoroughly. It was found that the essence of ethics is very well-defined and described in the fundamental texts of Ayurveda in the form of Sadvritta, Chatushpada, Yogya, Vaidyavritti and Aachara Rasayana. Hence, Ayurveda should be considered as a trailblazer in establishing the basic tenets of bioethics.

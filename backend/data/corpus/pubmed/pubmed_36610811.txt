@@ -1,0 +1,13 @@
+TITLE: Nano-ayurvedic medicine and its potential in cancer treatment.
+PMID: 36610811
+DOI: 10.1016/j.joim.2022.12.001
+JOURNAL: Journal of integrative medicine
+YEAR: 2023
+AUTHORS: Manu Lopus
+KEYWORDS: Apoptosis; Cancer; Cell cycle; Nano-ayurvedic medicine; Nanomedicine
+MESH_TERMS: Humans; Medicine, Ayurvedic; Homeopathy; Naturopathy; Yoga; Neoplasms
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/36610811/
+
+ABSTRACT:
+Nano-ayurvedic medicine is an emerging field in which nanoparticles are functionalized with active principles of potent ayurvedic herbs to enhance their efficacy and target-specific delivery. Scientific advances in the past couple of decades have revealed the molecular mechanisms behind the anticancer potential of several ayurvedic herbs, attributed chiefly to their secondary metabolites including polyphenols and other active substances. With the advancement of nanotechnology, it has been established that size-, shape-, and surface-chemistry-optimized nanoparticles can be utilized as synergizing carriers for these phytochemicals. Nano-ayurvedic medicine utilizes herbs that are commonly used in Ayurveda to functionalize different nanoparticles and thereby enhance their potency and target specificity. Studies have shown that the active phytochemicals of such herbs can be coated onto the nanoparticles of different metals, such as gold, and that they work more efficiently than the free herbal extract, for example, in inhibiting cancer cell proliferation. Recently, an Ayurveda, Yoga & Naturopathy, Unani, Siddha and Homeopathy (AYUSH)-based clinical trial in humans indicated the anticancer potential of such formulations. Nano-ayurvedic medicine is emerging as a potential treatment option for hyperproliferative diseases.

@@ -1,0 +1,13 @@
+TITLE: Anthelmintic evaluation of three ayurvedic formulations: a transmission electron microscopy study in Raillietina sp. (Cestoda).
+PMID: 38009143
+DOI: 10.1007/s12639-023-01630-6
+JOURNAL: Journal of parasitic diseases : official organ of the Indian Society for Parasitology
+YEAR: 2023
+AUTHORS: Risa Parkordor Chen; Amar Deep Soren; Arun K Yadav
+KEYWORDS: Anthelmintic; Ayurveda; Birangasav; Krimimudgar Ras; Kriminol; Raillietina; Transmission electron microscopy
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/38009143/
+
+ABSTRACT:
+Ayurveda is one of the ancient traditional medicine systems in India. However, several Ayurvedic medicines lack scientific evidence about their efficacy. This study reports the in vitro anthelmintic effects of three common Ayurvedic formulations, Krimimudgar Ras, Kriminol, and Birangasav on a poultry cestode Raillietina sp., using transmission electron microscopy (TEM). Adult cestodes were exposed to different concentrations of Ayurvedic formulations and the paralyzed parasites from the highest concentration (50 mg/mL) of Ayurvedic formulations, the reference anthelmintic praziquantel (PZQ) together with control were picked up and processed for TEM. The TEM studies of control cestode parasites revealed a normal arrangement of microthrix layer, basal lamina, longitudinal muscle layer, and a normal nucleus and mitochondria. Importantly, the cestodes that were exposed to 50 mg/mL concentration of Krimimudgar Ras revealed the most prominent ultrastructural alterations in the body of parasites in the form of a disrupted microthrix layer, basal lamina, muscle layer and mitochondria. The nucleus also appeared dense and irregular in shape with scattered chromatin and disrupted nuclear membrane. Kriminol-treated worms revealed considerably less damage, whereas Birangasav-treated worms revealed destructive effects in microthrix layer, nucleus and mitochondria. Through the findings of the present study, it can be concluded that of the three common Ayurvedic formulations studied, Krimimudgar Ras causes maximum degree of internal alterations in cestode parasites and thus may be considered as a good anthelmintic agent.

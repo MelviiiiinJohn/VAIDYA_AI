@@ -1,0 +1,12 @@
+TITLE: Ayurvedic medicine and primary health care.
+PMID: 7222245
+DOI: 10.1177/004947558101100211
+JOURNAL: Tropical doctor
+YEAR: 1981
+AUTHORS: N R Fendall
+KEYWORDS: 
+MESH_TERMS: Community Health Workers; Humans; India; Male; Medicine, Ayurvedic; Pakistan; Primary Health Care
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/7222245/
+
+ABSTRACT:

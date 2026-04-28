@@ -1,0 +1,12 @@
+TITLE: Corrigendum to "Ayurvedic lipid based rasayans - A perspective on the preparation and pharmacological significance of lipids on the bioavailability of phytoconstituents" [J Ayurveda Integr Med 13 (2022) 100526].
+PMID: 37839224
+DOI: 10.1016/j.jaim.2023.100810
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2023
+AUTHORS: Sharadendu Bali; Suvarna Prasad; Vipin Saini
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Published Erratum
+URL: https://pubmed.ncbi.nlm.nih.gov/37839224/
+
+ABSTRACT:

@@ -1,0 +1,16 @@
+TITLE: Ayurvedic Ingredients in Dermatology: A Call for Research.
+PMID: 39552100
+DOI: 10.1111/jocd.16673
+JOURNAL: Journal of cosmetic dermatology
+YEAR: 2025
+AUTHORS: Nupur Singh; Angela N Brown; Michael H Gold
+KEYWORDS: ayurveda; ayurvedic medicine; natural ingredients; natural skincare
+MESH_TERMS: Humans; Medicine, Ayurvedic; Dermatology; Cosmetics; Skin Care; Plant Extracts
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/39552100/
+
+ABSTRACT:
+BACKGROUND: With the ever-changing cosmetic landscape, Ayurvedic skincare, rooted in the holistic medical system of Ayurveda from India, has gained popularity in Western countries due to its natural ingredients and multipurpose benefits. Originating from the earth's sources, such as plants and minerals, each ingredient like ashwagandha, turmeric, and neem among others are believed to address various cosmetic and medical issues.
+AIMS AND METHODS: Despite centuries of anecdotal evidence, modern clinical trials validating these claims are limited. This paper looked to investigate current literature regarding Ayurvedic skincare and promote its continued research.
+RESULTS: Existing in vitro studies have demonstrated significant potential, indicating the need for further large-scale testing. The rise of Ayurvedic ingredients is partially driven by the increasing cost of healthcare and the belief in the superiority of natural self-medication. However, healthcare providers must educate patients on the potential dangers of relying solely on natural products. Products like concentrated lemon juice or homemade sunscreens lack scientific validation and have been implicated in various cosmetic and medical issues, highlighting the need to prevent misinformation and improve education from trusted sources.
+CONCLUSIONS: This paper explores the current literature that establishes promising prospects for Ayurvedic skincare, emphasizing the need for quality control and clinical trials, and highlights how Ayurvedic medicine, as it modernizes, holds the potential to become a major player in cosmetic dermatology.

@@ -1,0 +1,12 @@
+TITLE: [Ayurvedic medicine--possibilities and limits].
+PMID: 9745341
+DOI: 
+JOURNAL: Praxis
+YEAR: 1998
+AUTHORS: P V Rai
+KEYWORDS: 
+MESH_TERMS: Combined Modality Therapy; Humans; India; Medicine, Ayurvedic; Patient Care Team; Psychosomatic Medicine
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/9745341/
+
+ABSTRACT:

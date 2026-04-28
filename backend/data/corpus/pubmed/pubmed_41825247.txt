@@ -1,0 +1,13 @@
+TITLE: Three years of chemotherapy tolerance with concurrent Ayurvedic treatment in a metastatic lung adenocarcinoma: A case report.
+PMID: 41825247
+DOI: 10.1016/j.jaim.2026.101325
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2026
+AUTHORS: Ranjit G Nimbalkar; Prathamesh A Marne; Vaishnavi M Kulkarni; Akshay M Baheti; Anil T Pawar; Amol A Tagalpallewar; Manasi R Nimbalkar
+KEYWORDS: Ayurveda; Chemotherapy; Integrative medicines; Lung adenocarcinoma; Metastatic non-small cell lung cancer; Side effects; Toxicity
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/41825247/
+
+ABSTRACT:
+Lung adenocarcinoma, a prevalent form of non-small cell lung cancer, presents significant challenges due to its advanced stage at diagnosis and heterogeneity. This case report details the therapeutic journey of a 61-year-old female patient diagnosed with metastatic lung adenocarcinoma, managed through an integrative approach combining chemotherapy and Ayurvedic treatment. Conventional therapy consisted of carboplatin, pemetrexed, and geftinib, targeting both primary and metastatic sites. Concurrent Ayurvedic treatment was introduced to alleviate chemotherapy-related side effects and enhance the patient's quality of life. Over a 36 months period, the patient demonstrated minimal side effects and a near-complete regression of the primary lung lesions. This case highlights the potential of Ayurvedic medicine as an adjunct to chemotherapy, offering improvements in symptom management and overall patient well-being, without obstructing the chemotherapy efficacy.

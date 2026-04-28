@@ -1,0 +1,13 @@
+TITLE: Some thoughts on the undergraduate Ayurveda curriculum.
+PMID: 36694391
+DOI: 10.20529/IJME.2023.004
+JOURNAL: Indian journal of medical ethics
+YEAR: 2023
+AUTHORS: Shailaja Chandra
+KEYWORDS: 
+MESH_TERMS: Male; Humans; Medicine, Ayurvedic; Curriculum; Students; Writing
+PUBLICATION_TYPES: Journal Article; Comment
+URL: https://pubmed.ncbi.nlm.nih.gov/36694391/
+
+ABSTRACT:
+In his reflective piece in this issue, Kishor Patwardhan has exposed the hollowness of the Ayurvedic curriculum in some approaches to anatomy and physiology [1]. Being a teacher of Ayurvedic physiology at the Banaras Hindu University (BHU) and a widely published researcher, his views should be heeded by those responsible for designing the curricula of the Bachelor of Ayurvedic Medicine and Surgery (BAMS). His paper is not a one-off lament. Patwardhan and several others have been writing for over 10 years on the contradictions between recognised medical science and what is professed in the Ayurvedic curriculum [2, 3]. Having himself subscribed to such subterfuges in the past, he now warns that to "superimpose modern science over classical references (is) unscientific," adding that "such misinterpretations could lead to clinical misapplication, misjudgement" and "smother innovation" [1].

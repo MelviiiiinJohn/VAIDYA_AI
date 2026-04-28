@@ -1,0 +1,13 @@
+TITLE: A Body Of Knowledge: The Wellcome Ayurvedic Anatomical Man And His Sanskrit Context.
+PMID: 19890448
+DOI: 10.1163/157342109X423793
+JOURNAL: Asian medicine (Leiden, Netherlands)
+YEAR: 2009
+AUTHORS: Dominik Wujastyk
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/19890448/
+
+ABSTRACT:
+A widely-known painting currently in the Wellcome Library (Iconographic 574912i) depicts an anatomical view of the male human body according to the tenets of classical Indian medicine, or ayurveda. The painting is surrounded by text passages in the Sanskrit language on medical and anatomical topics. In this paper, the Sanskrit texts are identified, edited, translated and assessed. I establish a terminus a quo for the painting, and explore the relationship of text and image.

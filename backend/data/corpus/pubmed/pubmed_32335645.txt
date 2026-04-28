@@ -1,0 +1,13 @@
+TITLE: Health System Development in Nepal.
+PMID: 32335645
+DOI: 10.31729/jnma.4839
+JOURNAL: JNMA; journal of the Nepal Medical Association
+YEAR: 2020
+AUTHORS: Baburam Marasini
+KEYWORDS: 
+MESH_TERMS: Delivery of Health Care; History; History, 18th Century; History, 20th Century; History, Ancient; History, Medieval; Humans; Medicine, Ayurvedic; Nepal; Public Health; Quality Improvement
+PUBLICATION_TYPES: Historical Article; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/32335645/
+
+ABSTRACT:
+The development of health system in Nepal dates back from ancient period to the modern period starting from ayurvedic medicine to today's modern allopathic treatment. With regard to the different rulers in different time period, the number of improvements and changes in the health system of Nepal has been made. Moreover, the health system is further strengthened by the involvement of people and better management of health information and drug supply. Keywords: Bir Hospital; Community health; Health; Nepal.

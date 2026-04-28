@@ -1,0 +1,16 @@
+TITLE: Establishing key components of a combined ayurvedic diet and yoga therapy program for weight management in women with polycystic ovary syndrome: a Delphi study.
+PMID: 41146126
+DOI: 10.1186/s12906-025-05130-3
+JOURNAL: BMC complementary medicine and therapies
+YEAR: 2025
+AUTHORS: Vibhuti Rao; Mike Armour; Jennifer Rioux; Birinder S Cheema; Alison Maunder; Caroline A Smith; Carolyn Ee
+KEYWORDS: Ayurveda; Diet; Excess weight; Lifestyle; Physical activity; Polycystic ovary syndrome; Traditional and complementary medicine; Weight management.; Yoga
+MESH_TERMS: Yoga; Humans; Female; Delphi Technique; Polycystic Ovary Syndrome; Medicine, Ayurvedic; Adult
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/41146126/
+
+ABSTRACT:
+BACKGROUND: Women with polycystic ovary syndrome (PCOS) use Ayurveda and yoga to manage the symptoms, including excess weight. However, heterogeneity in the components of clinical trials limits the quality of current evidence in this area. This Delphi study aimed to address these issues of heterogeneity by developing a list of recommendations of key components for the design of a combined Ayurvedic diet and yoga therapy (AY) program for weight management in PCOS.
+METHODS: Two rounds of an online Delphi method were used to establish consensus from qualified and experienced Ayurveda and yoga experts. Round one presented a mix of multiple-choice and open-ended questions, allowing experts to individually identify components they considered key to the design of AY interventions. Items that did not reach consensus (≤ 80%) and new items suggested by the experts in the first round were analysed and presented for agreement in round 2. Any statement demonstrating ≥ 75% agreement was determined to have reached a consensus in the second round.
+RESULTS: 17 experts completed the first round, and 16 completed the second round of this Delphi study. There was a strong consensus that a combined AY intervention would be more effective than Ayurveda diet or yoga alone for weight-related outcomes. The experts reached a consensus on the parameters of the intervention (dosage and setting), provider qualification and training, approach, and components to be included in an AY program.
+CONCLUSIONS: This study represents the first step in developing a consensus-based AY program for lifestyle management of PCOS. Future studies are needed to confirm the feasibility and acceptability of this program.

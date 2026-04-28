@@ -1,0 +1,13 @@
+TITLE: Changing perspectives: unveiling the risks of ashwagandha-induced hepatotoxicity.
+PMID: 37982556
+DOI: 10.17235/reed.2023.10080/2023
+JOURNAL: Revista espanola de enfermedades digestivas
+YEAR: 2025
+AUTHORS: Sergio Casiano-Manzano; Macarena Torres-Larrubia; Alberto Masa-Caballero; Zuliani Jiménez-Colmenarez; Elisa Martín-Noguerol; Miguel Fernández-Bermejo; Pablo Solís-Muñoz
+KEYWORDS: 
+MESH_TERMS: Humans; Chemical and Drug Induced Liver Injury; Male; Medicine, Ayurvedic; Withania; Middle Aged; Plant Extracts
+PUBLICATION_TYPES: Journal Article; Case Reports
+URL: https://pubmed.ncbi.nlm.nih.gov/37982556/
+
+ABSTRACT:
+Ashwagandha, an herb popular in Ayurvedic medicine, is renowned for its health-enhancing properties. However, its association with liver damage in recent years has raised significant concerns, necessitating careful assessment and management. This case underscores the dangers of Ashwagandha, particularly for individuals with preexisting liver conditions, where it can lead to life-threatening acute-on-chronic liver failure. The lack of solid clinical evidence supporting Ashwagandha's health claims emphasizes the need for an evidence-based approach. Public education is essential to raise awareness of the risks associated with herbal supplements and prevent liver diseases.

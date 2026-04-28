@@ -1,0 +1,13 @@
+TITLE: Piperlongumine (piplartine) as a lead compound for anticancer agents - Synthesis and properties of analogues: A mini-review.
+PMID: 30006159
+DOI: 10.1016/j.ejmech.2018.06.057
+JOURNAL: European journal of medicinal chemistry
+YEAR: 2018
+AUTHORS: Kamil Piska; Agnieszka Gunia-Krzyżak; Paulina Koczurkiewicz; Katarzyna Wójcik-Pszczoła; Elżbieta Pękala
+KEYWORDS: Ayurveda; Chemotherapy; Natural product compounds; Piperlongumine; Piplartine; SAR
+MESH_TERMS: Animals; Antineoplastic Agents, Phytogenic; Chemistry Techniques, Synthetic; Dioxolanes; Drug Discovery; Humans; Neoplasms; Piper; Piperidones; Structure-Activity Relationship
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/30006159/
+
+ABSTRACT:
+Piperlongumine, also known as piplartine, is an amide alkaloid of Piper longum L. (long piper), a medical plant known from Ayurvedic medicine. Although was discovered well over fifty years ago, its pharmacological properties have been uncovered in the past decade. In particular, piperlongumine has been most extensively studied as a potential anticancer agent. Piperlongumine has exhibited cytotoxicity against a broad spectrum of human cancer cell lines, as well as demonstrated antitumor activity in rodents. Piperlongumine has also been found to be a proapoptotic, anti-invasive, antiangiogenic agent and synergize with modern chemotherapeutic agents. Because of its clinical potential, several studies were undertaken to obtain piperlongumine analogues, which have exhibited more potent activity or more appropriate drug-like parameters. In this review, the synthesis of piperlongumine analogues and piperlongumine-based hybrid compounds, as well as their anticancer properties and the molecular basis for their activity are explored. General structure-activity relationship conclusions are drawn and directions for the future research are indicated.

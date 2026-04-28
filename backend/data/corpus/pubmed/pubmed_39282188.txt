@@ -1,0 +1,13 @@
+TITLE: Antiviral and Cytoprotective Effect of Zinc (Yasad Bhasma) Based Nanoformulations Against Bovine Coronavirus.
+PMID: 39282188
+DOI: 10.1007/s12088-024-01255-0
+JOURNAL: Indian journal of microbiology
+YEAR: 2024
+AUTHORS: Anju Manuja; Balvinder Kumar; Dharvi Chhabra; Basanti Brar; T Riyesh; Yash Pal; T K Bhattacharya; Minakshi Prasad
+KEYWORDS: Antiviral; Bovine; Corona virus; Hydroxychloroquine; Yasad bhasam; Zinc
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/39282188/
+
+ABSTRACT:
+Ayurvedic medicine utilizes metal-based preparations, known as bhasmas, to treat various health conditions. Yasad bhasma (YB), a zinc-based ayurvedic preparation, shows promise as a potential candidate for developing zinc-based nanomedicines with anti-inflammatory and antioxidant properties. In this study, we synthesized a formulation combining YB and hydroxychloroquine (HC) as a zinc ionophore (YBHC) and investigated its biocompatibility and antiviral effects against buffalo calf coronavirus (BCoV) in Vero cells. Our results demonstrated that the formulation exhibited good conformity and enhanced cell proliferation compared to untreated cells. Additionally, no cytopathic effects were observed in BCoV-infected Vero cells treated with YBHC and YB, while infected control cells exhibited cytopathic effects. YB showed cytoprotection by promoting epithelial tissue turnover. We further explored whether YB/YBHC exerted a lysosomotropic effect to produce antiviral effects on coronavirus-adapted Vero cells, but no cell internalization was observed. In addition to the synergistic antiviral effect of YB and HC, YB may play a vital role in rejuvenating affected tissues.

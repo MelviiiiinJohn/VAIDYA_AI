@@ -1,0 +1,16 @@
+TITLE: Learning technology for Ayurveda with pedagogically designed virtual patient case simulations.
+PMID: 40620433
+DOI: 10.3389/fmed.2025.1537047
+JOURNAL: Frontiers in medicine
+YEAR: 2025
+AUTHORS: Prema Nedungadi; Rammanohar Puthiyedath; Romita Jinachandran; Shyamasundaran Kulangara; Sushma Naranappa Salethoor; Mandip Goyal; Nagarajan Chockan; Anup Thakur; Raghu Raman
+KEYWORDS: Ayurveda; SDG3: good health and wellbeing; SDG4 quality education; TCAM; complementary and alternative medicine; learning technology; technology-enhanced learning; virtual patients
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/40620433/
+
+ABSTRACT:
+INTRODUCTION: Ayurveda education in India has seen limited integration of learning technology, leading to significant gaps in clinical skill development. This study introduces AyurSIM, a virtual patient simulation platform designed with interactive virtual cases replicating real-world scenarios to address this gap, offering structured educational modules from patient examination through follow-up care, incorporating Ayurveda protocols and a comprehensive database of disease patterns.
+METHODS: AyurSIM was developed using pedagogical frameworks building on experiential learning, problem-solving tasks, and reflective practice. The platform enables the creation of regionally adapted virtual cases, aligning with diverse Ayurvedic practices while maintaining a structured protocol. Usability was evaluated using the validated System Usability Scale (SUS) among 210 diverse participants during training workshops.
+RESULTS: The platform achieved a "good" SUS score of 77.08. Participants commended the intuitive interface, immersive learning experience, and educational value. Suggested improvements included integrating AR/VR technologies, expanding clinical content across disciplines, and multilingual support.
+DISCUSSION: AyurSIM effectively bridges traditional Ayurveda education with modern methodologies, providing culturally responsive, practical learning experiences. The findings suggest that the blended pedagogical approach provides a robust framework for Ayurveda education. The ability to simulate realistic virtual patient clinical scenarios in a structured manner underscores the platform's value in preparing students for real-world practice.

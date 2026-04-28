@@ -1,0 +1,17 @@
+TITLE: Shelf-life evaluation of Rasayana Churna: A preliminary study.
+PMID: 25558165
+DOI: 10.4103/0974-8520.146247
+JOURNAL: Ayu
+YEAR: 2014
+AUTHORS: Priyanka Verma; Galib; Biswajyoti Patgiri; Pradeep Kumar Prajapati
+KEYWORDS: Accelerated stability; Bhavana; Churna; Rasayana; Saviryta Avadhi; shelf-life
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/25558165/
+
+ABSTRACT:
+BACKGROUND: Concept of Saviryta Avadhi (shelf-life) of Ayurvedic dosage forms is well-defined in classics of Ayurveda. Information on this is scattered in initial classics of Ayurveda like Charaka Samhita, but focused well after 13(th) Century AD in texts such as Vangasena Samhita, Sharangadhara Samhita and Yogaratnakara. Though the concepts have a strong background; considering the pharmaceutical development, a need is felt to re-evaluate the age old concepts by following current norms.
+AIM: To evaluate shelf-life of two samples of Rasayana Churna.
+MATERIALS AND METHODS: Raw material was procured from The Pharmacy, Gujarat Ayurved University and authenticated at Pharmacognosy Laboratory. Individual drugs were powdered and blended in specified ratio to obtain Rasayana Churna (RC). RC was levigated with decoction of Amalaki, Guduchi and Gokshura to prepare Bhavita Rasayana Churna (BRC). Both the samples were subjected to accelerated stability studies by following standard guidelines.
+RESULTS: Both the samples are bitter and astringent with characteristic odor. RC is creamish brown in colour, while BRC is dark blackish brown. These Organoleptic characters were unchanged till the 6(th) month of study. On comparision, BRC is found to be more stable than RC.
+CONCLUSION: This signifies that, Bhavana not only incorporates additional therapeutic attributes, but also helpful in increasing shelf-life.

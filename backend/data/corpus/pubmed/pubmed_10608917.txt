@@ -1,0 +1,13 @@
+TITLE: Terminalia arjuna.
+PMID: 10608917
+DOI: 
+JOURNAL: Alternative medicine review : a journal of clinical therapeutic
+YEAR: 1999
+AUTHORS: 
+KEYWORDS: 
+MESH_TERMS: Animals; Cardiovascular Diseases; Humans; Hyperlipidemias; India; Medicine, Ayurvedic; Plant Extracts
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/10608917/
+
+ABSTRACT:
+Terminalia arjuna is a deciduous tree found throughout India growing to a height of 60-90 feet. The thick, white-to-pinkish-gray bark has been used in India's native Ayurvedic medicine for over three centuries, primarily as a cardiac tonic. Clinical evaluation of this botanical medicine indicates it can be of benefit in the treatment of coronary artery disease, heart failure, and possibly hypercholesterolemia. It has also been found to be antibacterial and antimutagenic. Terminalia's active constituents include tannins, triterpenoid saponins (arjunic acid, arjunolic acid, arjungenin, arjunglycosides), flavonoids (arjunone, arjunolone, luteolin), gallic acid, ellagic acid, oligomeric proanthocyanidins (OPCs), phytosterols, calcium, magnesium, zinc, and copper.

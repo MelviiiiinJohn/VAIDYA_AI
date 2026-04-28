@@ -1,0 +1,13 @@
+TITLE: Vajra Bhasma, Ayurvedic medicine: a rare and unusual cause of Lyell's syndrome and its successful management.
+PMID: 33127708
+DOI: 10.1136/bcr-2020-237891
+JOURNAL: BMJ case reports
+YEAR: 2020
+AUTHORS: Shivakumar M Channabasappa; Bhavna Gupta; Shruthi Dharmappa
+KEYWORDS: Adult intensive care; pharmacology and therapeutics; resuscitation; skin; unwanted effects / adverse reactions
+MESH_TERMS: Adult; Diagnosis, Differential; Female; Humans; Medicine, Ayurvedic; Skin; Stevens-Johnson Syndrome
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/33127708/
+
+ABSTRACT:
+Toxic epidermolysis necrosis (TEN) or Lyell syndrome is a potentially life-threatening immunological adverse skin disease, which mostly occurs secondary to the intake of an offending drug. It commonly manifests as a widespread exfoliating bullous lesion in skin and mucous membrane mimicking superficial burns and may result in hypovolemic and/or septic shock. Authors report an unusual case of Lyell's syndrome in a 42-year-old woman, secondary to the intake of Ayurveda medicine 'Vajra Bhasma' (Diamond Ash) prescribed by an Ayurveda physician for treatment of her trigeminal neuralgia. After 8th day of continuous medication intake, she had prodromal illness and rapidly developing exfoliative skin lesion extended over 80% of total body surface area, breathing difficulty, dizziness and anuria. The case was successfully managed by timely diagnosis, adequate hydration and administration of immunoglobulins. After 17 days, the skin epithelium regenerated, and she improved clinically with some depigmented lesions at discharge, which were normalised without any sequel during her further follow-up visits in hospital. Identification and withdrawal of the suspected drug, adequate resuscitation and early immunoglobulin administration are critical in management of TEN.

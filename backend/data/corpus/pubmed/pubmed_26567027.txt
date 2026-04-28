@@ -1,0 +1,16 @@
+TITLE: Assessment of Quality of Life in Patients With Skin Disorders Undergoing Ayurvedic Panchakarma (Biopurification) as Management.
+PMID: 26567027
+DOI: 10.1177/2156587215615026
+JOURNAL: Journal of evidence-based complementary & alternative medicine
+YEAR: 2016
+AUTHORS: Harish Deshpande; Shivakumar; M B Kavita; T B Tripathy; Ashutosh Chaturvedi
+KEYWORDS: Ayurveda; Panchakarma; quality of life; skin diseases
+MESH_TERMS: Adult; Female; Follow-Up Studies; Humans; Male; Medicine, Ayurvedic; Middle Aged; Quality of Life; Skin Diseases; Surveys and Questionnaires; Young Adult
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/26567027/
+
+ABSTRACT:
+BACKGROUND: Chronic skin conditions can have a negative impact on one's quality of life, affecting their physical, functional, and emotional well-being. Whereas biopurifactory measures (panchakarma) of Ayurveda claims to provide better quality of life after treatment. Hence current study is planned to provide evidence in patients with skin disorders, undergoing Ayurvedic treatment.
+METHODOLOGY: Sixty patients with skin disorder, who underwent purification therapies like therapeutic emesis and therapeutic purgation, were randomly placed in 2 groups to assess quality of life. Quality of life assessment was done with the help of Skindex-29 among the patients before and after Ayurvedic purification therapy. Thereafter, the quality of life assessment was done on the first follow-up.
+RESULTS: A statistically significant improvement in the quality of life domains-emotions, functioning, and symptoms-after the Ayurvedic management was observed with P value <.001.
+CONCLUSION: Study concludes that there is improvement in quality of life among patients with skin disease after undergoing Ayurveda purification therapies.

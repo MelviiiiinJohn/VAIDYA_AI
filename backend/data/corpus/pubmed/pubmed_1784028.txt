@@ -1,0 +1,13 @@
+TITLE: Can we dispense with Ayurvedic samskaras?
+PMID: 1784028
+DOI: 
+JOURNAL: Journal of postgraduate medicine
+YEAR: 1991
+AUTHORS: S Thorat; S Dahanukar
+KEYWORDS: 
+MESH_TERMS: Aconitum; Animals; Female; India; Male; Medicine, Ayurvedic; Mice
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/1784028/
+
+ABSTRACT:
+Crude aconite is an extremely lethal substance. However, the science of Ayurveda looks upon aconite as a therapeutic entity. Crude aconite is always processed i.e. it undergoes 'samskaras' before being utilised in the Ayurvedic formulations. This study was undertaken in mice, to ascertain whether 'processed' aconite is less toxic as compared to the crude or unprocessed one. It was seen that crude aconite was significantly toxic to mice (100% mortality at a dose of 2.6 mg/mouse) whereas the fully processed aconite was absolutely non-toxic (no mortality at a dose even 8 times as high as that of crude aconite). Further, all the steps in the processing were essential for complete detoxification.

@@ -1,0 +1,13 @@
+TITLE: 'Ayurveda', hyperemesis and anaemia in pregnancy.
+PMID: 40970100
+DOI: 10.1177/1753495X251378589
+JOURNAL: Obstetric medicine
+YEAR: 2025
+AUTHORS: Adam Morton
+KEYWORDS: Hyperemesis; anaemia; complementary therapies; cortisol deficiency; lead toxicity
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/40970100/
+
+ABSTRACT:
+Nausea, vomiting and anaemia are common complications of pregnancy. A case of hyperemesis and unexplained anaemia in a woman of South Asian ethnicity is presented. Further investigation revealed hypothalamic-pituitary-adrenal axis insufficiency and lead toxicity, most likely secondary to an Ayurvedic powder she had recently ceased. The importance of considering adulteration of complementary and alternative preparations as a cause of pregnancy complications is discussed.

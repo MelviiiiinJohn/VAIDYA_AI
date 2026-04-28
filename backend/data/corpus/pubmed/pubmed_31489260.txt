@@ -1,0 +1,16 @@
+TITLE: Blood Lead Levels of Children Using Traditional Indian Medicine and Cosmetics: A Feasibility Study.
+PMID: 31489260
+DOI: 10.1177/2164956119870988
+JOURNAL: Global advances in health and medicine
+YEAR: 2019
+AUTHORS: Julia Keosaian; Thuppil Venkatesh; Salvatore D'Amico; Paula Gardiner; Robert Saper
+KEYWORDS: Ayurvedic medicine; blood lead levels; children; kohl; pediatric; traditional medicine
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/31489260/
+
+ABSTRACT:
+BACKGROUND: Traditional Indian cosmetics and Ayurvedic medicines may contain lead. Previous studies have shown a relationship between eye cosmetic use (kohl) in children and elevated blood lead levels (BLLs) > 10 µg/dL. However, an association between Ayurvedic use and elevated BLLs in children is unknown and understudied.
+METHODS: We assessed the feasibility of collecting BLLs in children attending Ayurvedic outpatient settings in India. Our pilot study took place over 3 days in the summer of 2010 at a large public Ayurveda hospital and a small pediatric clinic in southern India. Using a trained interpreter, we administered a standardized questionnaire in Malayalam, assessing sociodemographics, Ayurvedic medicine use, kohl use, and other potential risk factors for lead exposure, to parents of pediatric outpatients. We also analyzed BLLs using a portable lead analyzer.
+RESULTS: The study enrolled 29 children (mean age, 3.8 years). The mean BLL was 6.7 µg/dL (SD = 3.5; range, 3.5-20.2). Seventy-two percent of the children used Ayurvedic medicine in the past 2 years and 55% reported kohl use. Mean BLL of Ayurvedic users and nonusers was 6.2 µg/dL and 8.5 µg/dL, respectively (P = .08). Kohl users had a statistically significant higher BLL than nonusers (8.0 µg/dL vs 5.3 µg/dL, P = .03).
+CONCLUSIONS: It is feasible to collect BLLs in pediatric Ayurvedic outpatient clinics in southern India. Collaborative relationships with community members and hospital staff were essential. Further research is needed to investigate Ayurveda and kohl use as risk factors for elevated lead burden among Indian children.

@@ -1,0 +1,13 @@
+TITLE: [Ayurveda for the treatment of obesity].
+PMID: 27546800
+DOI: 10.1556/650.2016.30534
+JOURNAL: Orvosi hetilap
+YEAR: 2016
+AUTHORS: Anna Korossy; Anna Blázovics
+KEYWORDS: Ayurveda; DNA methylation; DNS-metiláció; body type; dyslipidaemia; dyslipidemia; elhízás; obesity; testtípus; Ájurvéda
+MESH_TERMS: Body Constitution; Disease Susceptibility; Female; Humans; Male; Medicine, Ayurvedic; Obesity; Personality; Risk Factors
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/27546800/
+
+ABSTRACT:
+Obesity is an increasing problem all over the world as the lifestyle changes and fast food chains gain popularity. In India, 31% of men and 29% of women are overweight, which is a growing trend over the last 11 years. Obesity increases the risk of many diseases such as cardiovascular diseases, reflux disease, gastrointestinal tumors, and sleep apnea. Obesity without complications can also cause serious complications during surgery. In Ayurveda the formation of diseases depends on the balance of the three doshas - vata, pitta, kapha. The rate of three doshas varies depending on the body constitution of the indvidual. Studies of an Indian research group have shown that Ayurvedic body type classification may be associated with genes of inflammation and oxidative stress factors, the rate of DNA methylation and development of cardiovascular diseases. Orv. Hetil., 2016, 157(34), 1349-1352.

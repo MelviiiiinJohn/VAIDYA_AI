@@ -1,0 +1,13 @@
+TITLE: Twenty-eight days of repeated dose sub-acute toxicological evaluation of polyherbal Ayurvedic medicine BPGrit in Sprague-Dawley rats.
+PMID: 38741393
+DOI: 10.1002/jat.4625
+JOURNAL: Journal of applied toxicology : JAT
+YEAR: 2024
+AUTHORS: Acharya Balkrishna; Sandeep Sinha; Kunal Bhattacharya; Anurag Varshney
+KEYWORDS: 14‐day recovery period; 28‐day repeated dose toxicity; Ayurveda; BPGrit; Sprague–Dawley rats
+MESH_TERMS: Animals; Rats, Sprague-Dawley; Medicine, Ayurvedic; Female; Male; Rats; Plant Extracts; Dose-Response Relationship, Drug; No-Observed-Adverse-Effect Level; Toxicity Tests, Subacute; Body Weight; Toxicity Tests, Subchronic
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/38741393/
+
+ABSTRACT:
+A pre-clinical toxicological evaluation of herbal medicines is necessary to identify any underlying health-associated side effects, if any. BPGrit is an Ayurveda-based medicine prescribed for treating hypertensive conditions. High-performance liquid chromatography-based analysis revealed the presence of gallic acid, ellagic acid, coumarin, cinnamic acid, guggulsterone E, and guggulsterone Z in BPGrit. For sub-acute toxicity analysis of BPGrit, male and female Sprague-Dawley rats were given repeated oral gavage at 100, 300, and 1000 mg/kg body weight/day dosages for 28 days, followed by a 14-day recovery phase. No incidences of mortality, morbidity, or abnormal clinical signs were observed in BPGrit-treated rats throughout the study period. Also, the body weight and food consumption habits of the experimental animals did not change during the study duration. Hematological, biochemical, and histopathological analysis did not indicate any abnormal changes occurring in the BPGrit-treated rats up to the highest tested dose of 1000 mg/kg body weight/day. Finally, the study established the "no-observed-adverse-effect level" for BPGrit at >1000 mg/kg body weight/day in Sprague-Dawley rats.

@@ -1,0 +1,12 @@
+TITLE: Chronic Ayurvedic medicine use associated with major and fatal congenital abnormalities.
+PMID: 26654614
+DOI: 10.5694/mja15.00636
+JOURNAL: The Medical journal of Australia
+YEAR: 2015
+AUTHORS: Anselm Wong; Paul Dargan; Zeff Koutsogiannis; Jenni Sokol; Jayshree Ramkrishna; Shaun L Greene
+KEYWORDS: 
+MESH_TERMS: Adult; Female; Fetal Growth Retardation; Humans; Medicine, Ayurvedic; Phytotherapy; Pregnancy; Prenatal Diagnosis
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/26654614/
+
+ABSTRACT:

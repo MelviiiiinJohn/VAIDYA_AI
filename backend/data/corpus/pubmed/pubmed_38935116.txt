@@ -1,0 +1,13 @@
+TITLE: [Procedures of complementary medicine in rheumatology].
+PMID: 38935116
+DOI: 10.1007/s00393-024-01524-9
+JOURNAL: Zeitschrift fur Rheumatologie
+YEAR: 2024
+AUTHORS: Gernot Keyßer; Inna Frohne; Olaf Schultz; Monika Reuß-Borst; Oliver Sander; Alexander Pfeil
+KEYWORDS: Dietary supplements; Herbal therapy; Medicine, Ayurvedic; Mind-body medicine; Rheumatic diseases
+MESH_TERMS: Humans; Complementary Therapies; Dietary Supplements; Evidence-Based Medicine; Homeopathy; Medicine, Ayurvedic; Rheumatic Diseases; Rheumatology
+PUBLICATION_TYPES: Journal Article; English Abstract; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/38935116/
+
+ABSTRACT:
+Patients with diseases of the musculoskeletal system are confronted with a large quantity of treatment offers based on methods of complementary medicine. Despite a considerable number of publications on this topic, the scientific evidence is still poor. This article focuses on Ayurvedic medicine (AM), traditional Chinese medicine (TCM), mind-body medicine and homeopathy. These procedures have a longstanding tradition of practice and each claims to have its own theoretical concept; however, the application in the field of rheumatology can only be recommended either for specific entities or, in the case of homeopathy, not at all. In addition, this article summarizes the evidence for dietary recommendations, nutritional supplements and herbal medicine in rheumatology. The latter topics are frequently discussed in the popular press and are a much-debated issue between physicians and patients; however, clear-cut recommendations for the application on a scientific basis are the exception and mainly consist of the endorsement to adhere to the principles of a Mediterranean diet.

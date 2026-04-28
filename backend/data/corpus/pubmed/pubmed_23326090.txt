@@ -1,0 +1,16 @@
+TITLE: Anti-inflammatory activity of root bark and stem bark of Shyonaka.
+PMID: 23326090
+DOI: 10.4103/0975-9476.104434
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2012
+AUTHORS: Krunal Doshi; R Ilanchezhian; Rabinarayan Acharya; B R Patel; B Ravishankar
+KEYWORDS: Anti-inflammatory; Ayurveda; Oroxylum indicum; dashamoola; shyonaka
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/23326090/
+
+ABSTRACT:
+BACKGROUND: Shyonaka (Oroxylum indicum Vent.; Bignoniaceae) root bark is one of the ingredients of dashamoola (a group of 10 roots), and is used for its anti-inflammatory and analgesic action in a number of compound formulations in Ayurveda.
+AIM: Ayurvedic Pharmacopoeia of India (API) recommends using the stem bark instead of root bark.
+MATERIAL AND METHODS: An attempt has been made to study the anti-inflammatory activity of both root bark and stem bark kashaya (decoction) experimentally.
+CONCLUSION: Results showed significant anti-inflammatory activity of root bark and stem bark decoction.

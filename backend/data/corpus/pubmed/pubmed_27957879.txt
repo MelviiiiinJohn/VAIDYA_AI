@@ -1,0 +1,16 @@
+TITLE: Lead intoxication due to ayurvedic medications as a cause of abdominal pain in adults.
+PMID: 27957879
+DOI: 10.1080/15563650.2016.1259474
+JOURNAL: Clinical toxicology (Philadelphia, Pa.)
+YEAR: 2017
+AUTHORS: Varun Mehta; Vandana Midha; Ramit Mahajan; Vikram Narang; Praneet Wander; Ridhi Sood; Ajit Sood
+KEYWORDS: Lead; abdominal pain; ayurvedic medicine; lead intoxication
+MESH_TERMS: Abdominal Pain; Adolescent; Adult; Anemia; Chelating Agents; Female; Follow-Up Studies; Humans; India; Lead; Lead Poisoning; Male; Medicine, Ayurvedic; Penicillamine; Retrospective Studies; Risk Factors; Young Adult
+PUBLICATION_TYPES: Journal Article; Observational Study
+URL: https://pubmed.ncbi.nlm.nih.gov/27957879/
+
+ABSTRACT:
+BACKGROUND: Though a majority of cases of lead intoxication come from occupational exposures, traditional and folk remedies have also been reported to contain toxic amounts of lead. We present a large series of patients with lead poisoning due to intake of Ayurvedic medicines, all of whom presented with unexplained abdominal pain.
+METHODOLOGY: This was a retrospective, observational case series from a tertiary care center in India. The charts of patients who underwent blood lead level (BLL) testing as a part of workup for unexplained abdominal pain between 2005 and 2013 were reviewed. The patients with lead intoxication (BLLs >25 μg/dl) were identified and demographics, history, possible risk factors, clinical presentation and investigations were reviewed. Treatment details, duration, time to symptomatic recovery, laboratory follow-up and adverse events during therapy were recorded.
+RESULTS: BLLs were tested in 786 patients with unexplained abdominal pain and high levels were identified in 75 (9.5%) patients, of which a majority (73 patients, 9.3%) had history of Ayurvedic medication intake and only two had occupational exposure. Five randomly chosen Ayurvedic medications were analyzed and lead levels were impermissibly high (14-34,950 ppm) in all of them. Besides pain in abdomen, other presenting complaints were constipation, hypertension, neurological symptoms and acute kidney injury. Anemia and abnormal liver biochemical tests were observed in all the 73 patients. Discontinuing the Ayurvedic medicines and chelation with d-penicillamine led to improvement in symptoms and reduction in BLLs in all patients within 3-4 months.
+CONCLUSION: The patients presenting with severe recurrent abdominal pain, anemia and history of use of Ayurvedic medicines should be evaluated for lead toxicity. Early diagnosis in such cases can prevent unnecessary investigations and interventions, and permits early commencement of the treatment.

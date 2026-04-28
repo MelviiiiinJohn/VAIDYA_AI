@@ -1,0 +1,13 @@
+TITLE: Heaps of health, metaphysical fitness: Ayurveda and the ontology of good health in medical anthropology.
+PMID: 11623594
+DOI: 10.1086/200060
+JOURNAL: Current anthropology
+YEAR: 1999
+AUTHORS: J S Alter
+KEYWORDS: 
+MESH_TERMS: Anthropology; Health; History, 20th Century; Medicine, Ayurvedic; Philosophy, Medical; Physical Fitness
+PUBLICATION_TYPES: Historical Article; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/11623594/
+
+ABSTRACT:
+Because most scholars take it for granted that medicine is concerned with healing and problems of ill health, the way in which various medical systems define good health has not been adequately studied. Moreover, good health as such is usually regarded as a natural, normative state of being even by most medical anthropologists, who otherwise take a critical, relativist perspective on the subject of illness, pain, and disease. Using the case of Ayurvedic medicine, this article shows that there is a very different way of looking at the question of how health is embodied. This perspective is proactive and concerned with overall fitness rather than reactive and primarily concerned with either illness or disease. The argument presented here therefore seeks to go beyond the limiting--although extremely useful--orientation of remedial health care and suggest a radical challenge to some of the most basic ontological assumptions in the cross-cultural comparative study of medical systems.

@@ -1,0 +1,13 @@
+TITLE: Śodhana: An Ayurvedic process for detoxification and modification of therapeutic activities of poisonous medicinal plants.
+PMID: 26283803
+DOI: 10.4103/0257-7941.160862
+JOURNAL: Ancient science of life
+YEAR: 2015
+AUTHORS: Santosh Kumar Maurya; Ankit Seth; Damiki Laloo; Narendra Kumar Singh; Dev Nath Singh Gautam; Anil Kumar Singh
+KEYWORDS: Ayurveda; detoxification; toxicity; Śodhana
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/26283803/
+
+ABSTRACT:
+Ayurveda involves the use of drugs obtained from plants, animals, and mineral origin. All the three sources of drugs can be divided under poisonous and nonpoisonous category. There are various crude drugs, which generally possess unwanted impurities and toxic substances, which can lead to harmful health problems. Many authors have reported that not all medicinal plants are safe to use since they can bear many toxic and harmful phytoconstituents in them. Śodhana (detoxification/purification) is the process, which involves the conversion of any poisonous drug into beneficial, nonpoisonous/nontoxic ones. Vatsanābha (Aconitum species), Semecarpus anacardium, Strychnos nux-vomica, Acorus calamus, Abrus precatorius etc., are some of the interesting examples of toxic plants, which are still used in the Indian system of medicine. Aconite, bhilawanols, strychnine, β-asarone, abrin are some of the toxic components present in these plants and are relatively toxic in nature. Śodhana process involves the purification as well as reduction in the levels of toxic principles which sometimes results in an enhanced therapeutic efficacy. The present review is designed to extensively discuss and understand the scientific basis of the alternative use of toxic plants as a medicine after their purification process.

@@ -1,0 +1,16 @@
+TITLE: Utilizing Ayurvedic literature for the identification of novel phytochemical inhibitors of botulinum neurotoxin A.
+PMID: 27469199
+DOI: 10.1016/j.jep.2016.07.069
+JOURNAL: Journal of ethnopharmacology
+YEAR: 2017
+AUTHORS: Chinni Yalamanchili; Vamshi K Manda; Amar G Chittiboyina; Rebecca L Guernieri; William A Harrell; Robert P Webb; Leonard A Smith; Ikhlas A Khan
+KEYWORDS: 4-Hydroxycoumarin (PubChem CID: 54682930); 4-Methylumbelliferone (PubChem CID: 5280567); Acoric acid; Acoric acid (PubChem CID: 15558301); Apigenin (PubChem CID: 5280443); Ayurvedic literature; Bioterror agents; Botulinum neurotoxin serotype A inhibitors; CB 7967495 (PubChem CID: 2976838); Computer-aided drug discovery; Coumarin (PubChem CID: 323); Curcumin (PubChem CID: 969516); Drug-discovery; Fisetin (PubChem CID: 5281614); Galangin (PubChem CID: 5281616); Kavain (PubChem CID: 5281565); NSC 84094 (PubChem CID: 256756); Natural product inhibitors; Protease inhibitors
+MESH_TERMS: Botulinum Toxins, Type A; Coumarins; Cyclohexanones; Ethnopharmacology; Flavonoids; Kava; Lactones; Medicine, Ayurvedic; Phytochemicals
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/27469199/
+
+ABSTRACT:
+ETHNOPHARMACOLOGICAL RELEVANCE: Ayurveda, an ancient holistic system of health care practiced on the Indian subcontinent, utilizes a number of multi-plant formulations and is considered by many as a potential source for novel treatments, as well as the identification of new drugs. Our aim is to identify novel phytochemicals for the inhibition of bacterial exotoxin, botulinum neurotoxin A (BoNT/A) based on Ayurvedic literature. BoNT/A is released by Clostridium species, which when ingested, inhibits the release of acetylcholine by concentrating at the neuromuscular junction and causes flaccid paralysis, resulting in a condition termed as botulism, and may also lead to death due to respiratory arrest.
+METHODS: Fifteen plants were selected from the book 'Diagnosis and treatment of diseases in Ayurveda' by Vaidya Bhagwan Dash and Lalitesh Kashyap, based on their frequency of use in the formulations used for the treatment of six diseases with neuromuscular symptoms similar to botulism. Phytochemicals from these plants were screened using in silico, and in vitro methods. Structures of 570 reported phytochemicals from 14 plants were docked inside six reported BoNT/A light chain crystal structures using ensemble docking module in Maestro (Schrödinger, LLE).
+RESULTS: From the docking scores and structural diversity, nine compounds including acoric acid 1, three flavonoids, three coumarins derivatives, one kava lactone were selected and screened using an in vitro HPLC-based protease assay. The bioassay results showed that several compounds possess BoNT/A LC inhibition of 50-60% when compared to positive controls NSC 84094 and CB7967495 (80-95%).
+CONCLUSION: Further testing of the active compounds identified from Ayurvedic literature and structure-activity studies of acoric acid 1 using more sensitive bioassays is under way. The identification of acoric acid 1, a novel scaffold against BoNT/A, exemplifies the utility of Ayurvedic literature for the discovery of novel drug leads.

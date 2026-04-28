@@ -1,0 +1,13 @@
+TITLE: An Ayurvedic approach to postpartum depression.
+PMID: 19574756
+DOI: 10.1097/HNP.0b013e3181aece5a
+JOURNAL: Holistic nursing practice
+YEAR: 2009
+AUTHORS: Bobbie Posmontier; Marianne Teitelbaum
+KEYWORDS: 
+MESH_TERMS: Adult; Complementary Therapies; Depression, Postpartum; Female; Humans; Medicine, Ayurvedic; Phytotherapy
+PUBLICATION_TYPES: Case Reports; Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/19574756/
+
+ABSTRACT:
+Ayurvedic medicine has existed for more than 5000 years but is only recently receiving recognition in current medical literature. The purpose of this article is to present an overview of Ayurvedic medicine, describe Ayurvedic treatment of postpartum depression, discuss concerns about herbal preparations, and discuss implications for nursing practice and research.

@@ -1,0 +1,13 @@
+TITLE: The role of alternative medicine in rhinology.
+PMID: 22099619
+DOI: 10.1016/j.fsc.2011.10.008
+JOURNAL: Facial plastic surgery clinics of North America
+YEAR: 2012
+AUTHORS: Corrie E Roehm; Belachew Tessema; Seth M Brown
+KEYWORDS: 
+MESH_TERMS: Complementary Therapies; Dietary Supplements; Humans; Intraoperative Complications; Medicine, Ayurvedic; Medicine, Chinese Traditional; Nose Diseases; Otolaryngology; Physician-Patient Relations; Phytotherapy; Postoperative Complications; Rhinoplasty
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/22099619/
+
+ABSTRACT:
+Complementary and alternative medicine (CAM) includes treatments from traditional Chinese medicine, homeopathy, naturopathy, herbal medicine, Ayurvedic medicine, mind-body medicine, chiropractic or osteopathic manipulations, and massage. More than 40% of patients in the United States use CAM, with 17% of CAM use related to otolaryngology diagnoses, but nearly half of CAM users do not communicate their use of these medications to their physicians. Perioperative risk of bleeding is a particular concern in surgical specialties, and knowledge of these therapies and their potential adverse effects is critical.

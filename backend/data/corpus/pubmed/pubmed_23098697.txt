@@ -1,0 +1,13 @@
+TITLE: Insights on personalized medicine from Ayurveda.
+PMID: 23098697
+DOI: 10.1089/acm.2011.0698
+JOURNAL: Journal of alternative and complementary medicine (New York, N.Y.)
+YEAR: 2013
+AUTHORS: Venil N Sumantran; Girish Tillu
+KEYWORDS: 
+MESH_TERMS: Diagnosis, Differential; Disease Susceptibility; Humans; Medicine, Ayurvedic; Medicine, Chinese Traditional; Medicine, Korean Traditional; Molecular Medicine; Precision Medicine
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/23098697/
+
+ABSTRACT:
+The "omics" era of research has provided vital information on the genetic and biochemical diversity of individuals. This has lead to the emergence of "personalized medicine," wherein one aims to design specific drugs for individual patients or subtypes of patients. Indeed, the ongoing patent wars on this matter, suggest that personalized medicine represents a major goal for today's pharmaceutical industries. Although the concept of personalized medicine is new to modern medicine, it is a well-established concept in Ayurveda, the traditional system of Indian medicine that is still being practiced. Therefore, this article discusses topics that are crucial for the advancement of modern personalized medicine. These topics include disease susceptibility, disease subtypes, and Ayurvedic therapeutics. First, we explain how Ayurveda, Traditional Chinese Medicine, and Traditional Korean medicine or Sasang Constitutional medicine; conceptualize disease susceptibility and disease subtypes. Next, we focus on conceptual similarities between molecular medicine and Ayurvedic concepts of disease susceptibility and disease subtypes. For each topic, we explain the relevant experimental evidence reported in the literature. We also propose new hypotheses and suggest experimental approaches for their testing and validation.

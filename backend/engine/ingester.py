@@ -14,9 +14,24 @@ import logging
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any, Optional
+from typing import Any
 
 logger = logging.getLogger(__name__)
+
+TEXT_HEADER_PATTERN = re.compile(r"^([A-Z_]+):\s*(.*)$")
+TEXT_HEADER_KEYS = {
+    "TITLE",
+    "AUTHORS",
+    "SOURCE",
+    "JOURNAL",
+    "YEAR",
+    "DOI",
+    "PMID",
+    "KEYWORDS",
+    "MESH_TERMS",
+    "PUBLICATION_TYPES",
+    "URL",
+}
 
 # ╔══════════════════════════════════════════════════════════════════╗
 # ║  Data Structures                                               ║
@@ -179,14 +194,51 @@ def _ocr_page(page) -> str:
         return ""
 
 
-def _extract_text_from_txt(path: Path) -> str:
+def _extract_text_from_txt(path: Path) -> tuple[str, dict[str, str]]:
     """Read a plain text file with encoding fallback."""
+    text = ""
     for encoding in ("utf-8", "utf-8-sig", "latin-1", "cp1252"):
         try:
-            return path.read_text(encoding=encoding)
+            text = path.read_text(encoding=encoding)
+            break
         except (UnicodeDecodeError, ValueError):
             continue
-    return path.read_text(errors="replace")
+    if not text:
+        text = path.read_text(errors="replace")
+
+    header: dict[str, str] = {}
+    lines = text.splitlines()
+    body_start = 0
+    abstract_prefix = ""
+
+    for idx, raw_line in enumerate(lines):
+        line = raw_line.strip()
+        if not line:
+            body_start = idx + 1
+            if header:
+                break
+            continue
+
+        if line.upper().startswith("ABSTRACT:"):
+            abstract_prefix = line.split(":", 1)[1].strip()
+            body_start = idx + 1
+            break
+
+        match = TEXT_HEADER_PATTERN.match(line)
+        if not match:
+            break
+
+        key = match.group(1).strip()
+        if key not in TEXT_HEADER_KEYS:
+            break
+        header[key] = match.group(2).strip()
+        body_start = idx + 1
+
+    body = "\n".join(lines[body_start:]).strip()
+    if abstract_prefix:
+        body = f"{abstract_prefix}\n{body}".strip()
+
+    return (body or text).strip(), header
 
 
 # ╔══════════════════════════════════════════════════════════════════╗
@@ -224,11 +276,12 @@ def ingest_file(file_path: str | Path) -> Document:
     # ── Extract text ──
     page_texts: list[str] = []
     total_pages = 0
+    text_headers: dict[str, str] = {}
 
     if ext == ".pdf":
         raw_text, page_texts, total_pages = _extract_text_from_pdf(path)
     else:
-        raw_text = _extract_text_from_txt(path)
+        raw_text, text_headers = _extract_text_from_txt(path)
 
     if not raw_text.strip():
         logger.warning("No text extracted from %s", path.name)
@@ -242,15 +295,38 @@ def ingest_file(file_path: str | Path) -> Document:
     if not source_name:
         source_name = path.stem.replace("_", " ").replace("-", " ").title()
 
-    chapter = _detect_chapter(raw_text)
-    doi = _detect_doi(raw_text)
-    year = _detect_year(raw_text)
+    header_title = text_headers.get("TITLE", "").strip() if ext != ".pdf" else ""
+    header_journal = (
+        text_headers.get("JOURNAL", "").strip()
+        or text_headers.get("SOURCE", "").strip()
+        if ext != ".pdf"
+        else ""
+    )
+    header_pmid = text_headers.get("PMID", "").strip() if ext != ".pdf" else ""
+    chapter = header_pmid or _detect_chapter(raw_text)
+    doi = (
+        text_headers.get("DOI", "").strip()
+        if ext != ".pdf" and text_headers.get("DOI", "").strip()
+        else _detect_doi(raw_text)
+    )
+    year = (
+        text_headers.get("YEAR", "").strip()
+        if ext != ".pdf" and text_headers.get("YEAR", "").strip()
+        else _detect_year(raw_text)
+    )
+
+    if header_title:
+        source_name = header_title
+    elif header_journal and source_name == path.stem.replace("_", " ").replace("-", " ").title():
+        source_name = header_journal
 
     # If DOI or year is present, it's likely a modern paper
     if (doi or year) and source_type == "classical":
         # Only override if we didn't explicitly match a classical source
         if not any(k in path.stem.lower() for k in CLASSICAL_SOURCES):
             source_type = "modern"
+    if header_pmid or header_journal:
+        source_type = "modern"
 
     metadata = DocumentMetadata(
         source_name=source_name,
@@ -290,7 +366,7 @@ def ingest_directory(dir_path: str | Path) -> list[Document]:
 
     documents: list[Document] = []
     files = sorted(
-        f for f in path.iterdir()
+        f for f in path.rglob("*")
         if f.is_file() and f.suffix.lower() in SUPPORTED_EXTENSIONS
     )
 

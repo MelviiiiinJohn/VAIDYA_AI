@@ -1,0 +1,13 @@
+TITLE: Comparative antioxidant activity of individual herbal components used in Ayurvedic medicine.
+PMID: 12657303
+DOI: 10.1016/s0031-9422(02)00754-9
+JOURNAL: Phytochemistry
+YEAR: 2003
+AUTHORS: G H Naik; K I Priyadarsini; J G Satav; M M Banavalikar; D P Sohoni; M K Biyani; H Mohan
+KEYWORDS: 
+MESH_TERMS: Animals; Antioxidants; Ascorbic Acid; Biphenyl Compounds; Dose-Response Relationship, Drug; Electrochemistry; Free Radicals; Gamma Rays; Inhibitory Concentration 50; Kinetics; Lipid Peroxidation; Medicine, Ayurvedic; Microsomes, Liver; Mitochondria, Liver; Picrates; Plant Extracts; Plants, Medicinal; Pulse Radiolysis; Rats; Superoxide Dismutase; Thiobarbituric Acid Reactive Substances
+PUBLICATION_TYPES: Comparative Study; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/12657303/
+
+ABSTRACT:
+Four aqueous extracts from different parts of medicinal plants used in Ayurveda (an ancient Indian Medicine) viz., Momardica charantia Linn (AP1), Glycyrrhiza glabra (AP2), Acacia catechu (AP3), and Terminalia chebula (AP4) were examined for their potential as antioxidants. The antioxidant activity of these extracts was tested by studying the inhibition of radiation induced lipid peroxidation in rat liver microsomes at different doses in the range of 100-600 Gy as estimated by thiobarbituric acid reactive substances (TBARS). Of all these extracts, AP4 showed maximum inhibition in the TBARS formation and hence is considered the best antioxidant among these four extracts. The extracts were found to restore antioxidant enzyme superoxide dismutase (SOD) from the radiation induced damage. The antioxidant capacities were also evaluated in terms of ascorbate equivalents by different methods such as cyclic voltammetry, decay of ABTS(.-) radical by pulse radiolysis and decrease in the absorbance of DPPH radicals. The results were found to be in agreement with the lipid peroxidation data and AP4 showed maximum value of ascorbate equivalents. Therefore AP4, with high antioxidant activity, is considered as the best among these four extracts.

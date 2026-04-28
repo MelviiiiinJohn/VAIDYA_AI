@@ -1,0 +1,12 @@
+TITLE: Ayurvedic medicines in alleviating the symptoms of SARS-CoV-2 omicron variant in North Indian population: a regional genomic study.
+PMID: 37062805
+DOI: 10.1515/dmpt-2023-0009
+JOURNAL: Drug metabolism and personalized therapy
+YEAR: 2023
+AUTHORS: Konduru Rama Chandra Reddy; Chetan Sahni; Royana Singh; Hari Chandana; Rohit Sharma
+KEYWORDS: BA.2; ayurveda; genomic study; mutations; omicron; treatment
+MESH_TERMS: Humans; SARS-CoV-2; COVID-19; Genomics
+PUBLICATION_TYPES: Letter
+URL: https://pubmed.ncbi.nlm.nih.gov/37062805/
+
+ABSTRACT:

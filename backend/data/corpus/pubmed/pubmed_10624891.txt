@@ -1,0 +1,13 @@
+TITLE: Inhibition of chemical carcinogenesis by Psoralea corylifolia seeds.
+PMID: 10624891
+DOI: 10.1016/s0378-8741(99)00062-8
+JOURNAL: Journal of ethnopharmacology
+YEAR: 1999
+AUTHORS: P G Latha; K R Panikkar
+KEYWORDS: 
+MESH_TERMS: 9,10-Dimethyl-1,2-benzanthracene; Administration, Topical; Animals; Anticarcinogenic Agents; Antigens, Tumor-Associated, Carbohydrate; Carcinogens; Male; Medicine, Ayurvedic; Mice; Papilloma; Plant Extracts; Seeds; Time Factors
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/10624891/
+
+ABSTRACT:
+Psoralea corylifolia L. (Fabaceae) seeds are extensively used in Ayurvedic medicine. Topical application of 100 mg/kg body weight of the active fraction (AF) of P. corylifolia seeds inhibited the growth and delayed the onset of papilloma formation in mice, initiated with 7,12-dimethyl benz(a) anthracene and promoted using croton oil. The AF at the same dose, when administered orally, inhibited the growth of subcutaneously injected 20-methylcholanthrene (MCA)--induced soft tissue fibrosarcomas significantly. The AF has been shown by gas chromatography analysis to be composed of a mixture of glycerides of fatty acids.

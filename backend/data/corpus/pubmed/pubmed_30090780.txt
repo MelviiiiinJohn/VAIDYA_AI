@@ -1,0 +1,17 @@
+TITLE: Comparative morbidity profile of patients attending an Ayurveda clinic and a modern medicine clinic of a primary health center in rural Haryana, India.
+PMID: 30090780
+DOI: 10.4103/jfmpc.jfmpc_347_17
+JOURNAL: Journal of family medicine and primary care
+YEAR: 2018
+AUTHORS: Shashi Kant; Ayush Lohiya; Farhad Ahamed; Rizwan Suliankatchi Abdulkader; Arvind Kumar Singh; Vijay Silan
+KEYWORDS: Ayurvedic medicine; complementary medicine; morbidity; primary health care; traditional medicine
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/30090780/
+
+ABSTRACT:
+CONTEXT: There is a paucity of data on the profile of patients accessing traditional systems of medicine. A comparison of profile of patients attending an Ayurveda clinic with that of modern medicine clinic will help in better understanding of utilization of services and preference for system of medicine by the patients seeking health care.
+AIM: The aim was to study the morbidity profile of patients who attended the Ayurveda clinic of a primary health center (PHC) in rural Haryana over 1 year and compared it with that of the modern medicine clinic attendees at the same facility.
+MATERIALS AND METHODS: The study site was PHC, Dayalpur in block Ballabgarh, district Faridabad, Haryana, India. All new patients who attended the Ayurveda clinic of PHC Dayalpur in the year 2012 were included in the study. New attendees of modern medicine clinic of the same PHC in the year 2012 were used for comparison of profile of patients.
+RESULTS: In year 2012, of the total new patients registered at PHC, 26% attended Ayurveda clinic. The male-to-female ratio (0.8:1) was similar in both clinics. The representation of children up to 5 years and elderly was significantly higher (12.0% vs. 6.7% and 19.5% vs. 11.0%) in modern medicine clinic as compared to Ayurveda clinic. The most common morbidities seen in Ayurveda clinic were twak vikar or skin disease (12.3%), sandhivata or osteoarthritis (10.3%), and kasa or cough (8.5%). Three most common morbidities in modern medicine clinic were acute respiratory infection (35.7%), hypertension (10.6%), and acute febrile illness (9.2%).
+CONCLUSIONS: The study provided evidence that Ayurveda was popular among rural population in North India. Therefore, the Government of India's initiative of setting up Ayurveda clinic in PHCs is well founded.

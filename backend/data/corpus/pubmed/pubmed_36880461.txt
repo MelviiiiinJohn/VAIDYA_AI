@@ -1,0 +1,13 @@
+TITLE: "Confessions of an Ayurveda professor" - A wake up call.
+PMID: 36880461
+DOI: 10.20529/IJME.2023.008
+JOURNAL: Indian journal of medical ethics
+YEAR: 2023
+AUTHORS: Subhash C Lakhotia
+KEYWORDS: 
+MESH_TERMS: Humans; Mice; Animals; Medicine, Ayurvedic
+PUBLICATION_TYPES: Journal Article; Comment
+URL: https://pubmed.ncbi.nlm.nih.gov/36880461/
+
+ABSTRACT:
+Kishor Patwardhan's 'confession' in this journal [1] has initiated the expected debate, which I hope leads to some good developments for the teaching and practice of Ayurveda. Before, commenting on this issue, I should myself confess that I am neither formally trained in Ayurveda nor practising it. A basic research interest in Ayurvedic biology [2] led me to learn about the "fundamental principles" of Ayurveda and to experimentally examine effects of some Ayurvedic formulations using animal models like Drosophila and mouse at organismic, cellular, and molecular levels. During the past 16 to 17 years of my active engagement with Ayurvedic Biology, I had multiple opportunities to discuss the principles and philosophies of Ayurveda with formally trained Ayurvedacharyas and others who have an interest in this classical healthcare system. These experiences enhanced my appreciation of the wisdom of ancient scholars that led them to methodically compile the elaborate details of treatment for various health conditions in the classical Samhitas and, as noted earlier [3], gave me a "ring-side" view of Ayurveda. Despite the above limitations, an advantage of the "ring-side" view is the possibility of comprehending the philosophies and practices prevalent in Ayurveda in an unbiased manner and weighing them against contemporary practices in other disciplines.

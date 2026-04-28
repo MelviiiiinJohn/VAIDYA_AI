@@ -1,0 +1,13 @@
+TITLE: Effect of Coccinia indica leaf extract on plasma antioxidants in streptozotocin- induced experimental diabetes in rats.
+PMID: 12820225
+DOI: 10.1002/ptr.1195
+JOURNAL: Phytotherapy research : PTR
+YEAR: 2003
+AUTHORS: S Venkateswaran; L Pari
+KEYWORDS: 
+MESH_TERMS: Administration, Oral; Animals; Ascorbic Acid; Blood Glucose; Ceruloplasmin; Cucurbitaceae; Diabetes Mellitus, Experimental; Glutathione; Glyburide; Hypoglycemic Agents; India; Male; Medicine, Ayurvedic; Phytotherapy; Plant Extracts; Plant Leaves; Rats; Rats, Wistar; Streptozocin; Thiobarbituric Acid Reactive Substances; Vitamin E
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/12820225/
+
+ABSTRACT:
+The present study was carried out to investigate the antioxidant effect of an ethanolic extract of Coccinia indica leaves, an indigenous plant used in Ayurvedic Medicine in India, in Streptozotocin-diabetic rats. Oral administration of Coccinia indica leaf extract (CLEt) (200 mg/kg body weight) for 45 days resulted in a significant reduction in plasma thiobarbituric acid reactive substances, hydroperoxides, vitamin E and ceruloplasmin. The extract also caused a significant increase in plasma vitamin C and reduced glutathione, which clearly shows the antioxidant property of CLEt. The effect of CLEt at 200 mg/kg body weight was more effective than glibenclamide.

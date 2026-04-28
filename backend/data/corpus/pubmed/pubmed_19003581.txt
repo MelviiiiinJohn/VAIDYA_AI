@@ -1,0 +1,13 @@
+TITLE: Ayurvedic medicine constituent withaferin a causes G2 and M phase cell cycle arrest in human breast cancer cells.
+PMID: 19003581
+DOI: 10.1080/01635580802381477
+JOURNAL: Nutrition and cancer
+YEAR: 2008
+AUTHORS: Silvia D Stan; Yan Zeng; Shivendra V Singh
+KEYWORDS: 
+MESH_TERMS: Breast Neoplasms; Cell Division; Cell Line, Tumor; Ergosterol; Female; G2 Phase; Histones; Humans; Medicine, Ayurvedic; Mitosis; Phosphorylation; Reactive Oxygen Species; Withanolides; cdc25 Phosphatases
+PUBLICATION_TYPES: Journal Article; Research Support, N.I.H., Extramural
+URL: https://pubmed.ncbi.nlm.nih.gov/19003581/
+
+ABSTRACT:
+Withaferin A (WA) is derived from the medicinal plant Withania somnifera that has been safely used for centuries in the Indian Ayurvedic medicine for treatment of various ailments. We now demonstrate that WA treatment causes G2 and mitotic arrest in human breast cancer cells. Treatment of MDA-MB-231 (estrogen-independent) and MCF-7 (estrogen-responsive) cell lines with WA resulted in a concentration- and time-dependent increase in G2-M fraction, which correlated with a decrease in levels of cyclin-dependent kinase 1 (Cdk1), cell division cycle 25C (Cdc25C) and/or Cdc25B proteins, leading to accumulation of Tyrosine15 phosphorylated (inactive) Cdk1. Ectopic expression of Cdc25C conferred partial yet significant protection against WA-mediated G2-M phase cell cycle arrest in MDA-MB-231 cells. The WA-treated MDA-MB-231 and MCF-7 cells were also arrested in mitosis as judged by fluorescence microscopy and analysis of Ser10 phosphorylated histone H3. Mitotic arrest resulting from exposure to WA was accompanied by an increase in the protein level of anaphase promoting complex/cyclosome substrate securin. In conclusion, the results of this study suggest that G2-M phase cell cycle arrest may be an important mechanism in antiproliferative effect of WA against human breast cancer cells.

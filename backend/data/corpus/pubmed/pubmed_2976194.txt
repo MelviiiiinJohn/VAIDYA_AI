@@ -1,0 +1,13 @@
+TITLE: Plural medicine in Sri Lanka: do Ayurvedic and Western medical practices differ?
+PMID: 2976194
+DOI: 10.1016/0277-9536(88)90377-2
+JOURNAL: Social science & medicine (1982)
+YEAR: 1988
+AUTHORS: N E Waxler-Morrison
+KEYWORDS: 
+MESH_TERMS: Back Pain; Common Cold; Community Health Services; Cross-Cultural Comparison; Diarrhea; Humans; Medicine, Ayurvedic; Physician's Role; Physician-Patient Relations; Referral and Consultation; Sick Role; Sri Lanka
+PUBLICATION_TYPES: Comparative Study; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/2976194/
+
+ABSTRACT:
+In Sri Lanka, as in India, two formally structured systems of medicine exist side by side. While Western-style biomedicine is believed to be useful, Ayurvedic medicine is well established and commonly used. Underlying one explanation for the persistence of such plural medical systems is a functional theory, suggesting that each system is used for different treatments, diseases, or for the ideological, linguistic or social characteristics of the physician. In part, Ayurvedic and Western medicine may persist because their practitioners provide distinctly different services. We tested part of this functional explanation by sending trained 'pseudo-patients' to 764 Ayurvedic and allopathic physicians across Sri Lanka. 'Patients' reported symptoms of common cold, diarrhea or back pain, and recorded after leaving the clinic many aspects of history-taking, diagnostic procedures and physician-patient interaction. Medicines prescribed were later analyzed by a laboratory. We found, basically, no significant differences between the medical practices of sampled Ayurvedic and Western-style physicians, with one exception. While both types spend 3-4 min asking four questions and doing two or three physical examination procedures, and while both prescribe, overwhelmingly, only Western medicines, the allopathic physicians give drugs, that, from the point of view of Western medicine, either 'help' or 'harm' and Ayurvedic physicians prescribe 'neutral' medicines. While we have not directly tested the entire functional explanation we suggest that a structural explanation of the persistence of two systems of medicine may be more valid. Ayurvedic and Western medicine continue in Sri Lanka because they, as institutions, are linked to the social, economic and political structure of the society. Thus, survival is based, not on what a physician does in his practice but upon the power of his medical profession to control medical territory.

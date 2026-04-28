@@ -1,0 +1,13 @@
+TITLE: Berberine Derivatives with Different Pharmacological Activities via Structural Modifications.
+PMID: 28325147
+DOI: 10.2174/1389557517666170321103139
+JOURNAL: Mini reviews in medicinal chemistry
+YEAR: 2018
+AUTHORS: Daipeng Xiao; Zhenbao Liu; Shanshan Zhang; Mi Zhou; Fen He; Ming Zou; Junying Peng; Xiong Xie; Yanfei Liu; Dongming Peng
+KEYWORDS: Berberine; bioavailability; chemical transformation; mechanisms; pharmacological activities; structural modification.
+MESH_TERMS: Alzheimer Disease; Anti-Bacterial Agents; Anti-Inflammatory Agents, Non-Steroidal; Antimalarials; Antineoplastic Agents; Bacteria; Berberine; Humans; Medicine, Chinese Traditional; Molecular Structure; Neuroprotective Agents; Plants, Medicinal
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/28325147/
+
+ABSTRACT:
+Berberine, a quaternary ammonium protoberberine alkaloid with an isoquinoline scaffold isolated from medicinal herbs, exhibits a wide spectrum of pharmacological activities. Berberine has been used in traditional Chinese medicine and Ayurvedic medicine. However, it has poor bioavailability, which seriously limits its application and development. The chemical transformation of natural products is an effective method to improve pharmacological activities. Researches have been carried out on the modification of berberine to obtain better pharmacological properties. In this paper, the structural modifications of berberine for different biological activities and its underlying mechanisms are reviewed.

@@ -1,0 +1,13 @@
+TITLE: Phytochemistry, Food Application, and Therapeutic Potential of the Medicinal Plant (Withania coagulans): A Review.
+PMID: 34833974
+DOI: 10.3390/molecules26226881
+JOURNAL: Molecules (Basel, Switzerland)
+YEAR: 2021
+AUTHORS: Muhammad Issa Khan; Maria Maqsood; Raakia Anam Saeed; Amna Alam; Amna Sahar; Marek Kieliszek; Antoni Miecznikowski; Hafiz Shehzad Muzammil; Rana Muhammad Aadil
+KEYWORDS: Ayurvedic properties; diuretic; pharmacognostic properties; phytochemistry
+MESH_TERMS: Animals; Food; Humans; Medicine, Ayurvedic; Phytochemicals; Plant Extracts; Plants, Medicinal; Withania; Withanolides
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/34833974/
+
+ABSTRACT:
+Herbal plants have been utilized to treat and cure various health-related problems since ancient times. The use of Ayurvedic medicine is very significant because of its least reported side effects and host of advantages. Withania coagulans (Family; Solanaceae), a valuable medicinal plant, has been used to cure abnormal cell growth, wasting disorders, neural as well as physical problems, diabetes mellitus, insomnia, acute and chronic hepatic ailments. This review provides critical insight regarding the phytochemistry, biological activities, and pharmacognostic properties of W. coagulans. It has been known to possess diuretic, anti-inflammatory, anti-bacterial, anti-fungal, cardio-protective, hepato-protective, hypoglycemic, anti-oxidative, and anti-mutagenic properties owing to the existence of withanolides, an active compound present in it. Apart from withanolides, W. coagulans also contains many phytochemicals such as flavonoids, tannins, and β-sterols. Several studies indicate that various parts of W. coagulans and their active constituents have numerous pharmacological and therapeutic properties and thus can be considered as a new drug therapy against multiple diseases.

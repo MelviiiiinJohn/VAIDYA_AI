@@ -1,0 +1,16 @@
+TITLE: Double-blind, randomized, controlled, pilot study comparing classic ayurvedic medicine, methotrexate, and their combination in rheumatoid arthritis.
+PMID: 21617554
+DOI: 10.1097/RHU.0b013e31821c0310
+JOURNAL: Journal of clinical rheumatology : practical reports on rheumatic & musculoskeletal diseases
+YEAR: 2011
+AUTHORS: Daniel E Furst; Manorama M Venkatraman; Mary McGann; P Ram Manohar; Cathryn Booth-LaForce; Reshmi Sarin; P G Sekar; K G Raveendran; Anita Mahapatra; Jidesh Gopinath; P R Krishna Kumar
+KEYWORDS: 
+MESH_TERMS: Adult; Antirheumatic Agents; Arthritis, Rheumatoid; Dose-Response Relationship, Drug; Double-Blind Method; Female; Humans; Male; Medicine, Ayurvedic; Methotrexate; Middle Aged; Outcome Assessment, Health Care; Pilot Projects; Severity of Illness Index; Treatment Outcome
+PUBLICATION_TYPES: Journal Article; Randomized Controlled Trial; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/21617554/
+
+ABSTRACT:
+OBJECTIVE: To compare classic Ayurveda, methotrexate (MTX), and their combination in a double-blind, randomized, double-dummy, pilot trial in rheumatoid arthritis (RA) for 36 weeks.
+METHODS: Forty-three seropositive RA patients by American College of Rheumatology (ACR) criteria with disease duration of less than 7 years were assigned to the following treatment groups: MTX plus Ayurvedic placebo (n = 14), Ayurveda plus MTX placebo (n = 12), or Ayurveda plus MTX (n = 17). Outcomes included the Disease Activity Score (DAS28-CRP), ACR20/50/70, and Health Assessment Questionnaire--Disability Index. All measures were obtained every 12 weeks for 36 weeks. Analyses included descriptive statistics, analysis of variance, χ², or Student t test. The unique features of this study included the development of placebos for each Ayurvedic pharmacological dosage form and individualization of Ayurvedic therapy.
+RESULTS: All groups were comparable at baseline in demographics and disease characteristics. There were no statistically significant differences among the 3 groups on the efficacy measures. ACR20 results were MTX 86%, Ayurveda 100%, and combination 82%, and DAS28-CRP response were MTX -2.4, Ayurveda -1.7, and combination -2.4. Differences in adverse events among groups were also not statistically significant, although the MTX groups experienced more adverse event (MTX 174, Ayurveda 112, combination 176). No deaths occurred.
+CONCLUSIONS: In this first-ever, double-blind, randomized, placebo-controlled pilot study comparing Ayurveda, MTX, and their combination, all 3 treatments were approximately equivalent in efficacy, within the limits of a pilot study. Adverse events were numerically fewer in the Ayurveda-only group. This study demonstrates that double-blind, placebo-controlled, randomized studies are possible when testing individualized classic Ayurvedic versus allopathic treatment in ways acceptable to western standards and to Ayurvedic physicians. It also justifies the need for larger studies.

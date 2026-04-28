@@ -1,0 +1,13 @@
+TITLE: Biomedical waste management in Ayurveda hospitals - current practices and future prospectives.
+PMID: 29555257
+DOI: 10.1016/j.jaim.2017.07.011
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2019
+AUTHORS: Renju Rajan; Delvin T Robin; Vandanarani M
+KEYWORDS: Ayurveda biomedical waste; Biomedical waste; Biomedical waste management; Ecosystem; Health care waste; Traditional system
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/29555257/
+
+ABSTRACT:
+Biomedical waste management is an integral part of traditional and contemporary system of health care. The paper focuses on the identification and classification of biomedical wastes in Ayurvedic hospitals, current practices of its management in Ayurveda hospitals and its future prospective. Databases like PubMed (1975-2017 Feb), Scopus (1960-2017), AYUSH Portal, DOAJ, DHARA and Google scholar were searched. We used the medical subject headings 'biomedical waste' and 'health care waste' for identification and classification. The terms 'biomedical waste management', 'health care waste management' alone and combined with 'Ayurveda' or 'Ayurvedic' for current practices and recent advances in the treatment of these wastes were used. We made a humble attempt to categorize the biomedical wastes from Ayurvedic hospitals as the available data about its grouping is very scarce. Proper biomedical waste management is the mainstay of hospital cleanliness, hospital hygiene and maintenance activities. Current disposal techniques adopted for Ayurveda biomedical wastes are - sewage/drains, incineration and land fill. But these methods are having some merits as well as demerits. Our review has identified a number of interesting areas for future research such as the logical application of bioremediation techniques in biomedical waste management and the usage of effective micro-organisms and solar energy in waste disposal.

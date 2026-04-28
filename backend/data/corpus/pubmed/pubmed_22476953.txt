@@ -1,0 +1,13 @@
+TITLE: Buyers beware: lead poisoning due to Ayurvedic medicine.
+PMID: 22476953
+DOI: 10.1007/s11606-012-2048-y
+JOURNAL: Journal of general internal medicine
+YEAR: 2012
+AUTHORS: J Matthew R Pierce; Carlos A Estrada; Ronnie E Mathews
+KEYWORDS: 
+MESH_TERMS: Abdominal Pain; Adult; Anemia; Humans; Lead Poisoning; Male; Medicine, Ayurvedic; Succimer
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22476953/
+
+ABSTRACT:
+A 29-year-old man, who recently emigrated from India, presented with a 2-week history of abdominal pain, as well as nausea, constipation, and fatigue. He underwent removal of a parathyroid adenoma 6 weeks prior to admission and received a locally made Indian traditional medicine (Ayurveda) for pain control; however, this information was not initially available. He was instructed to take approximately 15 g/day. Initial evaluation revealed a normocytic anemia, but other workup including imaging and endoscopy was unrevealing. Given his recent use of Ayurvedic medicines, we tested for lead poisoning and found a blood lead level of 72 mcg/dl. We sent his medicine for analysis and found it had a high lead concentration of 36,000 mcg/g, which is over 25,000 times the maximum daily dose. He improved with cessation of the medicine and treatment with succimer. Lead poisoning can present with a variety of nonspecific signs and symptoms, including abdominal pain and anemia. Ayurvedic medicines, as well as traditional medicines from other cultures, may be a source of lead or other heavy metals. It is essential for physicians to be aware of adverse effects of Ayurvedic medicines as they are easily available and increasing in popularity.

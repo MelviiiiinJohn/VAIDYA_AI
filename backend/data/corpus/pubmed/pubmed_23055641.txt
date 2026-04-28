@@ -1,0 +1,13 @@
+TITLE: Nootropic herbs (Medhya Rasayana) in Ayurveda: An update.
+PMID: 23055641
+DOI: 10.4103/0973-7847.99949
+JOURNAL: Pharmacognosy reviews
+YEAR: 2012
+AUTHORS: Reena Kulkarni; K J Girish; Abhimanyu Kumar
+KEYWORDS: Ayurveda; Medhya Rasayana; memory enhancer; nootropic
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/23055641/
+
+ABSTRACT:
+Cognitive deficits that present with many of neuropsychiatric conditions and/or alone as developmental deficit demand use of nootropics to boost cognitive abilities. Recently there is a tremendous urge to explore medicinal plants globally for improving cognitive function owing to their less adverse effects. Ayurveda provides a list of herbs known for nootropic activity as well as their multi-dimensional utility in various conditions. Present paper is a review to update knowledge on pharmacological properties, major chemical constituents, therapeutic actions, preclinical studies, safety and possible mode of action of the selected herbs from ayurvedic pharmacopoeia. Concurrently, it opens up for further research and standardization on nootropic herbs.

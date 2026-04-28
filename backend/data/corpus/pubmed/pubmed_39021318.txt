@@ -1,0 +1,16 @@
+TITLE: Fevogrit, a polyherbal medicine, mitigates endotoxin (lipopolysaccharide)-induced fever in Wistar rats by regulating pro-inflammatory cytokine levels.
+PMID: 39021318
+DOI: 10.1002/ame2.12472
+JOURNAL: Animal models and experimental medicine
+YEAR: 2025
+AUTHORS: Acharya Balkrishna; Sonam Sharma; Vivek Gohel; Rani Singh; Meenu Tomer; Rishabh Dev; Sandeep Sinha; Anurag Varshney
+KEYWORDS: Ayurveda; Fevogrit; fever; lipopolysaccharide; pro‐inflammatory cytokines
+MESH_TERMS: Animals; Rats, Wistar; Lipopolysaccharides; Male; Fever; Cytokines; Rats; Plant Extracts; Disease Models, Animal; Endotoxins
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/39021318/
+
+ABSTRACT:
+BACKGROUND: Fever is characterized by an upregulation of the thermoregulatory set-point after the body encounters any pathological challenge. It is accompanied by uncomfortable sickness behaviors and may be harmful in patients with other comorbidities. We have explored the impact of an Ayurvedic medicine, Fevogrit, in an endotoxin (lipopolysaccharide)-induced fever model in Wistar rats.
+METHODS: Active phytoconstituents of Fevogrit were identified and quantified using ultra-high-performance liquid chromatography (UHPLC) platform. For the in-vivo study, fever was induced in male Wistar rats by the intraperitoneal administration of lipopolysaccharide (LPS), obtained from Escherichia coli. The animals were allocated to normal control, disease control, Paracetamol treated and Fevogrit treated groups. The rectal temperature of animals was recorded at different time points using a digital thermometer. At the 6-h time point, levels of TNF-α, IL-1β and IL-6 cytokines were analyzed in serum. Additionally, the mRNA expression of these cytokines was determined in hypothalamus, 24 h post-LPS administration.
+RESULTS: UHPLC analysis of Fevogrit revealed the presence of picroside I, picroside II, vanillic acid, cinnamic acid, magnoflorine and cordifolioside A, as bioactive constituents with known anti-inflammatory properties. Fevogrit treatment efficiently reduces the LPS-induced rise in the rectal temperature of animals. The levels and gene expression of TNF-α, IL-1β and IL-6 in serum and hypothalamus, respectively, was also significantly reduced by Fevogrit treatment.
+CONCLUSION: The findings of the study demonstrated that Fevogrit can suppress LPS-induced fever by inhibiting peripheral or central inflammatory signaling pathways and could well be a viable treatment for infection-induced increase in body temperatures.

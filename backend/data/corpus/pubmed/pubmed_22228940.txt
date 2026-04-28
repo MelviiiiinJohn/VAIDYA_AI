@@ -1,0 +1,13 @@
+TITLE: Mangifera indica (mango).
+PMID: 22228940
+DOI: 10.4103/0973-7847.65325
+JOURNAL: Pharmacognosy reviews
+YEAR: 2010
+AUTHORS: K A Shah; M B Patel; R J Patel; P K Parmar
+KEYWORDS: Mangifera indica; mangiferin; pharmacological activities; phytochemistry
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22228940/
+
+ABSTRACT:
+Mangifera indica, commonly used herb in ayurvedic medicine. Although review articles on this plant are already published, but this review article is presented to compile all the updated information on its phytochemical and pharmacological activities, which were performed widely by different methods. Studies indicate mango possesses antidiabetic, anti-oxidant, anti-viral, cardiotonic, hypotensive, anti-inflammatory properties. Various effects like antibacterial, anti fungal, anthelmintic, anti parasitic, anti tumor, anti HIV, antibone resorption, antispasmodic, antipyretic, antidiarrhoeal, antiallergic, immunomodulation, hypolipidemic, anti microbial, hepatoprotective, gastroprotective have also been studied. These studies are very encouraging and indicate this herb should be studied more extensively to confirm these results and reveal other potential therapeutic effects. Clinical trials using mango for a variety of conditions should also be conducted.

@@ -1,0 +1,16 @@
+TITLE: Mass spectrometric evaluation of neurotransmitter levels in IMR 32 cell line in response to Ayurvedic medicines.
+PMID: 27197034
+DOI: 10.1002/rcm.7571
+JOURNAL: Rapid communications in mass spectrometry : RCM
+YEAR: 2016
+AUTHORS: Madhu Poornima Mamidala; N Rajesh; Vidya Rajesh
+KEYWORDS: 
+MESH_TERMS: Autism Spectrum Disorder; Cell Line; Chromatography, High Pressure Liquid; Humans; Medicine, Ayurvedic; Neurotransmitter Agents
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/27197034/
+
+ABSTRACT:
+RATIONALE: Ayurvedic herbal medicines are administered as part of disease management for many neurodevelopmental disorders like Autism Spectrum Disorder (ASD) and linked comorbid challenges. The biochemistry of the behavioral abnormalities as observed in comorbid conditions is already reported to involve neurotransmitters like gamma-aminobutyric acid (GABA), serotonin (5-HT) and dopamine (DA). The aim of our study is to evaluate the effect of ayurvedic medicines on neurotransmitter levels in IMR 32. Such a study will give some insight into the molecular mechanism of the action of these medicines and help us to understand their contributions in neurotransmitter homeostasis.
+METHODS: Solutions of Brahmi, Brahmi vati, Brahmi ghrita and Saraswata ghrita, each at 50 μM, were added to differentiated IMR 32 cells and grown for 24 h. The cell secretion was analysed by ultra-fast liquid chromatography/mass spectrometry (UFLC/MS) in electrospray ionisation (ESI) mode for the neurotransmitters DA, 5-HT and GABA. The mobile phase selected was 0.1% formic acid with 15 μg/mL Na2 -EDTA (A) and 0.1% formic acid in acetonitrile (B) introduced in the ratio of 92:8.
+RESULTS: All neurotransmitters under study were eluted within 7 min with GABA eluting at 3.82 min, 5-HT at 4.48 min and DA at 5.47 min, respectively. Linearity was excellent with a correlation coefficient (R(2) ) of 0.999; repeatability and accuracy were also within acceptable range. All herbal drugs evaluated increased the neurotransmitter levels and Brahmi vati increased the neurotransmitter levels to a larger extent.
+CONCLUSIONS: Decreased levels of neurotransmitters were observed in behavioral abnormalities which were also observed in children with ASD. Herbal medicines given as part of ayurvedic medicine increased the neurotransmitter levels in IMR 32. Thus, these ayurvedic medicines when prescribed to children with ASD might alleviate the abnormal behavioral symptoms by maintaining neurotransmitter homeostasis. Copyright © 2016 John Wiley & Sons, Ltd.

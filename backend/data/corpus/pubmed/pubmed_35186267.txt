@@ -1,0 +1,13 @@
+TITLE: Impact of AYUSH interventions on COVID-19: a protocol for a living systematic review and meta-analysis.
+PMID: 35186267
+DOI: 10.12688/f1000research.55109.2
+JOURNAL: F1000Research
+YEAR: 2021
+AUTHORS: Anup Thakar; Kalpesh Panara; Mandip Goyal; Ritu Kumari; Kim Sungchol
+KEYWORDS: AYUSH; Ayurvedic medicine; COVID-19; Complementary therapies; Systematic review and meta-analysis
+MESH_TERMS: COVID-19; Humans; Medicine, Ayurvedic; Meta-Analysis as Topic; Pandemics; SARS-CoV-2; Systematic Reviews as Topic; Yoga
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/35186267/
+
+ABSTRACT:
+Background: The coronavirus disease 2019 (COVID-19) pandemic has created a great burden on governments and the medical fraternity globally. Many clinical studies from the Indian system of Traditional Medicines [Ayurveda, Yoga and Naturopathy, Unani, Siddha, and Homoeopathy (AYUSH)] have been carried out to find appropriate solutions. Through a living systematic review and meta-analysis, this study aims to determine the effectiveness of the Traditional System of Indian Medicine (AYUSH system) in lowering the incidence, duration, and severity of COVID-19. Methods: We will search the following databases: Pubmed; the Cochrane central register of controlled trials (CENTRAL); the Clinical Trials Registry - India (CTRI); Digital Helpline for Ayurveda Research Articles (DHARA); AYUSH research portal; Google scholar and World Health Organization (WHO) COVID-19 database. Clinical improvement, WHO ordinal scale, viral clearance, incidences of COVID-19 infection, and mortality will be considered as primary outcomes. Secondary outcomes will be use of O2 therapy or mechanical ventilator, admission to high dependency unit or emergency unit, duration of hospitalization, the time to symptom resolution, and adverse events. Data will be synthesized, with RevMan 5.4 tool and the risk of bias will be assessed with RoB 2 (for RCTs) and ROBINS I (for NRSIs). Certainty of evidence will be assessed through the GRADE (Grading of Recommendations, Assessment, Development and Evaluations) tool. The review will be updated bi-monthly with two updates. Conclusion: This living systematic review will be the first to address AYUSH interventions in COVID-19, synthesizing the full spectrum of Indian Traditional System of Medicine against COVID-19. It will facilitate professionals, guideline developers, and authorities with up to date synthesis on interventions periodically to make health-care decisions on AYUSH therapies in the management of COVID-19.

@@ -1,0 +1,17 @@
+TITLE: Relationships among classifications of ayurvedic medicine diagnostics for imbalances and western measures of psychological states: An exploratory study.
+PMID: 30385015
+DOI: 10.1016/j.jaim.2018.02.001
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2019
+AUTHORS: Paul J Mills; Christine Tara Peterson; Kathleen L Wilson; Meredith A Pung; Sheila Patel; Lizabeth Weiss; Suhas G Kshirsagar; Rudolph E Tanzi; Deepak Chopra
+KEYWORDS: Anxiety; Dosha; Mood; Quality of life; Vikruti
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/30385015/
+
+ABSTRACT:
+BACKGROUND: According to Ayurveda, the traditional medical system of India, doshas are a combination of characteristics based on a five-element philosophy that drive our mental and physical tendencies. When the doshas, or functional principles, are out of balance in quality or quantity, wellbeing is adversely affected and symptoms manifest.
+OBJECTIVE: This study examined relationships among imbalances in the doshas (termed Vikruti) reported via questionnaire and Western measures of psychological states.
+MATERIALS AND METHODS: Study participants were 101 women (n = 81) and men (n = 20), mean age 53.9 years (SD = 11.7; range 32-80). Participants completed questionnaires to categorize their Vikruti type and psychological states, which included depressed mood (CESD), anxiety (PROMIS), rumination & reflection (RRQ), mindfulness (MAAS), stress (PSS), and quality of life (Ryff).
+RESULTS: Multivariate general linear modeling, controlling for age, gender and body mass index (BMI), showed that Vata imbalance was associated with more anxiety (p ≤ 0.05), more rumination (p ≤ 0.01), less mindfulness (p ≤ 0.05), and lower overall quality of life (p ≤ 0.01). Pitta imbalance was associated with poorer mood (p ≤ 0.01) and less mindfulness (p ≤ 0.05), more anxiety (p ≤ 0.05) and stress (p ≤ 0.05). Kapha imbalance was associated with more stress (p ≤ 0.05), more rumination (p ≤ 0.05) and less reflection (p ≤ 0.05).
+CONCLUSION: These findings suggest that symptoms of mind-body imbalances in Ayurveda are differentially associated with western assessments of psychological states. Ayurvedic dosha assessment may be an effective way to assess physical as well as emotional wellbeing in research and clinical settings.

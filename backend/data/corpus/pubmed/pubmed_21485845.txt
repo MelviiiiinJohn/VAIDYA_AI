@@ -1,0 +1,13 @@
+TITLE: Ayurvedic medicine zinc bhasma: physicochemical evaluation, anti-diabetic activity and safety assessment.
+PMID: 21485845
+DOI: 10.1166/jbn.2011.1243
+JOURNAL: Journal of biomedical nanotechnology
+YEAR: 2011
+AUTHORS: Rinku D Umrani; Kishore M Paknikar
+KEYWORDS: 
+MESH_TERMS: Animals; Diabetes Mellitus; Diabetes Mellitus, Experimental; Hypoglycemic Agents; Medicine, Ayurvedic; Metal Nanoparticles; Rats; Streptozocin; Treatment Outcome
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/21485845/
+
+ABSTRACT:
+Bhasmas are unique Ayurvedic metallic preparations used for medicinal purposes since ancient times. With increasing knowledge of risk of nanomaterials, it becomes imperative to assess the safety of nanoparticulate Ayurvedic medicines using toxicity models. In this study, zinc bhasma was characterized using modern physicochemical techniques. In vitro toxicity test revealed no major cytotoxicity at all the dose levels tested. No behavioral abnormality, clinical signs and mortality was seen indicating no adverse effects. SGOT, SGPT and serum urea were also not significantly altered indicating no major organ toxicity. In the current study, zinc bhasma appears safe for human use.

@@ -1,0 +1,13 @@
+TITLE: Broadening the List of Differential Diagnosis for Acute Abdomen - a Case Report from Nepal.
+PMID: 33376474
+DOI: 
+JOURNAL: EJIFCC
+YEAR: 2020
+AUTHORS: Vivek Pant; Keyoor Gautam; Devish Pyakurel; Aabha Shrestha; Santosh Pradhan; Neeraj Joshi
+KEYWORDS: acute abdomen; ayurvedic medicine; blood lead level; lead toxicity
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/33376474/
+
+ABSTRACT:
+When a patient has an acute abdominal pain, it is important to identify if the underlying cause is life threatening. To that end, a thorough medical history and relevant investigation will be pivotal. Here we report a case of lead toxicity where the patient presented with an acute abdomen following intake of Ayurvedic medicines. The baseline blood lead level was 82.3 μg/dl. The Ayurvedic medicines when analyzed for its lead content, revealed high lead concentration. We observed that the cessation of Ayurvedic medication along with D-penicillamine therapy was beneficial in reducing the blood lead level and in alleviating abdominal pain. Our findings implicate the need of awareness program regarding the potential health hazards associated with the use Ayurvedic medicines.

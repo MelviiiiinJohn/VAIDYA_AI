@@ -1,0 +1,18 @@
+TITLE: Ayurvedic versus conventional dietary and lifestyle counseling for mothers with burnout-syndrome: A randomized controlled pilot study including a qualitative evaluation.
+PMID: 28917376
+DOI: 10.1016/j.ctim.2017.07.005
+JOURNAL: Complementary therapies in medicine
+YEAR: 2017
+AUTHORS: Christian S Kessler; Clemens Eisenmann; Frank Oberzaucher; Martin Forster; Nico Steckhan; Larissa Meier; Elmar Stapelfeldt; Andreas Michalsen; Michael Jeitler
+KEYWORDS: Ayurveda; Burnout-Syndrome; Conversation analysis; Distress; Qualitative evaluation; Randomized controlled trial
+MESH_TERMS: Adult; Anxiety; Burnout, Professional; Communication; Counseling; Depression; Diet; Female; Humans; Life Style; Medicine, Ayurvedic; Middle Aged; Mothers; Physicians; Pilot Projects; Qualitative Research; Quality of Life; Sleep Wake Disorders; Stress, Psychological
+PUBLICATION_TYPES: Comparative Study; Journal Article; Randomized Controlled Trial
+URL: https://pubmed.ncbi.nlm.nih.gov/28917376/
+
+ABSTRACT:
+OBJECTIVES: Ayurveda claims to be effective in the treatment of psychosomatic disorders by means of lifestyle and nutritional counseling.
+DESIGN: In a randomized controlled study mothers with burnout were randomized into two groups: Ayurvedic nutritional counseling (according to tradition), and conventional nutritional counseling (following the recommendations of a family doctor). Patients received five counseling sessions over twelve weeks.
+MAIN OUTCOME MEASURES: Outcomes included levels of burnout, quality of life, sleep, stress, depression/anxiety, and spirituality at three and six months. It also included a qualitative evaluation of the communication processes.
+RESULTS: We randomized thirty four patients; twenty three participants were included in the per protocol analysis. No significant differences were observed between the groups. However, significant and clinically relevant intra-group mean changes for the primary outcome burnout, and secondary outcomes sleep, stress, depression and mental health were only found in the Ayurveda group. The qualitative part of the study identified different conversational styles and counseling techniques between the two study groups. In conventional consultations questions tended to be category bound, while counseling-advice was predominantly admonitory. The Ayurvedic practitioner used open-ended interrogative forms, devices for displaying understanding, and positive re-evaluation more frequently, leading to an overall less asymmetrical interaction.
+CONCLUSIONS: We found positive effects for both groups, which however were more pronounced in the Ayurvedic group. The conversational and counseling techniques in the Ayurvedic group offered more opportunities for problem description by patients as well as patient-centered practice and resource-oriented recommendations by the physician.
+TRIAL REGISTRATION: NCT01797887.

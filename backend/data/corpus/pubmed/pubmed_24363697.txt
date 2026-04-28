@@ -1,0 +1,13 @@
+TITLE: A Double-Blind Randomized Clinical Trial for Evaluation of Galactogogue Activity of Asparagus racemosus Willd.
+PMID: 24363697
+DOI: 
+JOURNAL: Iranian journal of pharmaceutical research : IJPR
+YEAR: 2011
+AUTHORS: Mradu Gupta; Badri Shaw
+KEYWORDS: Asparagus racemosus; Ayurvedic medicine; Clinical trial; Galactogogue
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/24363697/
+
+ABSTRACT:
+Asparagus racemosus Willd. has repeatedly been mentioned as a galactogogue in Ayurvedic literature and has been confirmed through animal experiments as well. This randomized double-blind clinical trial evaluates its galactogogue effect in 60 lactating mothers by measurement of changes in their prolactin hormone level during the study. Several secondary parameters namely mothers' weight, babies' weight, subjective satisfaction of mothers and well-being and happiness of babies were studied to corroborate the primary findings. The oral administration of the research drug led to more than three-fold increase in the prolactin hormone level of the subjects in the research group as compared to the control group. The primary findings were corroborated by the secondary outcome measures and were found to be statistically significant (p < 0.05).

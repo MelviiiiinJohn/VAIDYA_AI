@@ -1,0 +1,13 @@
+TITLE: Effectiveness of CAM therapy: understanding the evidence.
+PMID: 21220082
+DOI: 10.1016/j.rdc.2010.11.009
+JOURNAL: Rheumatic diseases clinics of North America
+YEAR: 2011
+AUTHORS: Roland Staud
+KEYWORDS: 
+MESH_TERMS: Analgesia; Analgesics; Chronic Disease; Herbal Medicine; Humans; Medicine, Chinese Traditional; Mind-Body Therapies; Musculoskeletal Diseases; Musculoskeletal Manipulations; Needs Assessment; Pain Management; Placebo Effect; Research Design; Treatment Outcome
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/21220082/
+
+ABSTRACT:
+By definition, complementary and alternative medicine (CAM) attempts to diagnose and treat illnesses in unconventional ways. CAM has been classified as: (1) alternative medical systems (eg, traditional Chinese medicine [including acupuncture], naturopathic medicine, ayurvedic medicine, and homeopathy); (2) biologic-based therapies (eg, herbal, special dietary, and individual biologic treatments); (3) energy therapies (eg, Reiki, therapeutic touch, magnet therapy, Qi Gong, and intercessory prayer); (4) manipulative and body-based systems (eg, chiropractic, osteopathy, and massage); and (5) mind-body interventions (eg, meditation, biofeedback, hypnotherapy, and the relaxation response). This review focuses on how to assess the effectiveness of CAM therapies for chronic musculoskeletal pains, emphasizing the role of specific and nonspecific analgesic mechanisms, including placebo.

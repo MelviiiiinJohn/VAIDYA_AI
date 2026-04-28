@@ -1,0 +1,18 @@
+TITLE: Managing Scalp Psoriasis Through Ayurvedic Therapies: A Case Report.
+PMID: 40492749
+DOI: 
+JOURNAL: Alternative therapies in health and medicine
+YEAR: 2025
+AUTHORS: Devesh Nagpure; Sheetal Asutkar; Pankaj Yadav; Shubham Patil
+KEYWORDS: 
+MESH_TERMS: Humans; Medicine, Ayurvedic; Male; Adult; Psoriasis; Scalp; Scalp Dermatoses
+PUBLICATION_TYPES: Journal Article; Case Reports
+URL: https://pubmed.ncbi.nlm.nih.gov/40492749/
+
+ABSTRACT:
+BACKGROUND: Psoriasis, a chronic inflammatory skin condition, poses significant management challenges due to its persistent nature, recurrences, and side effects associated with conventional therapies. Ayurveda correlates psoriasis with Ekakushtha (a type of skin disorder), primarily involving Vata-Kapha dosha imbalance.
+OBJECTIVE: To evaluate the efficacy of Ayurvedic therapies, including Shodhana (Vamana, Raktamokshana) and Shamana (pacification medications), in managing scalp psoriasis.
+METHODOLOGY: A 35-year-old male with chronic scalp psoriasis underwent Panchakarma, including Vamana (therapeutic emesis). Post-Shodhana, conservative management included 777 oil, Psora soap, Panchatikta Ghrita Guggulu, and Sut Shekhar Ras, along with Leech therapy (Raktamokshana) weekly for one month. Lifestyle and dietary modifications were also advised.
+RESULTS: The patient experienced significant relief from itching, scaling, erythema, and lesion thickness. Follow-up revealed improved scalp texture, reduced scaling, and absence of flare-ups. No adverse effects were reported.
+CONCLUSION: Ayurvedic interventions combining detoxification (Shodhana) and pacification (Shamana) therapies demonstrated a safe and effective approach for managing scalp psoriasis, addressing systemic pathology while minimizing side effects. Further clinical trials are warranted to validate these findings.
+KEYWORDS: Ayurvedic treatment, therapeutic emesis, Vaman, Panchatikta Ghrita, Leech Therapy, Psora soap, scalp psoriasis, case report.

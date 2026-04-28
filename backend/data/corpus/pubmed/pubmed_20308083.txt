@@ -1,0 +1,13 @@
+TITLE: Response to "Radiation therapeutic gain and Asian botanicals," by Stephen Sagar.
+PMID: 20308083
+DOI: 10.1177/1534735410361476
+JOURNAL: Integrative cancer therapies
+YEAR: 2010
+AUTHORS: Brian D Lawenda
+KEYWORDS: 
+MESH_TERMS: Animals; Antineoplastic Agents, Phytogenic; Drugs, Chinese Herbal; Education, Medical, Continuing; Health Planning Guidelines; Humans; Medicine, Chinese Traditional; Neoplasms; Radiation; Radiation Injuries; Radiation-Protective Agents; Radiation-Sensitizing Agents
+PUBLICATION_TYPES: Comment; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/20308083/
+
+ABSTRACT:
+Numerous botanical agents, many of which are used in whole medical system practices (i.e. traditional Chinese medicine, Ayurvedic medicine, etc.), have been shown to exhibit radiomodifying effects on tumors and normal tissues in-vitro and in-vivo studies. Some of these agents can enhance the therapeutic gain of radiation therapy by either acting as a radiosensitizer to tumor cells and/or as a radioprotector to normal cells. Botanical agents are comprised of multiple phytochemical compounds that may work individually or synergistically to not only improve radiation therapy outcomes, but may also exhibit a variety of anti-cancer effects as well. It will be important to evaluate these botanicals for efficacy, tumor specificity, and safety profiles before they can be recommended during radiation therapy.

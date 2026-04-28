@@ -1,0 +1,13 @@
+TITLE: Ancient concept of metal pharmacology based on Ayurvedic literature.
+PMID: 22557360
+DOI: 
+JOURNAL: Ancient science of life
+YEAR: 2010
+AUTHORS: Prasanta Kumar Sarkar; Sanjita Das; P K Prajapati
+KEYWORDS: Ayurveda; Bhasma; Dosha; Marana; Shodhana
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22557360/
+
+ABSTRACT:
+Metals have had a long history in Ayurvedic system of medicine. Mercury (Parada), gold (Swarna), silver (Rajata), copper (Tamra), iron (Lauha), tin (Vanga), lead (Naga), and zinc (Yasada) are used in therapeutics in an incinerated (Bhasma) form. The pharmacological actions, therapeutic indications, adverse effects and management of adverse effects of these metals are described and emphasis has been given to the proper preparation, rational dose and duration during clinical practice in the classics of Ayurveda. Most important observation is, there are no contraindications of these Bhasmas, indicating universal applicability to all age levels with suitable adjuvant, proper dose and duration.

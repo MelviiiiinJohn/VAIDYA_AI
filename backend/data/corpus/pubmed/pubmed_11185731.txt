@@ -1,0 +1,13 @@
+TITLE: Studies on extracts of Elaeocarpus sphaericus fruits on in vitro rat mast cells.
+PMID: 11185731
+DOI: 10.1016/S0944-7113(00)80005-7
+JOURNAL: Phytomedicine : international journal of phytotherapy and phytopharmacology
+YEAR: 2000
+AUTHORS: R K Singh; S K Bhattacharya; S B Acharya
+KEYWORDS: 
+MESH_TERMS: Animals; Asthma; Bronchodilator Agents; Disease Models, Animal; Female; Male; Mast Cells; Plant Extracts; Rats; Rosales
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/11185731/
+
+ABSTRACT:
+Elaeocarpus sphaericus (Syn: E. ganitrus), in Ayurvedic Medicine commonly known as Rudraksha is known to have wide range of pharmacological activities. We reported previously the protective action of E. sphaericus in experimental bronchial asthma. The present study on rat mesenteric mast cell was undertaken to investigate the effect of E. sphaericus fruits on autacoid release. The petroleum ether (PE), benzene (BE), chloroform (CE), acetone (AE) and ethanol (EE) extracts of E. sphaericus fruits were found to have mast-cell stabilizing activity, substantiating the efficacy of E. sphaericus against bronchial asthma.

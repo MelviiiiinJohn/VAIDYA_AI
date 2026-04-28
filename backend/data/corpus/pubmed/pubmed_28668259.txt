@@ -1,0 +1,17 @@
+TITLE: Ayurvedic anti-diabetic formulation Lodhrasavam inhibits alpha-amylase, alpha-glucosidase and suppresses adipogenic activity in vitro.
+PMID: 28668259
+DOI: 10.1016/j.jaim.2017.03.005
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2017
+AUTHORS: Megha Abhijit Butala; Subrahmanya Kumar Kukkupuni; Chethala N Vishnuprasad
+KEYWORDS: Adipogenesis; Ayurveda; Diabetes; Digestive enzymes; In vitro digestion; Lodhrasavam
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/28668259/
+
+ABSTRACT:
+BACKGROUND: The patho-physiological cross-talk between diabetes and obesity is well established. However, the choices of drugs suitable for combined treatment of diabetes and obesity are limited. Integration of complementary and alternative medicines (CAMs), like Ayurveda, with modern medicine would be a promising strategy to fill this gap. The diagnostic principles of Ayurveda define obesity as one of the predisposing factors of Madhumeha (correlated as diabetes) and recommends specific formulations for managing obese-diabetes. Lodhrasavam is one such poly-herbal formulation prescribed for obese-diabetic patients.
+OBJECTIVES: The present study is an attempt to demonstrate the possible modes of action of Lodhrasavam, built on the hypothesis that the formulation can exert both anti-diabetic and anti-obesity actions.
+MATERIALS AND METHODS: Lodhrasavam, following simulated gastro-intestinal digestion, was monitored for inhibition of α-amylase, α-glucosidase (key digestive enzyme targets of anti-diabetic drugs) and adipogenesis using standard in vitro model systems.
+RESULTS: Lodhrasavam digest inhibited α-amylase (90%) and α-glucosidase (78%) activity as well as reduced the differentiation of 3T3-L1 fibroblasts to adipocytes. Upon fractionation, the enzyme inhibitory activity and anti-adipogenic activity of the digest were found distributed in different solvent fractions. This partly indicates a potential pharmacological networking of chemically and functionally diverse bioactive molecules in Lodhrasavam.
+CONCLUSION: The study provides a possible mode of action and an experimental support for the Ayurvedic use of Lodhrasavam for managing obese-diabetes. Generating scientific evidences and understanding the modes of action, in contemporary scientific language, would essentially help in expanding global acceptance of potentials of CAMs in the management of life style disorders.

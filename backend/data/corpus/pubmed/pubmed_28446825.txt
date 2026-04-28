@@ -1,0 +1,13 @@
+TITLE: Vaidyavallabha: An Authoritative Work on Ayurveda Therapeutics.
+PMID: 28446825
+DOI: 10.4103/asl.ASL_202_15
+JOURNAL: Ancient science of life
+YEAR: 2016
+AUTHORS: Arhanth Kumar Jain; Shreevathsa Manjunath
+KEYWORDS: Cikitsa; Hastiruci; Vaidyavallabha
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/28446825/
+
+ABSTRACT:
+The text "Vaidyavallabha" is an authoritative work on Ayurvedic therapeutics written by Hastiruci, a Jain scholar. It belongs to the time period of 1673-1726 CE. Different physical and mental ailments with their treatments are addressed in the 274 verses spanned over eight chapters in this work. In this text many unique, special and simple medicinal preparations for different diseases are given. Many drugs which were easily available in the local area are given much more importance in the treatment. Added to this, method and uniqueness of naming the diseases in the text stand differently when compared to other texts. Even though the text seems to be small, the contribution to the field of Ayurveda practice is priceless.

@@ -1,0 +1,13 @@
+TITLE: Hypolipidaemic action of Tinospora cordifolia roots in alloxan diabetic rats.
+PMID: 10075122
+DOI: 10.1016/s0378-8741(98)00106-8
+JOURNAL: Journal of ethnopharmacology
+YEAR: 1999
+AUTHORS: P Stanely Mainzen Prince; V P Menon; G Gunasekaran
+KEYWORDS: 
+MESH_TERMS: Alloxan; Animals; Cholesterol; Diabetes Mellitus, Experimental; Fatty Acids, Nonesterified; Hypolipidemic Agents; India; Kidney; Liver; Male; Medicine, Ayurvedic; Myocardium; Phospholipids; Phytotherapy; Plant Extracts; Plant Roots; Plants, Medicinal; Rats; Rats, Wistar
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/10075122/
+
+ABSTRACT:
+We undertook the present study to evaluate the hypolipidaemic effect of an aqueous extract of Tinospora cordifolia roots, an indigenous plant used in Ayurvedic medicine in India. Administration of the extract of T. cordifolia roots (2.5 and 5.0 g/kg body weight) for 6 weeks resulted in a significant reduction in serum and tissue cholesterol, phospholipids and free fatty acids in alloxan diabetic rats. The root extract at a dose of 5.0 g/kg body weight showed highest hypolipidaemic effect. The effect of T. cordifolia roots at 2.5 and 5.0 g/kg body weight was better than glibenclamide. Insulin restored all the parameters to near normal values.

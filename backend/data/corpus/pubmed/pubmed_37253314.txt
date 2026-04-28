@@ -1,0 +1,15 @@
+TITLE: Sweet syndrome unresponsive to corticosteroid therapy managed with ayurveda medication: A case report.
+PMID: 37253314
+DOI: 10.1016/j.jaim.2023.100709
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2023
+AUTHORS: Ashok Kumar Panda; Krishna Rao S; Bikash Ranjan Kar; Sarbeswar Kar
+KEYWORDS: Avipatikar churna; Corticosteroids; Erythematous skin lesion; Kaisara guggulu; Nagaradi kasaya; Rasayan; Siddha makardwaja rasa; Sweet syndrome; Visphota
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/37253314/
+
+ABSTRACT:
+BACKGROUND: Sweet syndrome (SS) is characterized by sudden appearance of multiple, painful erythematous, papular-nodular skin lesions accompanied by a fever and myalgia. SS resembles Visphota (Bullous eruption disorders) in Ayurveda. SS is a scarcerare skin condition, and Ayurvedic management of this condition is not reported. Therefore, this case report is prepared after taking informed consent from the patient.
+CASE PRESENTATION: A 34-year-old male patient presented with a complaint of the appearance of multiple blisters over the upper and lower extremities, forehead, and chest with mild fever, congestion of the eye, joint pain, and muscular stiffness for the last two weeks. He has been on oral prednisolone for ten weeks by a dermatologist. The patient has no history of taking drugs in the previous four months before the onset of the skin lesions. The patient was prescribed Nagaradi Kasya (Amrttam Kasaya), Siddha Makardwaja (Plain), Kaisara Guggulu (KG), Ashwagandha ghana vati, and Avipatikar Churna in recommended dose for two weeks. Fifty percentage lesions disappear along systemic symptoms within seven days and complete remission of lesions in fifteen days. The medication was stopped after fifteen days and observed for one year. There is a significant reduction of inflammatory markers like-erythrocyte sedimentation rate (ESR), Total Leucocyte Count (TLC), and C Reactive protein (CRP) after the treatment compared to the baseline also.
+CONCLUSION: Ayurvedic modalities may be a better treatment option in rare skin conditions like sweet syndrome, where corticosteroid usage failed to improve. More evidence of the usefulness of the Ayurvedic therapeutic approach must be gathered.

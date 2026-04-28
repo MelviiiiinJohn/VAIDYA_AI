@@ -1,0 +1,13 @@
+TITLE: Ayurvedic Herbal Therapies: A Review of Treatment and Management of Dementia.
+PMID: 35929620
+DOI: 10.2174/1567205019666220805100008
+JOURNAL: Current Alzheimer research
+YEAR: 2022
+AUTHORS: Vinod Srivastava; Deepali Mathur; Soumyashree Rout; Bikash Kumar Mishra; Viraaj Pannu; Akshay Anand
+KEYWORDS: Ayurveda; ashwagandha; brahmi; dementia; shankhapushpi; turmeric
+MESH_TERMS: Humans; Quality of Life; Phytotherapy; Medicine, Ayurvedic; Neurodegenerative Diseases; Dementia
+PUBLICATION_TYPES: Review; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/35929620/
+
+ABSTRACT:
+Dementia has been characterized by atypical neurological syndromes and several cognitive deficits, such as extended memory loss, strange behavior, unusual thinking, impaired judgment, impotence, and difficulty with daily living activities. Dementia is not a disease, but it is caused by several neurodegenerative diseases, such as Alzheimer's, Parkinson's, and Lewy's bodies. Several drugs and remedies are indicated for alleviating unusual cognitive decline, but no effective pharmacological treatment regimens are available without side effects. Herbal drugs or traditional medicines like Ayurveda have been known for facilitating and corroborating the balance between mind, brain, body, and environment. Ayurvedic therapy comprises 600 herbal formulas, 250 single plant remedies, and natural and holistic health-giving treatments that relieve dementia in patients and increase vitality. Ayurvedic Rasayana herbs [rejuvenating elements] strengthen the brain cells, enhance memory, and decrease stress. The current medicine scenario in the treatment of dementia has prompted the shift in exploring the efficacy of ayurvedic medicine, its safety, and its efficiency. This review presents the literature on several herbal treatments for improving dementia symptomatology and patients' quality of life.

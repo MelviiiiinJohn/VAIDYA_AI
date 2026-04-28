@@ -1,0 +1,15 @@
+TITLE: Proof of Efficacy Study to Evaluate an Ayurvedic Formulation in the Treatment of Allergic Rhinitis: An Open Label Randomized Controlled Clinical Trial.
+PMID: 37942368
+DOI: 10.7759/cureus.46663
+JOURNAL: Cureus
+YEAR: 2023
+AUTHORS: Vaidya B Prakash; Yashwant K Rao; Shikha Prakash; Sneha T Sati; Ankita Mohapatra; Neha Negi
+KEYWORDS: allergic rhinitis; ayurveda; ige; immbo; levocetirizine; montelukast; tnss
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/37942368/
+
+ABSTRACT:
+BACKGROUND: Allergic rhinitis is largely treated by using antihistamines and nasal sprays, either alone or in combination. However, these measures ease out the symptoms but do not address causative factors, and have their share of side effects and limitations. An Ayurvedic herbo-mineral formulation, IMMBO, has been reported to be effective in treating allergic rhinitis.
+OBJECTIVE: The present study was carried out to evaluate the efficacy, safety, and tolerability of the Ayurvedic herbo-mineral formulation in comparison with a fixed-dose combination of levocetirizine and montelukast.
+METHOD: This was a randomized, comparative, clinical study carried out on 250 patients at a medical college in India. The patients were enrolled according to the eligibility criteria of the study and randomized into two groups, to receive either Ayurvedic herbo-mineral formulation, IMMBO, or a combination of levocetirizine and montelukast for 28 days. Total nasal symptom score (TNSS) and Immunoglobulin E (IgE) were calculated for evaluation of efficacy parameters.  Result: At the end of therapy both IMMBO and levocetirizine and montelukast combination showed significant improvement in TNSS in both treated population and per protocol population. The IMMBO group had a statistically higher reduction in TNSSs compared to the levocetirizine + montelukast group (-5.70 vs. -3.31; p<0.01). There was a statistically significant difference in the reduction of IgE levels between the groups (-351.54 vs. -208.79; p<0.05).  Conclusion: The findings of this study establish prima facie evidence about the efficacy and safety of Ayurvedic formulation. However, the said Ayurvedic formulation needs to be further developed scientifically.

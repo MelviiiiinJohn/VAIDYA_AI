@@ -1,0 +1,17 @@
+TITLE: Modulation of gut microbiota with Ayurveda diet and lifestyle: A review on its possible way to treat type 2 diabetes.
+PMID: 37655174
+DOI: 10.4103/ayu.AYU_7_20
+JOURNAL: Ayu
+YEAR: 2022
+AUTHORS: Ashutosh Chauhan; Deepak Kumar Semwal; Ruchi Badoni Semwal; Sunil Kumar Joshi; Rajesh Kumar Adhana; Madhavi Sanjay Goswami
+KEYWORDS: Ayurvedic diet; Prakriti; gut microbiota; personalized diet; type 2 diabetes
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/37655174/
+
+ABSTRACT:
+BACKGROUND: The prevalence of type 2 diabetes (T2D) has increased substantially in the past few decades throughout the world. In India, the epidemic of diabetes continues to increase irrespective of area, status, and age. Despite various scientific societies involved in the treatment of diabetes, still, the burden of diabetes keeps growing.
+AIMS: The aim of this work is to explore the Ayurvedic concept of a personalized diet to modulate the gut microbiota for the treatment of T2D.
+MATERIAL AND METHODS: A thorough study of literature from online scientific databases including Web of Science, PubMed, Scopus, and Google Scholar as well as from classical texts of Ayurveda was done. A careful compilation was done to extract the valuable output of the personalized diet to modulate the gut microbiota.
+RESULTS: There are various diets used to control blood glucose levels, and their effects are also being studied on the transcriptome or epigenome despite 99.9% genomic similarity among human beings. However, microbiomes have only 10% similarity. Ayurvedic diet is given on the basis of Prakriti (body constitution), therefore, it is also called personalized diet.
+CONCLUSION: The diets prescribed for T2D in Ayurveda are high in fibers, polyphenols, and complex carbohydrates which enrich butyrate-producing bacteria and decrease lipopolysaccharide-producing bacteria. Hence, there is a need to have a personalized diet to manage the glucose level by enriching beneficial gut microbiota. The approach of a personalized diet associated with gut microbiota can be helpful in maintaining blood sugar in T2D patients.

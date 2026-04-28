@@ -1,0 +1,17 @@
+TITLE: Taste of phytocompounds: A better predictor for ethnopharmacological activities of medicinal plants than the phytochemical class?
+PMID: 29604378
+DOI: 10.1016/j.jep.2018.03.034
+JOURNAL: Journal of ethnopharmacology
+YEAR: 2018
+AUTHORS: Dorin Dragos; Marilena Gilca
+KEYWORDS: Ayurveda; Ethnopharmacology; Medicinal plants; Phytochemical; Rasa; Taste
+MESH_TERMS: Databases, Factual; Ethnopharmacology; Humans; Medicine, Ayurvedic; Plant Preparations; Plants, Medicinal; Taste
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/29604378/
+
+ABSTRACT:
+ETHNOPHARMACOLOGICAL RELEVANCE: Understanding the patterns that shape traditional medical knowledge is essential for accelerating ethnopharmacological progress. According to Ayurveda, medicinal plants that belong to different taxa, but which have similar taste, may display similar (ethno)pharmacological activities (EPAs) (Bhishagratna, 1998; Sharma and Dash, 2006).
+AIM OF THE STUDY: To understand the patterns that govern the distribution of herbal EPAs in Ayurveda and to evaluate the potential concordance between chemical class or taste of the constituent phytocompounds and EPAs.
+MATERIAL AND METHODS: A mixed database (PhytoMolecularTasteDB) was constructed for Ayurvedic medicinal plants by integrating modern data (medicinal plant composition, phytochemical taste) with traditional data (ethnopharmacological activities of plant). PhytoMolecularTasteDB contains 431 Ayurvedic medicinal plants, 94 EPAs, 223 chemical classes of phytocompounds and 438 herbal tastants. Potential global or individual associations between chemical classes/taste of the phytoconstituents and EPAs were statistically analyzed.
+RESULTS: There was no global statistical correlation between the various chemical classes of phytocompounds and EPAs, although there were several individual correlations. The results suggest the existence of a global statistical correlation (besides several individual correlations) between the plant "molecular taste" (various taste-based classes of phytocompounds) and EPAs.
+CONCLUSIONS: These results suggest that phytochemical taste may be more relevant than chemical class for EPAs prediction.

@@ -1,0 +1,13 @@
+TITLE: Ayurvedic preparations for the management of Iron Deficiency Anemia: A systematic review.
+PMID: 29491667
+DOI: 10.4103/ayu.AYU_47_16
+JOURNAL: Ayu
+YEAR: 2016
+AUTHORS: Janmejaya Samal
+KEYWORDS: Anemia; Ayurveda; Garbhini Pandu; Pandu Roga; iron deficiency
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/29491667/
+
+ABSTRACT:
+Iron deficiency anemia (IDA) is a global public health crisis, so also in India. As per the World Health Organization's report, half of the total anemia is IDA. Ayurveda offers several formulations for the management of IDA. Given in this context, a systematic review was carried out to understand the role of Ayurvedic formulations for the management of IDA. For this purpose, articles were obtained from PubMed and through hand search process. Of the 37 articles identified, 10 articles were finally selected for the review. Of the 10 studies identified, 3 studies were (n = 10) exclusively focused on pregnant women, 2 studies (n = 10) were exclusively focused on pediatric age group, 1 study (n = 10) was exclusively focused on geriatric anemia and 4 studies (n = 10) were focused on general population. The response of most of the Ayurvedic formulations was better than Allopathic formulations and there was no untoward effect as observed with iron salts. Statistically significant results were obtained in favor of most of the Ayurvedic formulations in subjective and hematological parameters. Among six different formulations, Sarva-Jvara-Hara Lauha is suggested as the drug of choice for IDA as the Hb regeneration with this drug is highest- 0.16 g/dl/day, as reported by one of the studies. In addition, Punarnavadi Mandura is currently used as an anemia correcting agent at the community level promoted by the National Rural Health Mission and is included in the Accredited Social Health Activist's drugs kit. As most of these Ayurvedic formulations are found effective against IDA, their usage should be fostered at all level in addition to modern allopathic medicines.

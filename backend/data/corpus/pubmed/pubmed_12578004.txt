@@ -1,0 +1,13 @@
+TITLE: Screening of Madhumehaghna (anti diabetic) plants in Vrihattrayee.
+PMID: 12578004
+DOI: 
+JOURNAL: Bulletin of the Indian Institute of History of Medicine (Hyderabad)
+YEAR: 2000
+AUTHORS: G C Nanda; M M Padhi; N N Pathak; K K Choppra
+KEYWORDS: 
+MESH_TERMS: Diabetes Mellitus; Historiography; History, 21st Century; History, Ancient; History, Early Modern 1451-1600; History, Medieval; History, Modern 1601-; India; Medicine, Ayurvedic; Plants, Medicinal
+PUBLICATION_TYPES: Historical Article; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/12578004/
+
+ABSTRACT:
+The three texts written by Charak, Sushrut and Vagbhat are considered as Vrihattrayee because of their original contributions to the basic tenants of Ayurveda and innovative uses of plants and medicine. But despite the possibility of exploring efficacious for mulations from among these classics, not much attempts have been made in this direction, due to the fact that now most of them are not in vogue in practice by majority of Ayurvedic physicians. As such, a glossary of plants as described in those texts for the management of prameha including diabetes has been collected which would be useful for studying these drugs from different angles.

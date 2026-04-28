@@ -1,0 +1,13 @@
+TITLE: Ayurvedic plumbism.
+PMID: 28677317
+DOI: 10.1111/imj.13478
+JOURNAL: Internal medicine journal
+YEAR: 2017
+AUTHORS: Matthew Sadler; Sarah Bell
+KEYWORDS: anaemia; ayurvedic medicine; basophilic stippling; lead poisoning; toxicity
+MESH_TERMS: Abdominal Pain; Humans; Iron Chelating Agents; Lead; Lead Poisoning; Male; Medicine, Ayurvedic; Middle Aged
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/28677317/
+
+ABSTRACT:
+Ayurveda is a traditional medicine native to India but is used in many parts of the world as an alternative or adjunct to standard medicine. Preparation can involve incorporation of heavy metals, including lead. We report the case of a 64-year-old man presenting with malaise, abdominal pain, anaemia and very high lead levels. He was found to be taking ayurvedic medicines to help his diabetic control. Analysis of the ayurvedic medications showed several with very high lead content. Following treatment with an oral chelating agent, the patient's symptoms and blood abnormalities resolved. This case highlights the need to be aware of potentially toxic alternative medications patients take and the efficacy of oral treatment choices in lead poisoning.

@@ -1,0 +1,13 @@
+TITLE: A Diagnostic and Management Challenge in Severe Fatal Mercury Poisoning Secondary to Homeopathic Medications.
+PMID: 40698215
+DOI: 10.7759/cureus.86514
+JOURNAL: Cureus
+YEAR: 2025
+AUTHORS: Harry Edgar-Whelan; Eleanor Fish; Phyoe Kyaw Pyae; Hakim Ghani; Rama Vancheeswaran
+KEYWORDS: adult nephrotic syndrome; ayurvedic medicine; homeopathic medicine; mercury poisoning; nephropathy
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/40698215/
+
+ABSTRACT:
+We present a case of a patient known to have rheumatoid arthritis with severe nephrotic syndrome very likely due to chronic mercury poisoning. She was known to have rheumatoid arthritis for 10 years. Mercury poisoning was attributed to homeopathic Ayurvedic medicine which she took for arthritic pain. It is highly likely that the Ayurvedic medications contained high concentrations of mercury. The patient presented with worsening breathlessness on exertion and global pitting oedema. Initial investigations suggested a nephrotic syndrome of unknown aetiology. The patient's kidney function worsened, and she developed a hospital-acquired infection and deteriorated further with type 1 respiratory failure. Despite attempted continuous veno-venous hemodiafiltration, the patient unfortunately passed away secondary to end-stage renal failure caused by chronic severe mercury poisoning. This case report adds to the concerns regarding the potential risks of unregulated Ayurvedic medications without clear instructions from a trained medical professional. It highlights the importance of taking a detailed drug history on the first encounter with the patient.

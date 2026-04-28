@@ -1,0 +1,13 @@
+TITLE: Retrospective Investigation of a Lead Poisoning Outbreak from the Consumption of an Ayurvedic Medicine: Durban, South Africa.
+PMID: 26184256
+DOI: 10.3390/ijerph120707804
+JOURNAL: International journal of environmental research and public health
+YEAR: 2015
+AUTHORS: Angela Mathee; Nisha Naicker; June Teare
+KEYWORDS: Ayurvedic; South Africa; lead poisoning; traditional medicine
+MESH_TERMS: Adolescent; Disease Outbreaks; Female; Humans; Interviews as Topic; Lead Poisoning; Male; Medicine, Ayurvedic; Retrospective Studies; Skin Diseases; South Africa
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/26184256/
+
+ABSTRACT:
+Ayurvedic medicines have been gaining in popularity around the world in recent decades, but have also been associated with lead contamination and poisoning. In 2012 in Durban, South Africa, a lead poisoning outbreak among adolescents was associated with the consumption of an Ayurvedic medicine for the treatment of skin conditions. In 2014 eight individuals (out of 12 affected) were traced and interviewed. Questionnaires were administered; blood samples were taken for lead content analysis; and medical records were reviewed. Samples of the implicated medicines were analyzed to determine lead levels. Blood lead levels during the acute phase ranged from 34 to 116 µg/dL; and during the current study (two years later) from 13 to 34 µg/dL. The implicated lead capsules had a lead content of 125,235 µg/g. Participants suffered a wide range of non-specific ill health symptoms; and there was a significant delay in the diagnosis of lead poisoning. This study highlights the potential for lead poisoning outbreaks from the consumption of Ayurvedic medicines in African settings. There were weaknesses with regard to the diagnosis of and response to the outbreak, for which measures need to be put in place to ensure greater awareness of the role of Ayurvedic medicine in lead poisoning, and prompt diagnosis and treatment of future cases.

@@ -1,0 +1,13 @@
+TITLE: A review of the clinical and toxicological aspects of 'traditional' (herbal) medicines adulterated with heavy metals.
+PMID: 16011453
+DOI: 10.1517/14740338.4.4.769
+JOURNAL: Expert opinion on drug safety
+YEAR: 2005
+AUTHORS: Emma Lynch; Robin Braithwaite
+KEYWORDS: 
+MESH_TERMS: Heavy Metal Poisoning; History, 20th Century; History, Ancient; Humans; Medicine, Ayurvedic; Metals, Heavy; Plant Preparations; Public Health; Risk Factors; Social Conditions
+PUBLICATION_TYPES: Historical Article; Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/16011453/
+
+ABSTRACT:
+The popularity of traditional remedies has greatly increased in westernised countries over recent years. Although many of these remedies are used safely, there have recently been an increasing number of case reports being published of heavy metal poisoning after the use of traditional remedies, in particular, Indian Ayurvedic remedies. This study reviews the data on published cases, along with the history of Ayurvedic medicine in an attempt to provide an insight into why heavy metals, in particular lead, mercury and arsenic are added in such large concentrations to these remedies.

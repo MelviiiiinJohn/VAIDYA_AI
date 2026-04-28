@@ -1,0 +1,13 @@
+TITLE: A Strategy to Employ Clitoria ternatea as a Prospective Brain Drug Confronting Monoamine Oxidase (MAO) Against Neurodegenerative Diseases and Depression.
+PMID: 26667936
+DOI: 10.1007/s13659-015-0079-x
+JOURNAL: Natural products and bioprospecting
+YEAR: 2015
+AUTHORS: A Anita Margret; T Nargis Begum; S Parthasarathy; S Suvaithenamudhan
+KEYWORDS: (Z)-9,17-Octadecadienal; Ayurvedic medicine; Clitoria ternatea; Kaempferol-3-monoglucoside; Molecular docking; Monoamine oxidase
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/26667936/
+
+ABSTRACT:
+Ayurveda is a renowned traditional medicine practiced in India from ancient times and Clitoria ternatea is one such prospective medicinal herb incorporated as an essential constituent in a brain tonic called as medhya rasayan for treating neurological disorders. This work emphasises the significance of the plant as a brain drug there by upholding Indian medicine. The phytochemicals from the root extract were extricated using gas chromatography-mass spectrometry assay and molecular docking against the protein Monoamine oxidase was performed with four potential compounds along with four reference compounds of the plant. This persuades the prospect of C. ternatea as a remedy for neurodegenerative diseases and depression. The in silico assay enumerates that a major compound (Z)-9,17-octadecadienal obtained from the chromatogram with a elevated retention time of 32.99 furnished a minimum binding affinity energy value of -6.5 kcal/mol against monoamine oxidase (MAO-A). The interactions with the amino acid residues ALA 68, TYR 60 and TYR 69 were analogous to the reference compound kaempferol-3-monoglucoside with a least score of -13.90/-12.95 kcal/mol against the isoforms (MAO) A and B. This study fortifies the phytocompounds of C. ternatea as MAO-inhibitors and to acquire a pharmaceutical approach in rejuvenating Ayurvedic medicine.

@@ -1,0 +1,12 @@
+TITLE: Ayurvedic Medicine.
+PMID: 29008663
+DOI: 
+JOURNAL: The Indian medical gazette
+YEAR: 1918
+AUTHORS: 
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Editorial
+URL: https://pubmed.ncbi.nlm.nih.gov/29008663/
+
+ABSTRACT:

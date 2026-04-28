@@ -1,0 +1,16 @@
+TITLE: The scientific basis of rasa (taste) of a substance as a tool to explore its pharmacological behavior.
+PMID: 25593398
+DOI: 10.4103/0257-7941.147419
+JOURNAL: Ancient science of life
+YEAR: 2014
+AUTHORS: Sudipta Kumar Rath; Asit Kumar Panja; Lalit Nagar; Ashashri Shinde
+KEYWORDS: Ayurveda; drug discovery; mahābhūta; rasa; taste
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/25593398/
+
+ABSTRACT:
+BACKGROUND: A rational and well-developed pharmacological basis forms the foundation of therapeutics in Ayurveda. The principles and theories of Ayurveda need to be validated in the scientific context in order to harness the millennia old knowledge. Rasa (taste) of the substance is the foremost tool in Ayurveda to assess and determine the pharmacological properties and actions of the substance. Similarity in rasa is said to signify similar structure and consequently similar pharmacological behavior. Depending on skills developed over the course of long-term clinical experience one, can register the minute variations in rasa of substances and accordingly the possible variations in pharmacological actions. Thus, rasa can be used as a scientific tool in the drug discovery process to limit and focus the target areas.
+AIM: To sensitize scientific community to the utility of rasa as a tool in the process of drug discovery.
+MATERIALS AND METHODS: All relevant ancient and contemporary literature was reviewed critically to form a scientific basis of the Ayurvedic concept of rasa as a tool to identify the pharmacological behavior of a substance.
+CONCLUSION: The review finds that rasa (taste) can be used as a guide to identify potential targets in drug discovery.

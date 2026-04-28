@@ -1,0 +1,13 @@
+TITLE: Linking Ayurveda and Western medicine by integrative analysis.
+PMID: 23930045
+DOI: 10.4103/0975-9476.113882
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2013
+AUTHORS: Fazlin Mohd Fauzi; Alexios Koutsoukas; Robert Lowe; Kalpana Joshi; Tai-Ping Fan; Robert C Glen; Andreas Bender
+KEYWORDS: Ayurveda; anti-cancer compounds; in silico target prediction; mode-of-action
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/23930045/
+
+ABSTRACT:
+In this article, we discuss our recent work in elucidating the mode-of-action of compounds used in traditional medicine including Ayurvedic medicine. Using computational ('in silico') approach, we predict potential targets for Ayurvedic anti-cancer compounds, obtained from the Indian Plant Anticancer Database given its chemical structure. In our analysis, we observed that: (i) the targets predicted can be connected to cancer pathogenesis i.e. steroid-5-alpha reductase 1 and 2 and estrogen receptor-β, and (ii) predominantly hormone-dependent cancer targets were predicted for the anti-cancer compounds. Through the use of our in silico target prediction, we conclude that understanding how traditional medicine such as Ayurveda work through linking with the 'western' understanding of chemistry and protein targets can be a fruitful avenue in addition to bridging the gap between the two different schools of thinking. Given that compounds used in Ayurveda have been tested and used for thousands of years (although not in the same approach as Western medicine), they can potentially be developed into potential new drugs. Hence, to further advance the case of Ayurvedic medicine, we put forward some suggestions namely: (a) employing and integrating novel analytical methods given the advancements of 'omics' and (b) sharing experimental data and clinical results on studies done on Ayurvedic compounds in an easy and accessible way.

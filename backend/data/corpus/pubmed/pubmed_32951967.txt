@@ -1,0 +1,13 @@
+TITLE: Ayurveda: (W)here is the evidence.
+PMID: 32951967
+DOI: 10.1016/j.jaim.2020.07.001
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2021
+AUTHORS: D B Anantha Narayana; Sharanbasappa Durg
+KEYWORDS: Ayurveda; Ayurvedic medicine; Evidence
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/32951967/
+
+ABSTRACT:
+It is common to hear a general statement that Ayurveda lacks scientific evidence. By scientific evidence, it is commonly referred to results of human clinical trials undertaken adoring those applied to pharmaceuticals, involving randomized controlled trials (RCT), either a placebo or active controlled. This paper explores the actual situation related to practice of Ayurveda, use of medicines, application of therapies, and the individual dravyas (ingredients). It gives few examples and availability of large body of scientific data in this area. The study, however, does not discuss the reasons and problems of conducting RCTs.

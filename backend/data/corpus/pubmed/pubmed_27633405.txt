@@ -1,0 +1,17 @@
+TITLE: Development of Ayurveda - Tradition to trend.
+PMID: 27633405
+DOI: 10.1016/j.jep.2016.09.024
+JOURNAL: Journal of ethnopharmacology
+YEAR: 2017
+AUTHORS: Pulok K Mukherjee; Ranjit K Harwansh; Shiv Bahadur; Subhadip Banerjee; Amit Kar; Joydeb Chanda; Sayan Biswas; Sk Milan Ahmmed; C K Katiyar
+KEYWORDS: Ayurveda; Ayurvedic drug; Chemo-profiling; Evidence based validation; Quality evaluation
+MESH_TERMS: Drug Discovery; Humans; India; Medicine, Ayurvedic; Medicine, Traditional; Plants, Medicinal
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/27633405/
+
+ABSTRACT:
+ETHNOPHARMACOLOGICAL RELEVANCE: Ayurveda entails a scientific tradition of harmonious living and its origin can be traced from ancient knowledge in Rigveda and Atharvaveda. Ayurveda is a traditional healthcare system of Indian medicine since ancient times. Several Ayurvedic medicines have been exploiting for treatment and management of various diseases in human beings. The several drugs have been developed and practiced from Ayurveda since ancient time to modern practice as 'tradition to trend'. The potential of Ayurvedic medicine needs to be explored further with modern scientific validation approaches for better therapeutic leads.
+AIM OF THE STUDY: The present study was aimed to explore the various aspects of Ayurveda and inspired drug discovery approaches for its promotion and development.
+MATERIALS AND METHODS: We have reviewed all the literature related to the history and application of Ayurvedic herbs. Various aspects for the quality control, standardization, chemo-profiling, and metabolite fingerprinting for quality evaluation of Ayurvedic drugs. The development of Ayurvedic drugs is gaining momentum with the perspectives of safety, efficacy and quality for promotion and management of human health. Scientific documentation, process validation and several others significant parameters are key points, which can ensure the quality, safety and effectiveness of Ayurvedic drugs.
+RESULTS: The present review highlights on the major goal of Ayurveda and their significant role in healthcare system. Ayurveda deals with several classical formulations including arka, asavas, aristas, churna, taila, vati, gutika, bhasma etc. There are several lead molecules that have been developed from the Ayurvedic herbs, which have various significant therapeutic activities. Chemo-profiling of Ayurvedic drug is essential in order to assess the quality of products. It deals with bioactive compound quantification, spurious and allied drug determination, chromatographic fingerprinting, standardization, stability and quality consistency of Ayurvedic products.
+CONCLUSIONS: Scientific validation and the documentation of Ayurvedic drugs are very essential for its quality evaluation and global acceptance. Therapeutic efficacy of Ayurvedic herbs may be enhanced with high quality, which can be achieved by identity, purity, safety, drug content, physical and biological properties. Ayurvedic medicines need be explored with the modern scientific approaches for its validation. Therefore, an attempt has been made in the present review to highlight the crucial aspects that need to be considered for the promotion and development of Ayurvedic medicine.

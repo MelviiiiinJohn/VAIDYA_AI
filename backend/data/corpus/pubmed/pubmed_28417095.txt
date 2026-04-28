@@ -1,0 +1,12 @@
+TITLE: A visual grid to digitally record an Ayurvedic Prakriti assessment; a first step toward integrated electronic health records.
+PMID: 28417095
+DOI: 10.1016/j.jtcme.2016.06.005
+JOURNAL: Journal of traditional and complementary medicine
+YEAR: 2017
+AUTHORS: Andrew Stranieri; Kerryn Butler-Henderson; Tony Sahama; Pathirage Kamal Perera; Jonas Lima Da Silva; Danwin Pelonio; Sai Suman Manjunath; Dharini Raghavachar
+KEYWORDS: Alternative medicine; App, Application; Ayurvedic medicine; EHR, electronic health record; Electronic health record; HL7, Health Level 7; Health IT; IT, information technology; Tridhosa
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/28417095/
+
+ABSTRACT:

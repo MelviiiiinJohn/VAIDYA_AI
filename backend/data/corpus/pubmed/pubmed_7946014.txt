@@ -1,0 +1,13 @@
+TITLE: Protective action of a herbal preparation Liv-52 against beryllium toxicity in rats.
+PMID: 7946014
+DOI: 
+JOURNAL: Biomedical and environmental sciences : BES
+YEAR: 1994
+AUTHORS: S Mathur; R Mathur; A O Prakash
+KEYWORDS: 
+MESH_TERMS: Alkaline Phosphatase; Animals; Beryllium; Chelating Agents; Drug Combinations; Female; Glycogen; Kidney; Lung; Plant Extracts; Rats; Rats, Sprague-Dawley
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/7946014/
+
+ABSTRACT:
+An Ayurvedic medicine, Liv-52 has been studied as a prophylactic against beryllium induced toxicity in rats. Administration of beryllium per se caused severe degenerative and necrotic changes in liver, kidney, lungs and spleen. Its administration reduced glycogen content, activity of alkaline phosphatase and adenosine triphosphatase in these organs. On the contrary, activities of acid phosphatase and glucose-6-phosphatase were increased significantly. In Liv-52 primed rats significant recoupment was observed in all the parameters.

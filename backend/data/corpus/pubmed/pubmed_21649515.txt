@@ -1,0 +1,16 @@
+TITLE: Prameha in Ayurveda: correlation with obesity, metabolic syndrome, and diabetes mellitus. Part 1-etiology, classification, and pathogenesis.
+PMID: 21649515
+DOI: 10.1089/acm.2010.0396
+JOURNAL: Journal of alternative and complementary medicine (New York, N.Y.)
+YEAR: 2011
+AUTHORS: Hari Sharma; H M Chandola
+KEYWORDS: 
+MESH_TERMS: Body Constitution; Diabetes Complications; Diabetes Mellitus, Type 1; Diabetes Mellitus, Type 2; Humans; Inflammation; Medicine, Ayurvedic; Metabolic Diseases; Metabolic Syndrome; Obesity; Personality
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/21649515/
+
+ABSTRACT:
+BACKGROUND: Obesity, metabolic syndrome, and diabetes mellitus are increasing in epidemic proportions globally. Prameha is a syndrome described in the ancient Ayurvedic texts that includes clinical conditions involved in obesity, prediabetes, diabetes mellitus, and metabolic syndrome.
+MATERIALS AND METHODS: Integrating the theory and modalities of Ayurveda in the management of these disorders may prove to be beneficial. Even though Prameha is a Tridoshaja Vyadhi (a disease involving all three of the psychophysiologic principles known as Doshas [i.e., Vata, Pitta, and Kapha]), it is basically a disease with Kapha predominance.
+RESULTS: There are 20 subtypes of Prameha due to the interaction of the three Doshas and 10 Dushyas (disturbed functioning of the principles that support the various bodily tissues); several of these subtypes have sweet urine, whereas some of them have different coloration of the urine, highlighting the inflammatory conditions involved in the metabolic syndrome. This disease has close ties to Sthaulya (i.e., obesity). With regard to diabetes mellitus, Sahaja Prameha and Jatah Pramehi correlate with type 1 diabetes; Apathyanimittaja Prameha correlates with type 2 diabetes. Madhumeha is a subtype of Vataja Prameha (Prameha with Vata predominance) that can occur as the terminal stage of type 2 diabetes (in which insulin is required), or as type 1 diabetes beginning in early childhood. The latter is defined as Jatah Pramehi Madhumehino in Charaka Samhita, one of the classical Ayurvedic texts.
+CONCLUSIONS: Various dietary, lifestyle, and psychologic factors are involved in the etiology of Prameha, particularly in relation to disturbances in fat and carbohydrate metabolism. The ancient Ayurvedic knowledge regarding Prameha can be utilized to expand the current understanding of obesity, metabolic syndrome, and diabetes.

@@ -1,0 +1,17 @@
+TITLE: The GC-MS Study of the Ayurvedic Formulation "Dhanwantharam Thailam" Used for Rheumatism.
+PMID: 38882853
+DOI: 10.4103/jpbs.jpbs_14_24
+JOURNAL: Journal of pharmacy & bioallied sciences
+YEAR: 2024
+AUTHORS: T R Brindha; K Prabhu; Sumathi Jones; C S Janaki; Dhastangir Sheriff; Hayagreva Muttevi Kumar; S Kalaivani; Deepa Lakshmi
+KEYWORDS: 1, 2, 3-propanetriyl ester; Dhanwantharam Thailam; GC-MS; ayurvedic; dodecanoic acid; oleic acid
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/38882853/
+
+ABSTRACT:
+BACKGROUND: The scientific validity of contemporary and alternative medicinal practices, such as Ayurveda and Siddha, holds significant importance in today's context.
+AIM AND OBJECTIVE: The present study employs gas chromatography-mass spectrometry (GC-MS) analysis to investigate a pain-relieving Ayurvedic oil, Dhanwantharam Thailam, aiming to establish correlations between its medicinal activity and the biomolecules it contains.
+MATERIALS AND METHODS: Procured sample from a reputable Ayurvedic vendor in Chennai, Dhanwantharam Thailam underwent GC-MS analysis using standard procedures.
+RESULTS AND DISCUSSION: The resulting profile revealed the presence of crucial molecules like oleic acid, dodecanoic acid, 1,2,3-propanetriyl ester, ethenyl ester, and 9,12-octadecadienoyl chloride (Z, Z), aligning with the medicinal properties attributed to Dhanwantharam Thailam.
+CONCLUSION: The identification of these biomolecules supports the role of Dhanwantharam Thailamas an effective pain-relieving oil.

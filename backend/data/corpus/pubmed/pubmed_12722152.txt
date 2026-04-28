@@ -1,0 +1,13 @@
+TITLE: Hypoglycaemic and hypolipidaemic action of alcohol extract of Tinospora cordifolia roots in chemical induced diabetes in rats.
+PMID: 12722152
+DOI: 10.1002/ptr.1130
+JOURNAL: Phytotherapy research : PTR
+YEAR: 2003
+AUTHORS: P Stanely Mainzen Prince; Venugopal P Menon
+KEYWORDS: 
+MESH_TERMS: Administration, Oral; Alloxan; Animals; Blood Glucose; Diabetes Mellitus, Experimental; Fatty Acids, Nonesterified; Hypoglycemic Agents; Hypolipidemic Agents; India; Kidney; Liver; Male; Medicine, Ayurvedic; Myocardium; Phospholipids; Phytotherapy; Plant Extracts; Plant Roots; Rats; Rats, Wistar; Tinospora
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/12722152/
+
+ABSTRACT:
+The present investigation was undertaken to evaluate the hypoglycaemic and hypolipidaemic effects of an alcohol extract of Tinospora cordifolia roots, an indigenous plant used in Ayurvedic medicine in India. Oral administration of the extract of Tinospora cordifolia (TCREt) roots for 6 weeks resulted in a significant reduction in blood and urine glucose and in lipids in serum and tissues in alloxan diabetic rats. The extract also prevented a decrease in body weight. Thus our study clearly shows that an alcohol TCREt has a hypoglycaemic and hypolipidaemic action.

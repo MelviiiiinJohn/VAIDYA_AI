@@ -1,0 +1,12 @@
+TITLE: Imported Ayurvedic Medicine and Lead Poisoning.
+PMID: 35342137
+DOI: 10.2169/internalmedicine.9178-21
+JOURNAL: Internal medicine (Tokyo, Japan)
+YEAR: 2022
+AUTHORS: Tomoaki Horiuchi; Kazuyuki Narimatsu; Ryota Hokari
+KEYWORDS: Ayurvedic medicine; lead poisoning; normocytic anemia
+MESH_TERMS: Humans; Medicine, Ayurvedic; Lead Poisoning
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/35342137/
+
+ABSTRACT:

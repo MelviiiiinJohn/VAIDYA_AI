@@ -1,0 +1,13 @@
+TITLE: Towards the elusive structure of kotalanol, a naturally occurring glucosidase inhibitor.
+PMID: 20336233
+DOI: 10.1039/b925950c
+JOURNAL: Natural product reports
+YEAR: 2010
+AUTHORS: Sankar Mohan; B Mario Pinto
+KEYWORDS: 
+MESH_TERMS: Biological Products; Diabetes Mellitus, Type 2; Glucosidases; Glycoside Hydrolase Inhibitors; Humans; Intestines; Medicine, Ayurvedic; Molecular Structure; Monosaccharides; Salacia; Stereoisomerism; Structure-Activity Relationship; Sulfates; alpha-Glucosidases
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/20336233/
+
+ABSTRACT:
+This Highlight describes the detailed approach used to determine the absolute stereochemistry of the stereogenic centers in the acyclic side chain of kotalanol, a naturally occurring glucosidase inhibitor isolated from the plant Salacia reticulata. The plant extract itself is used in Ayurvedic medicine for the treatment of Type 2 diabetes. We highlight the syntheses of proposed candidates based on structure-activity relationships, the total synthesis of kotalanol, and crystallographic studies of kotalanol and its de-O-sulfonated derivative complexed with recombinant human maltase glucoamylase (MGA), a critical intestinal glucosidase involved in the breakdown of glucose oligomers into glucose.

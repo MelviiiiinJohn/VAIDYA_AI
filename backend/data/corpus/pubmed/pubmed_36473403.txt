@@ -1,0 +1,13 @@
+TITLE: Ayurvedic management through telemedicine of covid hypoxia non-dependent of oxygen support in a patient with chest CT score of 18/25- A case report.
+PMID: 36473403
+DOI: 10.1016/j.jaim.2022.100660
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2022
+AUTHORS: Sudheer A; Meera G
+KEYWORDS: ARDS; Ayurveda; CT lung; Covid; Hypoxia; MODS
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/36473403/
+
+ABSTRACT:
+This paper is the first known documentation of a covid patient in ARDS and MODS who recovered from home through Ayurveda telemedicine and when not completely dependent on oxygen. The covid patient suffered from fever, body ache, breathlessness, fatigue, and was admitted to the hospital when his SpO2 was at 56, his CT scores at 18/25, Corads 6 and his NL ratio was at 9. The patient was shifted to another hospital as he refused treatment in the first hospital; in the second hospital also he refused treatment and got himself discharged against medical advice when his SpO2 was at 65, RR 40. The patient sought Ayurvedic treatment through phone voluntarily when in MODS. He showed clinical improvement within a day and the SpO2 steadily raised to reach 94 in 27 days. He may have required invasive mechanical ventilation for COVID-19 ARDS reflected by his raised covid biomarkers (Malik et al., 2021) [1]. But this was not necessitated; also other risk factors for poor outcomes were his old age, comorbidities as diabetes, kidney injury and liver injury. This paper records that oral and ophthalmic administration of Ayurveda medicines can immediately increase SpO2 levels. This case study also opens up possibilities of emergency care in Ayurveda with respect to hypoxia.

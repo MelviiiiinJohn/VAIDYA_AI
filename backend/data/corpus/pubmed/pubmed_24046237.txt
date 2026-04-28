@@ -1,0 +1,13 @@
+TITLE: Molecular targets and mechanisms of cancer prevention and treatment by withaferin a, a naturally occurring steroidal lactone.
+PMID: 24046237
+DOI: 10.1208/s12248-013-9531-1
+JOURNAL: The AAPS journal
+YEAR: 2014
+AUTHORS: Avani R Vyas; Shivendra V Singh
+KEYWORDS: 
+MESH_TERMS: Animals; Antineoplastic Agents, Phytogenic; Apoptosis; Autophagy; Cell Cycle Checkpoints; Endoplasmic Reticulum Stress; Humans; Medicine, Ayurvedic; Neoplasms; Phytotherapy; Plant Extracts; Signal Transduction; Treatment Outcome; Withania; Withanolides; Xenograft Model Antitumor Assays
+PUBLICATION_TYPES: Journal Article; Research Support, N.I.H., Extramural; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/24046237/
+
+ABSTRACT:
+The plants used in Ayurvedic medicine, which has been practiced in India for thousands of years for the treatment of a variety of disorders, are rich in chemicals potentially useful for prevention and treatment of cancer. Withania somnifera (commonly known as Ashwagandha in Ayurvedic medicine) is one such medicinal plant whose anticancer value was realized over four decades ago after isolation of a crystalline steroidal compound (withaferin A) from the leaves of this shrub. The root and leaf extracts of W. somnifera are shown to confer protection against chemically-induced cancers in experimental rodents, and retard tumor xenograft growth in athymic mice. Anticancer effect of W. somnifera is generally attributable to steroidal lactones collectively referred to as withanolides. Withaferin A (WA) appears most active against cancer among structurally divergent withanolides isolated from the root or leaf of W. somnifera. Cancer-protective role for WA has now been established using chemically-induced and oncogene-driven rodent cancer models. This review summarizes the key in vivo preclinical studies demonstrating anticancer effects of WA. Molecular targets and mechanisms likely contributing to the anticancer effects of WA are also discussed. Finally, challenges in clinical development of WA for the prevention and treatment of cancer are highlighted.

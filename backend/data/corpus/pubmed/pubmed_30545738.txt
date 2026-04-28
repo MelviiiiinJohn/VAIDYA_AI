@@ -1,0 +1,13 @@
+TITLE: Need for comprehensive standardization strategies for marketed Ayurveda formulations.
+PMID: 30545738
+DOI: 10.1016/j.jaim.2018.09.002
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2018
+AUTHORS: Vishvanath Narhari Vaidya; A U Tatiya; Ashwini Elango; Subrahmanya Kumar Kukkupuni; Chethala N Vishnuprasad
+KEYWORDS: Ayurveda; Formulation standardization; Lodhrasavam; Physico-chemical characters; Sensorial attributes
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/30545738/
+
+ABSTRACT:
+Ayurveda is known for the use of poly-herbal formulations and multi-component therapeutics for the management of health and diseases. Several pharmaceutical companies are manufacturing and marketing different Ayurvedic formulations, prepared as per the classical texts and the regulatory standards. However, on a cursory glance, marked variations are observed amongst the same formulations manufactured by different companies. This raises questions on the quality standards. Drugs or formulations are expected to exert a desired biological activity at particular concentrations of their chemical constituents. The overall aim of drug standardization is to ensure the quality, efficacy and uniformity of the products, in terms of their chemical and biological properties, across the manufactures. In this article, the authors intend to open up a discussion on the need for comprehensive standardization strategies for marketed Ayurveda formulations taking Lodhrasavam (a classical Ayurveda preparation) as an example. Lodhrasavam procured from six reputed Ayurveda drug manufacturers showed significant variations in their sensorial, physico-chemical, chromatographic as well as biological properties. This is a matter of serious concern and need to be addressed effectively to derive better standardization strategies for Ayurvedic formulations.

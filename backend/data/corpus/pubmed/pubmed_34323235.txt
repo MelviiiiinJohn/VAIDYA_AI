@@ -1,0 +1,13 @@
+TITLE: Ayurveda for Modern Obstetrics.
+PMID: 34323235
+DOI: 10.1097/GRF.0000000000000632
+JOURNAL: Clinical obstetrics and gynecology
+YEAR: 2021
+AUTHORS: Christina Pisani-Conway
+KEYWORDS: 
+MESH_TERMS: Female; Humans; Life Style; Medicine, Ayurvedic; Obstetrics; Pregnancy
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/34323235/
+
+ABSTRACT:
+Ayurveda is a system of holistic medicine that integrates health with lifestyle to restore balance and remove disease by resolving the imbalance that causes it. Ayurvedic techniques that support digestion, immunity, vitality, and rejuvenation can help assist women with a healthy conception, pregnancy, delivery, and postpartum. Ayurvedic approaches can help common but bothersome pregnancy symptoms as well as potentially prevent more serious pregnancy complications. Specific techniques, including developing a daily routine and the practice of pranayama to support vitality through breathing exercises are described to help guide modern obstetrical practice.

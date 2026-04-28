@@ -1,0 +1,17 @@
+TITLE: An ayurvedic perspective along with in silico study of the drugs for the management of SARS-CoV-2.
+PMID: 32837100
+DOI: 10.1016/j.jaim.2020.07.002
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2022
+AUTHORS: Abhay Jayprakash Gandhi; Jalpa Deepak Rupareliya; V J Shukla; Shilpa B Donga; Rabinarayan Acharya
+KEYWORDS: Ayurveda; COVID-19; Molecular docking; Pandemic
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/32837100/
+
+ABSTRACT:
+BACKGROUND: COVID-19 is the disease caused by SARS-CoV2, it was identified in Wuhan, China, in 2019. It then extended across the globe and was termed as a pandemic in 2020. Though research work on its vaccine and drugs are carried out across the globe, it is even necessary to look over it through alternative sciences.
+OBJECTIVE: The objective of this study is to look over the disease through Ayurvedic perspective, analyse possible pathologies, select appropriate drugs and to study in-silico screening on these selected drugs.
+MATERIALS & METHODS: Available symptoms of COVID-19 were thoroughly studied and reviewed through Ayurveda classics, internet, preprints, etc. to understand the nature of the disease with the Ayurvedic perspective. The molecular Docking and Grid were generated through Pyrx Software with Autodock. The Lipinski Rule of Five data generated from Swiss ADME software and Target prediction of selected phytoconstituents were done by Swiss target prediction.
+RESULTS: In Ayurveda, COVID-19 can be considered as Janapadaudhwans, Va t a -Kaphaj a Sannipatik a Jwara, Aup a sargika Vyadhi, and Dhatupaka Awastha. In the molecular docking study, the binding energy and inhibition of 6 Gingesulphonic acid from Zingiber officinalis (Sunthi) is greater than hydroxychloroquine and quinine. Most of the selected phytoconstituents follow the Lipinski rule of five. Target prediction of selected phytoconstituents was done on target of SARS-CoV-2, humoral immunity, and antiviral activity. Every selected phytoconstituents works on minimum one of the targets.
+CONCLUSION: Thus, from the above results obtained from reviewing Ayurveda classics and after the virtual screening of selected drugs we can conclude that Nagara di Kashaya (Sunthi, Puskarmoola, Kantakari, Guduchi) may have appreciable results in combating SARS-CoV-2. Thus, Nagara di Kashayam, a classical formulation can be a trial candidate for conducting further clinical trial.

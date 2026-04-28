@@ -1,0 +1,13 @@
+TITLE: Ayurvedic physiology and etiology: Ayurvedo Amritanaam. The doshas and their functioning in terms of contemporary biology and physical chemistry.
+PMID: 11719949
+DOI: 10.1089/10755530152639792
+JOURNAL: Journal of alternative and complementary medicine (New York, N.Y.)
+YEAR: 2001
+AUTHORS: A Hankey
+KEYWORDS: 
+MESH_TERMS: Energy Metabolism; Holistic Health; Humans; India; Medicine, Ayurvedic; Mind-Body Relations, Metaphysical; Physiological Phenomena; Psychophysiology
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/11719949/
+
+ABSTRACT:
+The three doshas of Ayurveda and their five respective subdoshas are related to the modern scientific framework of systems theory, phase transitions, and irreversible thermodynamics. These empirically well-established concepts of Ayurveda then appear to be far more general biologic concepts than the neuroendocrinology of their functioning might imply. They express universal concepts applicable across living organisms-control structures governing living systems. The hypothesis that the 15 subdoshas can themselves be considered as 5 triplets implies that on the level of the whole organism, these secondary structures of control appeared at specific stages in the evolution of life, yielding new insights into their development and evolution. The description of varying states of health and disease given in Ayurvedic etiology is related to the format of phase transitions in irreversible thermodynamics.

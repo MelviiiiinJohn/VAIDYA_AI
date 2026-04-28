@@ -1,0 +1,13 @@
+TITLE: Personalized ayurvedic approach involving Sadyo Vamana in COVID-19 management: A case report.
+PMID: 34611387
+DOI: 10.1016/j.jaim.2021.09.005
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2022
+AUTHORS: Adil Rais; Rajdip Rao; Tarun Kumar; Rajkala P Patil; R Galib; Devendra Singh Negi; Anup B Thakar
+KEYWORDS: Ayurveda; COVID-19; Prakruti; Vamana Karma; Vyaghryadi Kashaya
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/34611387/
+
+ABSTRACT:
+Sars Cov-2 has emerged as a global threat worldwide. At present, India is the second worsely-hit nation by COVID-19. Since it is a novel virus, there is no specific treatment strategy available at present. A mild symptomatic case of COVID-19 was managed through Ayurvedic intervention involving a personalized approach based on his Prakruti. He was prescribed Vamana Karma followed by Vyaghryadi Kashaya as an oral drug for fifteen days. The patient recovered well clinically, the disease progression to a more severe stage was not observed and the patient tested negative for COVID on the 17th day. In this report, the patient was of Kapha predominant Prakruti and his strength was good so he was prescribed Vamana Karma. Ayurveda advocates patient management by incorporating personal physical and mental attributes classified as Doshas. The promising results in the present case study indicate that a personalized approach involving Ayurveda in such cases can be helpful for a better prognosis.

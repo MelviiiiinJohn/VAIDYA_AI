@@ -1,0 +1,13 @@
+TITLE: Medical Cannabis: A plurimillennial history of an evergreen.
+PMID: 30417354
+DOI: 10.1002/jcp.27725
+JOURNAL: Journal of cellular physiology
+YEAR: 2019
+AUTHORS: S Pisanti; M Bifulco
+KEYWORDS: cannabinoids; endocannabinoid; medical Cannabis; physiopathology; system
+MESH_TERMS: Anti-Infective Agents, Local; Anti-Inflammatory Agents; Anticonvulsants; Cannabis; China; History, Ancient; Humans; India; Medical Marijuana; Medicine, Ayurvedic; Phytotherapy
+PUBLICATION_TYPES: Historical Article; Journal Article; Research Support, Non-U.S. Gov't; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/30417354/
+
+ABSTRACT:
+The history of Cannabis goes along that of humankind, as speculated based on geographical and evolutionary models together with historic data collected to date. Its medical use is several thousand years old, as attested both by archeobotanical evidence of Cannabis remains and written records found in ancient texts from the sacred Vedic foundational texts of Ayurvedic medicine (about 800 before current era [BCE]) to the first known Pharmacopoea, the Chinese "Shen Nung Pen Ts'ao Ching" (1 century BCE). In this paper, we retrace the history of Cannabis traveling through the key stages of its diffusion among the most important ancient cultures up to our days, when we are facing a renaissance of its medical employment. We report through the centuries evidence of its use in numerous pathologic conditions especially for its anti-inflammatory, antiseptic, and anticonvulsing properties that support the requirement to direct our present research efforts into the definitive understanding of its efficacy.

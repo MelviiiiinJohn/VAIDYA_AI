@@ -1,0 +1,13 @@
+TITLE: Anti-rheumatic formulations from ayurveda.
+PMID: 22556565
+DOI: 
+JOURNAL: Ancient science of life
+YEAR: 1991
+AUTHORS: A A Raut; A D Joshi; D S Antarkar; V R Joshi; A B Vaidya
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22556565/
+
+ABSTRACT:
+Rheumatic disorders like Amavata, Sandhivata and Vatarakta are elaborately described in ayurvedic literature. Preliminary survey of literature shows that about 247 formulations are recommended for these rheumatic disorders. These formulations generally include guggulu compounds, compounds of plant powders, decoctions, medicated ghees, oils, electuaries etc. Therapeutic potential of ayurvedic concepts and a brief review of Ayurvedic formulations are also discussed.

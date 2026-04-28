@@ -1,0 +1,12 @@
+TITLE: [Ayurvedic medicine. Conceptual and philosophical aspects].
+PMID: 3293188
+DOI: 
+JOURNAL: La Revue du praticien
+YEAR: 1988
+AUTHORS: J M Peny; J F Verbist
+KEYWORDS: 
+MESH_TERMS: Diagnosis; History, Ancient; India; Medicine, Ayurvedic; Philosophy, Medical; Therapeutics
+PUBLICATION_TYPES: Historical Article; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/3293188/
+
+ABSTRACT:

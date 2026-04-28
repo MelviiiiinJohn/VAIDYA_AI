@@ -1,0 +1,13 @@
+TITLE: GUGULIPID: a natural cholesterol-lowering agent.
+PMID: 12626688
+DOI: 10.1146/annurev.nutr.23.011702.073102
+JOURNAL: Annual review of nutrition
+YEAR: 2003
+AUTHORS: Nancy L Urizar; David D Moore
+KEYWORDS: 
+MESH_TERMS: Animals; Cholesterol; Cholesterol, Dietary; Commiphora; DNA-Binding Proteins; Disease Models, Animal; Humans; Hyperlipidemias; Hypolipidemic Agents; Plant Extracts; Plant Gums; Receptors, Cytoplasmic and Nuclear; Transcription Factors; Receptor, Farnesoid X-Activated
+PUBLICATION_TYPES: Journal Article; Research Support, U.S. Gov't, P.H.S.; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/12626688/
+
+ABSTRACT:
+The resin of the Commiphora mukul tree has been used in Ayurvedic medicine for more than 2000 years to treat a variety of ailments. Studies in both animal models and humans have shown that this resin, termed gum guggul, can decrease elevated lipid levels. The stereoisomers E- and Z-guggulsterone have been identified as the active agents in this resin. Recent studies have shown that these compounds are antagonist ligands for the bile acid receptor farnesoid X receptor (FXR), which is an important regulator of cholesterol homeostasis. It is likely that this effect accounts for the hypolipidemic activity of these phytosteroids.

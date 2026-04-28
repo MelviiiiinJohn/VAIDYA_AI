@@ -1,0 +1,13 @@
+TITLE: The Ayurvedic medicine Clitoria ternatea--from traditional use to scientific assessment.
+PMID: 18926895
+DOI: 10.1016/j.jep.2008.09.009
+JOURNAL: Journal of ethnopharmacology
+YEAR: 2008
+AUTHORS: Pulok K Mukherjee; Venkatesan Kumar; N Satheesh Kumar; Micheal Heinrich
+KEYWORDS: 
+MESH_TERMS: Anti-Anxiety Agents; Fabaceae; Humans; Medicine, Ayurvedic; Memory; Phytotherapy; Plant Extracts; Plant Structures
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/18926895/
+
+ABSTRACT:
+Clitoria ternatea L. (CT) (Family: Fabaceae) commonly known as 'Butterfly pea', a traditional Ayurvedic medicine, has been used for centuries as a memory enhancer, nootropic, antistress, anxiolytic, antidepressant, anticonvulsant, tranquilizing and sedative agent. A wide range of secondary metabolites including triterpenoids, flavonol glycosides, anthocyanins and steroids has been isolated from Clitoria ternatea Linn. Its extracts possess a wide range of pharmacological activities including antimicrobial, antipyretic, anti-inflammatory, analgesic, diuretic, local anesthetic, antidiabetic, insecticidal, blood platelet aggregation-inhibiting and for use as a vascular smooth muscle relaxing properties. This plant has a long use in traditional Ayurvedic medicine for several diseases and the scientific studies has reconfirmed those with modern relevance. This review is an effort to explore the chemical constituents, pharmacological and toxicity studies of CT, which have long been in clinical use in Ayurvedic system of medicine along with a critical appraisal of its future ethnopharmacological potential in view of many recent findings of importance on this well known plant species.

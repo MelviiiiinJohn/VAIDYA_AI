@@ -1,0 +1,12 @@
+TITLE: Ayurvedic medicine.
+PMID: 2049699
+DOI: 
+JOURNAL: CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne
+YEAR: 1991
+AUTHORS: Gerard C. Bodeker
+KEYWORDS: 
+MESH_TERMS: Foundations; Medicine, Ayurvedic; Research
+PUBLICATION_TYPES: Comment; Letter
+URL: https://pubmed.ncbi.nlm.nih.gov/2049699/
+
+ABSTRACT:

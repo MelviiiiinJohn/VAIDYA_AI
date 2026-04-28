@@ -1,0 +1,13 @@
+TITLE: Lead poisoning associated with ayurvedic medications--five states, 2000-2003.
+PMID: 15241300
+DOI: 
+JOURNAL: MMWR. Morbidity and mortality weekly report
+YEAR: 2004
+AUTHORS: Centers for Disease Control and Prevention (CDC)
+KEYWORDS: 
+MESH_TERMS: Adult; California; Female; Humans; Lead Poisoning; Male; Massachusetts; Medicine, Ayurvedic; Middle Aged; New Hampshire; New York; Texas
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/15241300/
+
+ABSTRACT:
+Although approximately 95% of lead poisoning among U.S. adults results from occupational exposure, lead poisoning also can occur from use of traditional or folk remedies. Ayurveda is a traditional form of medicine practiced in India and other South Asian countries. Ayurvedic medications can contain herbs, minerals, metals, or animal products and are made in standardized and nonstandardized formulations. During 2000-2003, a total of 12 cases of lead poisoning among adults in five states associated with ayurvedic medications or remedies were reported to CDC. This report summarizes these 12 cases. Culturally appropriate educational efforts are needed to inform persons in populations using traditional or folk medications of the potential health risks posed by these remedies.

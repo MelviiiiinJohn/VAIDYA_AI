@@ -1,0 +1,13 @@
+TITLE: Ayurvedic Herbal Medicines: A Literature Review of Their Applications in Female Reproductive Health.
+PMID: 38558676
+DOI: 10.7759/cureus.55240
+JOURNAL: Cureus
+YEAR: 2024
+AUTHORS: Srihita Patibandla; Joshua J Gallagher; Laasya Patibandla; Ali Z Ansari; Shayaan Qazi; Samuel F Brown
+KEYWORDS: ayurveda; female reproductive health; fertility inducing drugs; herbal medicines; lactation; laparoscopic surgery for endometriosis; nausea and vomiting in pregnancy; obstetrics and gynecology; polycystic ovary syndrome (pcos); primary dysmenorrhea
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/38558676/
+
+ABSTRACT:
+Ayurveda, an ancient holistic and personalized healing system originating from the Indian subcontinent, has been gaining increasing attention as a complementary and alternative medical practice for treating various health conditions, including those related to women's reproductive well-being. This comprehensive literature review examines a wide array of experimental and clinical studies exploring the diverse facets of Ayurvedic interventions in addressing issues such as menstrual irregularities, polycystic ovary syndrome (PCOS), infertility, and menopausal symptoms. The paper specifically focuses on discussing the available data regarding the efficacy of Tulsi (Ocimum tenuiflorum), ashwagandha (Withania somnifera), ginger (Zingiber officinale), cardamom (Elettaria cardamomum), turmeric (Curcuma longa), and Shatavari (Asparagus racemosus), which have traditionally been used in Ayurvedic medicine for centuries. The synthesis of literature not only highlights the potential benefits of these Ayurvedic interventions, but also critically assesses the methodological rigor of existing studies, identifying research gaps, and proposing directions for future investigations. While acknowledging the need for further rigorous research and clinical trials, the review emphasizes the benefits of collaborative and integrative healthcare. This review aims to serve as a valuable resource for healthcare practitioners, researchers, and individuals seeking holistic and natural alternatives for female reproductive health management.

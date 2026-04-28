@@ -1,0 +1,13 @@
+TITLE: Development and validation of a rapid high-performance thin-layer chromatographic method for quantification of gallic acid, cinnamic acid, piperine, eugenol, and glycyrrhizin in Divya-Swasari-Vati, an ayurvedic medicine for respiratory ailments.
+PMID: 34101986
+DOI: 10.1002/jssc.202100096
+JOURNAL: Journal of separation science
+YEAR: 2021
+AUTHORS: Acharya Balkrishna; Priyanka Sharma; Monali Joshi; Jyotish Srivastava; Anurag Varshney
+KEYWORDS: Divya-Swasari-Vati; analytical markers; ayurvedic medicines; high performance thin layer chromatography; validation
+MESH_TERMS: Alkaloids; Benzodioxoles; Chromatography, Thin Layer; Cinnamates; Eugenol; Gallic Acid; Glycyrrhizic Acid; Humans; Lung Diseases; Medicine, Ayurvedic; Molecular Structure; Piperidines; Plant Extracts; Plants, Medicinal; Polyunsaturated Alkamides
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/34101986/
+
+ABSTRACT:
+Divya-Swasari-Vati is a calcium containing polyherbal ayurvedic medicine prescribed for the lung-related ailments observed in the current pandemic of Severe Acute Respiratory Syndrome Coronavirus 2 infections. The formulation is a unique quintessential blend of nine herbs cited in Ayurvedic texts for chronic cough and lung infection. Analytical standardization of herbal medicines is the pressing need of the hour to ascertain the quality compliance. This persuaded us to develop a simple, rapid, and selective high-performance thin-layer chromatographic method for Divya-Swasari-Vati quality standardization. The developed method was validated for the quantification of marker components, gallic acid, cinnamic acid, piperine, eugenol and glycyrrhizin, against reference standards in five different batches of Divya-Swasari-Vati. The analytes were identified by visualization at 254 nm, and by matching their retention factor with authentic standards. The developed method was validated as per the guidelines recommended by the International Council for Harmonization for parameters like, linearity, limit of detection, limit of quantification, accuracy, and precision. Therefore, the developed novel high-performance thin-layer chromatographic process could be employed for rapid standardization of Divya-Swasari-Vati and other related herbal formulation, which would aid in quality manufacturing and product development.

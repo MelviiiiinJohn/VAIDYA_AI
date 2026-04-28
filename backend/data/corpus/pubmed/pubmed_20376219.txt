@@ -1,0 +1,13 @@
+TITLE: A comparative evaluation of medicated oils prepared using ayurvedic and modified processes.
+PMID: 20376219
+DOI: 10.4103/0250-474X.59548
+JOURNAL: Indian journal of pharmaceutical sciences
+YEAR: 2009
+AUTHORS: P Lahorkar; K Ramitha; V Bansal; D B Anantha Narayana
+KEYWORDS: Ayurveda; herbalised oil process changes; medicated oils; oil soluble extractives
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/20376219/
+
+ABSTRACT:
+Medicated oils prepared using process as mentioned in Ayurveda are used for external and internal administrations to treat various disorders. Taila pak vidhi provides detailed description of such processes. Medicated oils are prepared by prolonged cooking of sesame oil with pasty mass of herbs and decoction of herbs in presence of large quantity of water. We report preliminary findings of physicochemical and chromatographic profiles of changes brought out by such processes and the role of each component. Changes observed when the processes were altered to deviate from those prescribed in Ayurveda are also reported.

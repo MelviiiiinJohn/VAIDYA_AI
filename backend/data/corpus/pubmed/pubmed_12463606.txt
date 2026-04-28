@@ -1,0 +1,13 @@
+TITLE: Culture and complementary therapies.
+PMID: 12463606
+DOI: 10.1054/ctnm.2002.0638
+JOURNAL: Complementary therapies in nursing & midwifery
+YEAR: 2002
+AUTHORS: Joan Engebretson
+KEYWORDS: 
+MESH_TERMS: Complementary Therapies; Cultural Characteristics; Evidence-Based Medicine; Holistic Health; Humans; Medicine, Ayurvedic; Medicine, Chinese Traditional; Medicine, Traditional; Mind-Body Relations, Metaphysical; Philosophy, Medical; Shamanism; Yoga
+PUBLICATION_TYPES: Editorial; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/12463606/
+
+ABSTRACT:
+Complementary therapies are becoming increasingly popular in cultures dominated by biomedicine. Modalities are often extracted from various healing systems and cultural contexts and integrated into health care, expanding the focus from treatment of disease to the promotion of health. The cultural aspects of biomedicine are presented and compared and contrasted with other healing systems. Three healing systems; traditional Chinese medicine, Yoga, with roots in Ayurvedic medicine and Shamanic healing illustrate these fundamental differences in approaches to healing. A reverse example of isolating one healing intervention from biomedicine and interpreting it through other cultural lenses is presented. Implications are drawn for practice and research.

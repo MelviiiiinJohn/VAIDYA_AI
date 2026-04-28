@@ -1,0 +1,13 @@
+TITLE: Indian Herbs for the Treatment of Neurodegenerative Disease.
+PMID: 27651261
+DOI: 10.1007/978-3-319-28383-8_17
+JOURNAL: Advances in neurobiology
+YEAR: 2016
+AUTHORS: Padmanabhan Mannangatti; Kamalakkannan Narasimha Naidu
+KEYWORDS: Ayurveda; Bacopa monnieri; Centella asiatica; Mucuna pruriens; Neurodegenerative disorders; Withania somnifera
+MESH_TERMS: Humans; India; Medicine, Ayurvedic; Neurodegenerative Diseases; Phytotherapy; Plants, Medicinal
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/27651261/
+
+ABSTRACT:
+Ayurveda, an ancient system of medicine that is indigenous to India, is believed to be the world's oldest comprehensive health-care system and is now one of the most recognized and widely practiced disciplines of alternative medicine in the world. Medicinal herbs have been in use for treating diseases since ancient times in India. Ayurvedic therapies with medicinal herbs and herbomineral products generally provide relief without much adverse effects even after prolonged administration. Neurodegenerative disorders are a major cause of mortality and disability, and increasing life spans represent one of the key challenges of medical research. Ayurvedic medicine describes most neurodegenerative diseases and has defined a number of plants with therapeutic benefits for the treatment of neurodegenerative diseases having antioxidant activities. In this chapter, the role of four important Ayurvedic medicinal plants, viz., Withania somnifera (ashwagandha), Bacopa monnieri (brahmi), Centella asiatica (gotu kola), and Mucuna pruriens (velvet bean), on neurodegenerative diseases are discussed.

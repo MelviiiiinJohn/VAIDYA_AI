@@ -1,0 +1,13 @@
+TITLE: A critical review of rhythmic recitation of Charakasamhita as per Chhanda Shastra.
+PMID: 24250120
+DOI: 10.4103/0974-8520.119665
+JOURNAL: Ayu
+YEAR: 2013
+AUTHORS: Asit Panja
+KEYWORDS: Charakasamhita; Chhandashastra; meter; recitation; rhythm
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/24250120/
+
+ABSTRACT:
+Charakasamhita is one of the most important life lines of Ayurvedic classical knowledge. This supreme text of "science of life" has been composed nearly about 3000 years ago and before the well-established era of documentation. It is composed in the then language, style, and method. The ancient scholars of Ayurveda have presented it in such a way that all three kinds of pupil can get the matter easily. Nearly two thirds of the compendium is shaped in verse form according to rules and regulations of Chhandashastra of classical Sanskrit literature to retain in memory for a long time. With the advent of time this classical practice of recitation has been gradually losing its popularity and as a result the proper Ayurvedic learning cannot be completely possible in the current era. This review consists of methods of rhythmic recitation of all verses of Charakasamhita with notations and classical analysis.

@@ -1,0 +1,13 @@
+TITLE: A case series sharing novel experience of treating viral pandemic cases of morbid, mid aged, mild, moderate & severe grade with only Ayurvedic Medicines.
+PMID: 34024691
+DOI: 10.1016/j.jaim.2021.03.002
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2022
+AUTHORS: Shrinivas Patil
+KEYWORDS: Ayurveda; Bhunimbadi Kwath; COVID-19; CRP; CRP, Critical reactive protein; D Dimer, Fibrin degradation product; ESR, Erythrocyte sedimentation rate; HR CT, High resolution computerized tomography; IgG, Immunoglobulin G; IgM, Immunoglobulin M; LDH, Lactate dehydrogenase; NL Ratio; NLR, Neutrophiles to lymphocyte ratio; RT-PCR, Reverse transcription polymerase chain reaction; SpO2, Oxygen saturation; Tamra Sinduradi Yoga; WBC, White blood corpuscles
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/34024691/
+
+ABSTRACT:
+In ongoing viral pandemic named as COVID-19 also Severe Acute Respiratory illness (SARI) or Flue Like illness (FLI) reported surging in many cities of India and many of the patients opted for traditional medicine, in spite of they have been given a option of contemporary line of treatment instructed by health authorities, they opted to take traditional indian medicine that is Ayurvedic medicine. Present case series is a same novel experience of early diagnosing and treating mid aged, morbid individuals who took only Ayurvedic treatment and could get out of the disease without any complications. This case series had 10 mid aged, morbid patients with maximum symptoms of COVID-19 disease and their hemogram and CRP was suggestive of moderate to severe type COVID-19/FLI/SARI. They were diagnosed by contemporary methods of pathology and treated with Ayurvedic classical medicines Tamra Sinduradi Yoga and Bhunimbadi Kwath for 20 days along with continuing the medicines for their ongoing morbidities. All 10 patients showed recoveries without any complications, they reduced their all symptoms, drastic reduction in their CRP and corrections in their hemograms were observed and also they showed any complications neither physically nor in their pathological tests. Hence it can be concluded that early diagnosis and treating it with Ayurvedic medicine can manage viral pandemic issue in a very successful way.

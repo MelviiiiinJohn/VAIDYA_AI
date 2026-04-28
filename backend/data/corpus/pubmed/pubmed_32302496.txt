@@ -1,0 +1,13 @@
+TITLE: Top Ten Things Palliative Care Clinicians Should Know About Caring for Hindus.
+PMID: 32302496
+DOI: 10.1089/jpm.2020.0146
+JOURNAL: Journal of palliative medicine
+YEAR: 2020
+AUTHORS: Rushil V Patel; Viraj R Patel; Dhruv R Patel; Arif H Kamal; Judith E Nelson
+KEYWORDS: Ayurvedic medicine; Hinduism; chaplaincy; palliative care; spirituality; yoga
+MESH_TERMS: Advance Care Planning; Asia; Hinduism; Humans; Palliative Care; Religion; United States
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/32302496/
+
+ABSTRACT:
+Hinduism is one of the five major world religions with >1 billion followers worldwide and encompasses a diversity of belief systems. As of 2010, an estimated 1.8 million Hindus lived in the United States, and this number is expected to increase to 4.8 million by 2050, making the United States home to the largest Hindu population outside of South Asia. As this population continues to grow, it will become increasingly important that clinicians of all disciplines develop a basic understanding of their beliefs and practices to address their palliative care needs. This article highlights 10 considerations for Hindu patients and their families relevant to inpatient care, symptom management, and advance care planning.

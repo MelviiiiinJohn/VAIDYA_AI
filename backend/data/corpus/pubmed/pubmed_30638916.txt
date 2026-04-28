@@ -1,0 +1,17 @@
+TITLE: Modulation of proinflammatory cytokines and enzymes by polyherbal formulation Guggulutiktaka ghritam.
+PMID: 30638916
+DOI: 10.1016/j.jaim.2018.05.007
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2021
+AUTHORS: Mohind C Mohan; Anu P Abhimannue; B Prakash Kumar
+KEYWORDS: Ayurveda; Guggulutiktaka ghritam; IL-1β; Lipoxygenase; Monocytes; Raman spectroscopy; TNF-α
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/30638916/
+
+ABSTRACT:
+BACKGROUND: Guggulutiktaka ghritam is an ayurvedic medicine which has been traditionally used to treat various chronic inflammatory conditions. However, the mechanism of action of the Ayurvedic medication in control of inflammatory conditions has not been clearly evaluated.
+OBJECTIVE: In the current study, the effect of the Guggulutiktaka ghritam extract (GTG) on the lipoxygenase pathway and in the production of proinflammatory cytokines involved in the pathogenesis of chronic inflammation was studied.
+MATERIALS AND METHODS: The effect of GTG in the production of leukotriene was determined by enzyme inhibition studies on 12- lipoxygenase. The assay was carried out by ferrous oxidation of xylenol orange (FOX assay) and was compared to a positive control nordihydroguaiaretic acid. The effect of GTG on the production of proinflammatory cytokines TNF-α and IL-1β in monocytes were studied. For this, the monocytes were pretreated with various concentrations of GTG and subsequently stimulated with lipopolysaccharide. The cytokines TNF-α and IL-1β produced were quantified by ELISA and the results were compared to positive controls Rolipram and Dexamethasone respectively. The gene expression studies were carried out using qRT-PCR. The IC50 values were calculated and evaluated statistically.
+RESULTS: The result indicates that GTG in comparison to the positive control Nordihydroguaiaretic acid significantly reduced the activity of 12- lipoxygenase. Also, there was significant inhibition in the production of proinflammatory cytokines in LPS stimulated monocytes pretreated with GTG as compared to positive control Rolipram and Dexamethasone. There was significant downregulation of IL-1β gene in LPS stimulated monocytes pretreated with GTG as compared to control. These changes are further supported by Raman spectra obtained for GTG treated and untreated cells.
+CONCLUSION: The study revealed that GTG is a leukotriene and cytokine inhibitor. The inhibition in the production of cytokines may be due to the down-regulation of genes for TNF-α and IL-1β. The study provides a scientific validation on the possible anti-inflammatory mechanism of action of this traditionally used medicine. Identification of bioactive molecules would aid in developing newer therapeutics for control of chronic inflammation.

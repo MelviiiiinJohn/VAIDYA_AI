@@ -1,0 +1,17 @@
+TITLE: Differential effect of Ayurvedic nootropics on C. elegans models of Parkinson's disease.
+PMID: 32978047
+DOI: 10.1016/j.jaim.2020.07.006
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2020
+AUTHORS: Jalagam Anjaneyulu; Vidyashankar R; Ashwini Godbole
+KEYWORDS: Alpha-synuclein; Ayurvedic nootropics; Caenorhabditis elegans; Dopaminergic neurons; Parkinson’s disease
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/32978047/
+
+ABSTRACT:
+BACKGROUND: Globally, there is increased incidence of Parkinson's Disease (PD), which is the second most common age-related neurodegenerative disease. The currently available PD-therapeutics provide only symptomatic relief. Thus, there is an urgent need to devise an effective and safe treatment strategy for PD. The holistic approach of Ayurveda can be a potential effective strategy for treating PD. The integration of different medicine systems, such as modern bio-medicine and Ayurveda can be an effective strategy for treatment of complex diseases, including PD.
+OBJECTIVE: This study aimed to evaluate the neuroprotective mechanism of six Ayurvedic nootropics that are commonly used to treat PD.
+MATERIAL AND METHODS: Six Ayurvedic herbs, namely Mucuna pruriens (MP), Bacopa monnieri (BM), Withania somnifera (WS), Centella asiatica (CA), Sida cordifolia (SC), and Celastrus paniculatus (CP), were selected after consultation with Ayurvedic scholars and physicians. The mode of action of methanolic herbal extracts was evaluated using the Caenorhabditis elegans BZ555 and NL5901 strains, which can be used to model the two main hallmarks of PD, namely degeneration of dopaminergic neurons and aggregation of α-synuclein protein.
+RESULTS: All six herbal extracts exhibited neuroprotective effect. The extracts of BM and MP exhibited maximum protection against 1-methyl-4-phenylpyridinium iodide (MPP+ iodide)-induced dopaminergic neurodegeneration in the BZ555 strain. Furthermore, the herbal extracts, except CA extract, inhibited the aggregation of heterologously expressed human α-synuclein in the NL5901 strain.
+CONCLUSION: Ayurvedic herbs used in the treatment of PD exhibited differential neuroprotective and protein aggregation mitigating effects in C. elegans.

@@ -1,0 +1,13 @@
+TITLE: Transient A-V dissociation and severe hypotension due to consumption of Ayurvedic medicine--Vatsanabha (aconitum ferox).
+PMID: 25438496
+DOI: 
+JOURNAL: The Journal of the Association of Physicians of India
+YEAR: 2014
+AUTHORS: Deepak Laddhad; Saurabh R Sancheti; Yogita Dinde
+KEYWORDS: 
+MESH_TERMS: Aconitum; Adult; Arthritis; Bradycardia; Echocardiography; Electrocardiography; Female; Heart Block; Humans; Hypotension; India; Medicine, Ayurvedic; Phytotherapy; Plant Extracts
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/25438496/
+
+ABSTRACT:
+A 24 year old married, well educated, female patient presented with complaints of giddiness and blackouts. On evaluation, patient had hypotension and bradycardia. ECG findings were suggestive of complete A-V dissociation. On detailed history patient revealed consumption. of Ayurvedic medicine Vatsanabha for arthritis. This study impresses upon the need for complete history talking and generating awareness regarding the correct and observed use of any drug including alternative medicines.

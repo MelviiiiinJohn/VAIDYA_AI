@@ -1,0 +1,13 @@
+TITLE: Bacopa monniera, a reputed nootropic plant: an overview.
+PMID: 15898709
+DOI: 10.1016/j.phymed.2003.12.008
+JOURNAL: Phytomedicine : international journal of phytotherapy and phytopharmacology
+YEAR: 2005
+AUTHORS: A Russo; F Borrelli
+KEYWORDS: 
+MESH_TERMS: Animals; Antioxidants; Bacopa; Clinical Trials as Topic; Humans; India; Medicine, Ayurvedic; Mice; Nootropic Agents; Phytotherapy; Plant Extracts; Rats
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/15898709/
+
+ABSTRACT:
+Bacopa monniera (BM), a traditional Ayurvedic medicine, used for centuries as a memory enhancing, anti-inflammatory, analgesic, antipyretic, sedative and antiepileptic agent. The plant, plant extract and isolated bacosides (the major active principles) have been extensively investigated in several laboratories for their neuropharmacological effects and a number of reports are available confirming their nootropic action. In addition, researchers have evaluated the anti-inflammatory, cardiotonic and other pharmacological effects of BM preparations/extracts. Therefore, in view of the important activities performed by this plant, investigation must be continued in the recently observed actions described in this paper. Moreover, other clinical studies have to be encouraged, also to evidence any side effects and possible interactions between this herbal medicine and synthetic drugs.

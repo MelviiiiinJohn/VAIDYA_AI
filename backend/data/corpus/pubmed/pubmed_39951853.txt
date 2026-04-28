@@ -1,0 +1,13 @@
+TITLE: AyurCeL: A comprehensive ayurveda clinical E-learning platform.
+PMID: 39951853
+DOI: 10.1016/j.jaim.2024.101107
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2025
+AUTHORS: Rammanohar Puthiyedath; Sushma Naranappa Salethoor; Shyamasundaran Kulangara; Raghu Raman; Nagarajan Chockan; Anupama Kizhakkeveettil; Prema Nedungadi
+KEYWORDS: Ayurveda; Clinical cases; E-Learning; Post-publication review; Preprint archive
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/39951853/
+
+ABSTRACT:
+Ayurveda, an ancient holistic medicinal system, has sustained its relevance over millennia and continues to be practised extensively in India. However, challenges persist in clinical expertise among Ayurvedic practitioners, often due to limited clinical exposure during their academic journey. The Ayurveda Clinical E-Learning Portal (AyurCeL) aims to bridge the gap in clinical expertise among Ayurvedic practitioners by providing a digital platform for sharing well-documented clinical case studies. This paper outlines the objectives, architecture, and comprehensive modules of AyurCeL, emphasizing its role in facilitating continuous clinical learning and improving the quality of Ayurvedic practice. AyurCeL offers a multi-faceted approach to learning, featuring a clinical case repository, Ayurveda case report preprint archive and post-publication review tool. By merging traditional insights with contemporary technology, AyurCeL not only preserves Ayurveda's profound legacy but also enhances its relevance and reach in today's medical landscape.

@@ -1,0 +1,13 @@
+TITLE: Cancer--an ayurvedic perspective.
+PMID: 15519531
+DOI: 10.1016/j.phrs.2004.04.010
+JOURNAL: Pharmacological research
+YEAR: 2005
+AUTHORS: Premalatha Balachandran; Rajgopal Govindarajan
+KEYWORDS: 
+MESH_TERMS: Antineoplastic Agents, Phytogenic; Humans; Medicine, Ayurvedic; Neoplasms; Plants, Medicinal
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/15519531/
+
+ABSTRACT:
+An integrated approach is needed to manage cancer using the growing body of knowledge gained through scientific developments. Thousands of herbal and traditional compounds are being screened worldwide to validate their use as anti-cancerous drugs. The science of Ayurveda is supposed to add a step on to the curative aspects of cancers that have resemblance with clinical entities of arbuda and granthi mentioned in Sushrutha samhita. Hence, an attempt is made in this review to discuss about the pathology and therapeutic management of various cancers described in Ayurveda. Review of literature on anticancer drugs of plant origin revealed identification of newer ayurvedic drugs that are not mentioned in the ancient texts. These new findings add up to ayurvedic science that has been developed through ages. In addition, details of experimental and clinical studies conducted on single and compound ayurvedic preparations for their anticancer efficacy strongly emphasize ayurvedic therapy as a scientifically driven one and not simply unconventional.

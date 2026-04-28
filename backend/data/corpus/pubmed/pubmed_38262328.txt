@@ -1,0 +1,13 @@
+TITLE: Acute exacerbation of bronchial asthma with infective focus treated with holistic Ayurveda approach: A case report.
+PMID: 38262328
+DOI: 10.1016/j.jaim.2023.100824
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2024
+AUTHORS: Punam Khobarkar; Amit Nakanekar
+KEYWORDS: Basti; Case report; Dhumapana; Gut-lung axis; Linadosha Chikitsa; Tamakshwas
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/38262328/
+
+ABSTRACT:
+While there are numerous published clinical trials investigating the efficacy of Ayurveda in managing bronchial asthma, a paucity of published case reports, case series, or randomized controlled trials (RCTs) concerning Basti (medicated enema) therapy in conjunction with Dhumapana (fumigation therapy) exists on PubMed.This scarcity of data hinders the comprehensive evaluation of this specific Ayurvedic approach for asthma management. A 69-year-old female patient with a known case of bronchial asthma and hypertension presented with complaints of breathlessness on and off for 3 years, cough, urgency of micturition, constipation for 7 days, and fever for 3 days. The patient was treated according to the treatment principles of Tamakshwas (bronchial asthma) and Jwara (fever). Basti, Dhumapana, and oral Ayurvedic formulations were administered. Significant improvements in symptoms, the mMRC dyspnea scale, and the pulmonary function test were observed. This case provides new insight into clinical diagnosis and management through gut modulation in respiratory diseases and vice versa.

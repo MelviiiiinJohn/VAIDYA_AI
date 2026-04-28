@@ -1,0 +1,13 @@
+TITLE: Modulation of neutrophil (dys)function by Ayurvedic herbs and its potential influence on SARS-CoV-2 infection.
+PMID: 33746457
+DOI: 10.1016/j.jaim.2021.03.006
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2022
+AUTHORS: Manjunath B Joshi; Archana Kamath; Aswathy S Nair; Pooja Yedehali Thimmappa; Sitaram J Sriranjini; G G Gangadharan; Kapaettu Satyamoorthy
+KEYWORDS: Ayurveda; Free radicals; Herbal drugs; Immunomodulation; NETosis
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/33746457/
+
+ABSTRACT:
+For centuries, traditional medicines of Ayurveda have been in use to manage infectious and non-infectious diseases. The key embodiment of traditional medicines is the holistic system of approach in the management of human diseases. SARS-CoV-2 (COVID-19) infection is an ongoing pandemic, which has emerged as the major health threat worldwide and is causing significant stress, morbidity and mortality. Studies from the individuals with SARS-CoV-2 infection have shown significant immune dysregulation and cytokine overproduction. Neutrophilia and neutrophil to lymphocyte ratio has been correlated to poor outcome due to the disease. Neutrophils, component of innate immune system, upon stimulation expel DNA along with histones and granular proteins to form extracellular traps (NETs). Although, these DNA lattices possess beneficial activity in trapping and eliminating pathogens, NETs may also cause adverse effects by inducing immunothrombosis and tissue damage in diseases including Type 2 Diabetes and atherosclerosis. Tissues of SARS-CoV-2 infected subjects showed microthrombi with neutrophil-platelet infiltration and serum showed elevated NETs components, suggesting large involvement and uncontrolled activation of neutrophils leading to pathogenesis and associated organ damage. Hence, traditional Ayurvedic herbs exhibiting anti-inflammatory and antioxidant properties may act in a manner that might prove beneficial in targeting over-functioning of neutrophils and there by promoting normal immune homeostasis. In the present manuscript, we have reviewed and discussed pathological importance of NETs formation in SARS-CoV-2 infections and discuss how various Ayurvedic herbs can be explored to modulate neutrophil function and inhibit NETs formation in the context of a) anti-microbial activity to enhance neutrophil function, b) immunomodulatory effects to maintain neutrophil mediated immune homeostasis and c) to inhibit NETs mediated thrombosis.

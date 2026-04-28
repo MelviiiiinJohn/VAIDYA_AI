@@ -1,0 +1,17 @@
+TITLE: Effects of Raupya Suvarna Sutashekhara, a herbo-mineral-metallic formulation as adjunct Oral Ayurvedic Medicine on long-term survival in patients of malignant brain tumor.
+PMID: 39423591
+DOI: 10.1016/j.jaim.2024.101070
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2024
+AUTHORS: Sadanand Sardeshmukh; Vineeta Deshmukh; Arvind Kulkarni; Swapna Kulkarni; Vasanti Godse; Shrinivas Datar; Sushama Bhuvad; Shweta Gujar; Sameer Gore; Bhagyashree Sardeshmukh; Vinita Awalkanthe; Anita Shingte; Sneha Dalvi; Vijay Radye; Sandeep Chavan
+KEYWORDS: Incinerated gold; Incinerated silver; Primary brain tumors; Raupya Suvarna Sutshekhara; Survival analysis
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/39423591/
+
+ABSTRACT:
+BACKGROUND: The incidence of brain tumors poses a significant threat, particularly with high-grade tumors that exhibit rapid growth and can significantly impair the patient's quality of life, despite treatment modalities. Ayurveda, a natural system of medicines helps to enhance health benefits when used as a complementary therapy in combination with conventional treatment through various herbal, herbo-mineral or herbo-mineral-metallic formulations. One of such formulations, Raupya Suvarna Sutshekhara (RSS), has Raupya bhasma and Suvarna bhasma (incinerated Silver and Gold respectively) ingredients and they are described as Rasayana (immunomodulatory) and possess Medhya (enhances the brain functions and intelligence) activity.
+OBJECTIVE: The study documents effects of Raupya Suvarna Sutshekhara in alleviating symptoms of malignant brain tumors.
+MATERIALS AND METHODS: This retrospective cohort study was done for malignant brain tumor patients (n = 110) registered at our centre who were treated with Raupya Suvarna Sutshekhara 125 mg-250 mg (a herbo-mineral metallic formulation) as a treatment of choice of neural tonic along with supporting Ayurvedic medicines. Treatment response evaluation period ranged from 3 months to 5 years (median period 29 weeks). Clinical symptoms, weight, Karnofsky Performance Score (KPS), Quality of Life (QoL) score, and survival data with respect to treatment with RSS were analyzed.
+RESULTS: RSS showed a very significant (p < 0.001) effect on symptoms related to memory loss, headache, imbalance, loss of appetite, and generalized weakness while significant (p < 0.05) decrease in urinary incontinence, seizures, difficulty in thinking/articulating, and weakness in one part/side of the body. However, a not-quite significant change was seen in symptom confusion/disorientation. No significant improvement was seen in vision changes, facial numbness or tingling, swallowing difficulties, and tingling in extremities. Body weight and KPS also showed improvement. Patients with treatment between 2 and 5 years showed median survival up to 62 months.
+CONCLUSIONS: It was observed that adjunct Ayurvedic treatment with RSS helped to reduce the severity of symptoms due to the tumor itself or side-effects of conventional treatments, maintain the quality of life of malignant brain tumor patients and has shown to increase survival with respect to the duration of the treatment.

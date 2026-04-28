@@ -1,0 +1,13 @@
+TITLE: Quantitative evaluation of Kalayanak Ghrita and Sarasvat Ghrita dosage using a Drosophila life-history framework.
+PMID: 41988648
+DOI: 10.17912/micropub.biology.002051
+JOURNAL: microPublication biology
+YEAR: 2026
+AUTHORS: Madhu G Tapadia; Saurabh Chand Sagar
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/41988648/
+
+ABSTRACT:
+Ayurveda, an ancient Indian system of medicine, is recognized for its holistic therapeutic approach; however, many supplementations lack experimental, dose-defined validation. Here, we examine the biological impact and optimal dosage of Ayurvedic Rasayana, Kalyanaka Ghrita and Sarasvata Ghrita, using Drosophila melanogaster as model organism. By analysing key life-history traits-development, fecundity, and longevity-we show that neither supplementation affects development, while higher concentrations negatively influence survival and reproductive output. Lower doses are largely well tolerated, defining a safe physiological window. This study provides quantitative insight into Ayurvedic dosage effects and demonstrates the utility of Drosophila for physiological evaluation of traditional medicines.

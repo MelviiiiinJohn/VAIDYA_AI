@@ -1,0 +1,13 @@
+TITLE: Elucidation of the factors to be considered in ayurvedic clinical.
+PMID: 22556606
+DOI: 
+JOURNAL: Ancient science of life
+YEAR: 1992
+AUTHORS: D S Kumar
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22556606/
+
+ABSTRACT:
+The theory and practice of Ayurveda are based on the doctrine of tridosa, according to which disease states spring from the disturbance of the three factors vata, pitta and kapha. Being a wholistic medical system Ayurveda considers several variables in the diagnosis and treatment of diseases. This report identifies these variables in detail and highlights their clinical significance.

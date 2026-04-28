@@ -1,0 +1,13 @@
+TITLE: Withanolide production by fungal endophyte isolated from Withania somnifera.
+PMID: 29034745
+DOI: 10.1080/14786419.2017.1389934
+JOURNAL: Natural product research
+YEAR: 2018
+AUTHORS: Muthukrishnan Sathiyabama; Ramalingam Parthasarathy
+KEYWORDS: 1H NMR; Taleromyces pinophilus; Withania somnifera; endophytic fungus; withanolide
+MESH_TERMS: Chromatography, High Pressure Liquid; Endophytes; Magnetic Resonance Spectroscopy; Molecular Structure; Plant Leaves; Talaromyces; Withania; Withanolides
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/29034745/
+
+ABSTRACT:
+Withanolides, the secondary metabolite from Withania species is used in Ayurvedic medicine and now proved to have potential use in treating cardiovascular, Alzheimer's disease, etc. Its production in plants varies between genotypes with very low yield. For improved industrial commercialisation, there is a need to increase its production. Endophytic fungi are symbiotically associated with plants and can synthesise the same bioactive compounds and natural products as their host plant. There are no reports available on withanolide-producing (endophytic) fungi. The present study identified an endophytic fungus (Taleromyces pinophilus) from leaves of Withania somnifera which produces withanolides in the medium. The structure of withanolide was confirmed by 1H NMR, LC-MS analyses and quantified by HPLC analysis. The fungus produces high amount of withanolide when compared to leaf and root of W. somnifera. The fungus can be exploited to produce the withanolide to meet its demand.

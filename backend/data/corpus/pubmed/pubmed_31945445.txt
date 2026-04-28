@@ -1,0 +1,13 @@
+TITLE: Herbalome of Chandraprabha vati, a polyherbal formulation of Ayurveda prevents fibrillation of lysozyme by stabilizing aggregation-prone intermediate state.
+PMID: 31945445
+DOI: 10.1016/j.ijbiomac.2020.01.121
+JOURNAL: International journal of biological macromolecules
+YEAR: 2020
+AUTHORS: Anumita Kumari; Shivani A Muthu; Prem Prakash; Basir Ahmad
+KEYWORDS: Aggregation inhibition; Amyloidosis; Ayurvedic formulation; Biophysical chemistry
+MESH_TERMS: Amyloid; Amyloidosis; Drug Compounding; Egg Proteins; Medicine, Ayurvedic; Minerals; Muramidase; Plant Extracts; Plants, Medicinal; Protein Aggregates; Protein Structure, Secondary
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/31945445/
+
+ABSTRACT:
+Lysozyme amyloidosis (ALys) is caused by the deposition of amyloid-like fibrils of lysozyme in the tissues of the gastrointestinal tract, liver and kidneys. The treatment/prevention of ALys is not known yet. Therefore, searching for therapeutic agents for amyloidosis is of great value. In this study, we have examined the ability of the aqueous extract of herbalome (thirty herbal components) of Chandraprabha vati (EHCV), a polyherbal Ayurvedic formulation, to prevent fibrillation of lysozyme. Transmission electron microscopy and multiple biophysical techniques were used to examine the processes. We found complete inhibition of the fibrillation by EHCV, whereas none of the thirty ingredients of EHCV was able to prevent the reaction, solely. We also found the EHCV induced and stabilized secondary structures of aggregation-prone state (APS) of lysozyme. Moreover, an increase in the secondary structure and stability of APS were found to correlate with the inhibition reaction. We conclude that EHCV modulates the structure and stability of APS and converts it into an aggregation resistant state (ARS). We hypothesized that herbal components of Ayurvedic formulation may provide a combination of molecules, which could efficiently prevent aggregation reaction.

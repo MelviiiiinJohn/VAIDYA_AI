@@ -1,0 +1,17 @@
+TITLE: A survey of patients visiting an Ayurvedic teaching hospital for factors influencing the decision to choose ayurveda as a health care provider.
+PMID: 35078695
+DOI: 10.1016/j.jaim.2021.100539
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2023
+AUTHORS: Sanjeev Rastogi; Vandana Tiwari; Swayam Prabha Jatav; Nilendra Singh; Sonam Verma; Sharmishtha Verma; Krishna Gopal Sharma; Preeti Pandey; Girish Singh
+KEYWORDS: Aayurveda; Cross sectional survey; Health care choice; Pluralistic health care
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/35078695/
+
+ABSTRACT:
+STUDY BACKGROUND: In a pluralistic health care delivery model, it is important to assess whether the individual's health care choices are based upon evidences of efficacy and safety. Since the essence of medical pluralism lies in the fact that all such systems are equally accessible to a seeker, in such situation, it is highly relevant to check what defines such choices in real life.
+OBJECTIVE: To identify the factors influencing the health care choices in a subpopulation seeking Ayurveda health care in an Ayurvedic teaching hospital.
+MATERIALS AND METHOD: The study was an all-inclusive cross sectional survey, done on randomly selected out patients visiting an Ayurveda teaching hospital. The data was collected using a 21 items questionnaire refined through pilot testing from 7.9.2017 to 30.9.2017.
+RESULTS: The data of 289 respondents who have given their consent were included in statistical analysis. Out of 21 variables studied for their agreement or disagreement in the study population 8 were found to have a significant proportion in favour of agreement. Among these relative safety (Item 9); disease eradicating potential (Item 14); belief (Item 3) and indirect evidences of efficacy (Item 4) were found to have high significance (p < 0.001).
+CONCLUSION: Participants chose Ayurveda treatment due to its perceived safety and probability of helping in a particular clinical condition. Contrary to the common perception, enabling factors like availability, accessibility and affordability were given less importance by the participants in making health care choices related to Ayurveda.

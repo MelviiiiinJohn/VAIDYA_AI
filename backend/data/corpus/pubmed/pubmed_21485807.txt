@@ -1,0 +1,13 @@
+TITLE: Ayurvedic bhasma: nanomedicine of ancient India--its global contemporary perspective.
+PMID: 21485807
+DOI: 10.1166/jbn.2011.1205
+JOURNAL: Journal of biomedical nanotechnology
+YEAR: 2011
+AUTHORS: Anand Chaudhary
+KEYWORDS: 
+MESH_TERMS: Drug Compounding; Evidence-Based Medicine; Materials Testing; Medicine, Ayurvedic; Metal Nanoparticles; Particle Size
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/21485807/
+
+ABSTRACT:
+Ayurveda is one of the oldest systems of medicine, practiced in Indian sub continent. We are working to calibrate classical parameters of good manufacturing practices of Ayurvedic bhasma on parameters and language of contemporary science. Bhasma in accordance of classical expectation are Swarna bhasma, Makshika bhasma, Abhrak bhasma, Tamra bhasma and Louha bhasma. X-ray diffraction, TEM and particle size analysis revealed that these bhasma are in nanometer dimension. These bhasma may be considered as nanomedicine and are free from toxicity in therapeutic doses.

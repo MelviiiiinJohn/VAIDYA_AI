@@ -1,0 +1,13 @@
+TITLE: Integrative Medicine as an Adjunct to Orthopaedic Surgery.
+PMID: 29239871
+DOI: 10.5435/JAAOS-D-16-00134
+JOURNAL: The Journal of the American Academy of Orthopaedic Surgeons
+YEAR: 2018
+AUTHORS: James R Ficke; Nathan M Moroski; Steven D Ross; Ranjan Gupta
+KEYWORDS: 
+MESH_TERMS: Complementary Therapies; Humans; Integrative Medicine; Orthopedics; United States
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/29239871/
+
+ABSTRACT:
+Patients often seek nontraditional forms of treatment, including alternative/complementary medical options, such as chiropractic care and acupuncture, to meet their personal needs. In the United States, interest has grown in methods to reduce pain and improve function through Ayurvedic medicine, which uses plant-based supplements, such as turmeric. Traditional allopathic medicine attempts to provide patients with evidence-based therapeutic regimens for their musculoskeletal conditions. Integrative medicine often is used to prevent and manage the sequelae associated with injuries and illnesses; however, competitive athletes and military personnel use complementary medicine for performance enhancement. Thus, physicians should be aware of the evolving field of integrative medicine, including the reported benefits as well as any potential drawbacks, to facilitate an educated discussion with their patients.

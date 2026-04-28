@@ -1,0 +1,13 @@
+TITLE: Overview of Ayurveda and Ashwagandha: Bioactive Phytochemicals and Potential Applications to Gliomas.
+PMID: 41226232
+DOI: 10.3390/molecules30214272
+JOURNAL: Molecules (Basel, Switzerland)
+YEAR: 2025
+AUTHORS: Herbert B Newton
+KEYWORDS: ashwagandha; ayurveda; cancer; dosha; glioblastoma; glioma; herbs; withaferin-A; withanolides; withanone
+MESH_TERMS: Humans; Medicine, Ayurvedic; Phytochemicals; Glioma; Withanolides; Withania; Antineoplastic Agents, Phytogenic; Plant Extracts; Animals
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/41226232/
+
+ABSTRACT:
+Ayurveda is the traditional medical system of India and has been in use for more than 5000 years. The focus of Ayurveda is to maintain harmony and balance of the three Doshas (Vata, Pitta, Kapha), or life forces, that govern the physiology and health of each individual. Ashwagandha is considered one of the most useful plants in the Ayurvedic system for various illnesses, including cancer. Ethnopharmacological and phytochemical analyses have been elucidating the bioactive compounds in ashwagandha that mediate the anti-cancer effects. The most bioactive compounds appear to be the withanolides, including withaferin-A (WFA), withanone, and other withanolide derivatives. The focus of this review will be to discuss the pre-clinical and translational anti-cancer properties of WFA, withanone, and selected withanolides in terms of their ability to inhibit the growth of systemic forms of cancer and gliomas. The mechanisms of action of how these compounds affect tumor cell growth will also be discussed in detail, and include the induction of apoptosis, the inhibition of signal transduction pathways, the arrest of the cell cycle, and the inhibition of receptor tyrosine kinases. The final part will review how ashwagandha and its bioactive compounds could be applied to glioblastoma and gliomas.

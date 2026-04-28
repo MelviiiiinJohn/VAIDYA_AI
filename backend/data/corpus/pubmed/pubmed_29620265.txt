@@ -1,0 +1,13 @@
+TITLE: Ashwagandha root extract exerts anti‑inflammatory effects in HaCaT cells by inhibiting the MAPK/NF‑κB pathways and by regulating cytokines.
+PMID: 29620265
+DOI: 10.3892/ijmm.2018.3608
+JOURNAL: International journal of molecular medicine
+YEAR: 2018
+AUTHORS: Abudubari Sikandan; Takahisa Shinomiya; Yukitoshi Nagahara
+KEYWORDS: 
+MESH_TERMS: Animals; Anti-Inflammatory Agents; Cell Line; Cytokines; Down-Regulation; Humans; Inflammation; Inflammation Mediators; Keratinocytes; Lipopolysaccharides; MAP Kinase Signaling System; Male; Mice, Inbred C57BL; NF-kappa B; Plant Extracts; Plant Roots; RNA, Messenger; Up-Regulation; Water; Wound Healing
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/29620265/
+
+ABSTRACT:
+A paste composed of the boiled leaves and roots of the Ashwagandha plant is used to cure ulcer and swelling in Ayurvedic medicine. However, the effects of the hot water extract of Ashwagandha roots (ASH‑WEX), which is also used in Ayurveda, on skin have not been fully elucidated. Therefore, the present study investigated the anti‑inflammatory activity of ASH‑WEX on skin, by using the human keratinocyte cell line HaCaT. The results indicated that ASH‑WEX significantly inhibited mRNA expression of inflammatory cytokines, including interleukin (IL)‑8, IL‑6, tumor necrosis factor (TNF‑α), IL‑1β and IL‑12, and promoted the mRNA expression of the anti‑inflammatory cytokine transforming growth factor (TGF)‑β1 in HaCaT cells. In addition, ASH‑WEX inhibited the lipopolysaccharide‑induced phosphorylation of p38 and c‑Jun N‑terminal kinase, as well as the nuclear translocation of nuclear factor (NF)‑κB p65. Downregulation of TNF‑α mRNA and upregulation of TGF‑β1 mRNA were also observed in vivo following ASH‑WEX treatment of mouse skin. In conclusion, the present study demonstrated that the anti‑inflammatory effect of ASH‑WEX may be due to its ability to suppress the NF‑κB and mitogen‑activated protein kinase pathways, and to modulate cytokine expression. These results suggest that ASH‑WEX can potentially protect against skin inflammation.

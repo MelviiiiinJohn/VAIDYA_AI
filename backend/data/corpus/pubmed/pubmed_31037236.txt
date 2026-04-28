@@ -1,0 +1,13 @@
+TITLE: Ayurveda Herbal Medicine-induced Liver Cirrhosis.
+PMID: 31037236
+DOI: 10.7759/cureus.4122
+JOURNAL: Cureus
+YEAR: 2019
+AUTHORS: Cyriac A Philips; Philip Augustine; Rajaguru Paramaguru; Rizwan Ahamed; Guruprasad Padsalgi
+KEYWORDS: ayurveda; cam; cirrhosis; herbal; histopathology; naturopathy; portal hypertension; sinusoidal obstruction; veno-occlusive disease; vod
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/31037236/
+
+ABSTRACT:
+We present the rare case of a young male with sinusoidal obstruction syndrome due to Ayurvedic herbal medicine which he took for management of bilateral leg swelling associated with protein-losing enteropathy due to intestinal lymphangiectasia. The patient developed progressive sinusoidal fibrosis leading to cirrhosis on long term follow-up. In a diagnosis that took three years to conclude, we showcase serial liver biopsies that reveal the rare disease progression. Complementary and alternative medicine use among apparently healthy population is a potentially modifiable risk factor for liver diseases, in the presence of adequate public health education from concerned authorities.

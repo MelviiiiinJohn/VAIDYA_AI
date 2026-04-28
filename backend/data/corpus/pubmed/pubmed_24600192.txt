@@ -1,0 +1,13 @@
+TITLE: Role of Ayurveda in management of oral health.
+PMID: 24600192
+DOI: 10.4103/0973-7847.125518
+JOURNAL: Pharmacognosy reviews
+YEAR: 2014
+AUTHORS: Nilesh Arjun Torwane; Sudhir Hongal; Pankaj Goel; B R Chandrashekar
+KEYWORDS: Ayurveda; dentistry; oral health; orofacial disorders
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/24600192/
+
+ABSTRACT:
+Oral diseases continue to be a major health problem world-wide. Oral health is integral to general well-being and relates to the quality-of-life that extends beyond the functions of the craniofacial complex. The standard Western medicine has had only limited success in the prevention of periodontal disease and in the treatment of a variety of oral diseases. Hence, the search for alternative products continues and natural phytochemicals isolated from plants used in traditional medicine are considered to be good alternatives to synthetic chemicals. The botanicals in the Ayurvedic material medica have been proven to be safe and effective, through several hundred to several thousand years of use. The exploration of botanicals used in traditional medicine may lead to the development of novel preventive or therapeutic strategies for oral health. The present scientific evidence based review is focused on the possible role of Ayurveda in the management of various orofacial disorders.

@@ -1,0 +1,13 @@
+TITLE: Effects of Ayurveda interventions on acute pain and quality of life of a trigeminal neuralgia patient - A case report.
+PMID: 37494834
+DOI: 10.1016/j.jaim.2023.100743
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2023
+AUTHORS: U M G D De Silva; G Mangal; A M H S Attanayake; A Upadhyay; S M Vedpathak
+KEYWORDS: Ayurvedic; Complementary and traditional medicine; Facial pain; Fifth cranial nerve; Panchakarma
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/37494834/
+
+ABSTRACT:
+Classical trigeminal neuralgia (CTN) is a disease characterized by severe pain in the facial area related to the trigeminal nerve. CTN occurs due to neurovascular compression of the Trigeminal nerve presenting with recurrent pain episodes. This case reports the effect of Ayurveda interventions on CTN. Thirty-nine-year-old male patient with pain on the right side of the face for two years presented to the National Institute of Ayurveda, Hospital, Jaipur, Rajasthan, India. The pain was distributed on the right side of the upper lip, cheek, and chin. Paroxysms of pain appeared at the interval of 1-2 h and were lasting of 1-2 min. The case was diagnosed with the help of magnetic resonance imaging (MRI) as right-side classical trigeminal neuralgia due to indentation of the vascular loop of the right superior cerebellar artery. The patient had a treatment history of two years with allopathic medicine, and he sought Ayurveda treatment due to recurrence and excessive pain. The patient was given Ayurvedic interventions (oral medication, Nasya, Kavalagraha, and Gandusha) for three months. The improvement were observed on the visual analogue scale (VAS) for pain, hospital anxiety and depression scale (HADS), and Short Form -36 questionnaire (SF-36) for quality of life. After three months of the treatment, the VAS scale for pain and the HADS scale for anxiety and depression showed marked improvement. Improvement in all the domains of SF-36 was observed, with a total percentage improvement from 10.7% to 83.2%. Observations of this case highlight the usefulness of Ayurveda interventions, i.e., Oral medication, Nasya, Kavalagraha, and Gandusha, in reducing the acute paroxysms of pain in Classical TN and improving the quality of life of CTN patients.

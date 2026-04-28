@@ -1,0 +1,13 @@
+TITLE: Structural investigation of Ayurveda Lauha (Iron) Bhasma.
+PMID: 36822148
+DOI: 10.1016/j.jaim.2023.100690
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2023
+AUTHORS: M K Tiwari; Arjun Singh; Ajay Khooha; U K Goutam
+KEYWORDS: Ayurvedic Bhasma; Nanomaterials; Synchrotron radiation; Trace element analysis; X-ray fluorescence
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/36822148/
+
+ABSTRACT:
+In Ayurveda, 'Lauha' (Iron) Bhasma is primarily used to cure diseases related to iron deficiency in humans. It is produced from purified raw metallic iron using a combination of multi-step traditional preparation processes described in the Ayurveda literature. Here, we present the results of structural investigation performed on the medicinal grade 'Lauha' Bhasma using various X-ray based techniques. Our results indicate that after several rounds of heating and cooling in specific conditions following the Ayurvedic preparation procedure, metallic iron eventually converts to a natural iron-oxide mineral belonging to the magnetite group. Scanning electron microscopy (SEM) and X-ray standing wave assisted fluorescence measurements carried out on powdered Bhasma specimen reveal that the magnetite micro-particles in the Bhasma specimen are usually present in the form of agglomerates of nano-particles. We anticipate that the Ayurvedic Lauha Bhasma has great potential for noninvasive localized target killing of cancer cells, particularly in sensitive parts of the human body such as the brain, spinal cord, and lungs, via necrosis by application of an alternating external magnetic field or photo electron generation through X-rays.

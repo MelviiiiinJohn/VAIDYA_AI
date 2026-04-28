@@ -1,0 +1,13 @@
+TITLE: Traditional Ayurvedic and herbal remedies for Alzheimer's disease: from bench to bedside.
+PMID: 30884983
+DOI: 10.1080/14737175.2019.1596803
+JOURNAL: Expert review of neurotherapeutics
+YEAR: 2019
+AUTHORS: Rohit Sharma; Kamil Kuca; Eugenie Nepovimova; Atul Kabra; M M Rao; P K Prajapati
+KEYWORDS: Alzheimer’s disease; Ayurveda; acetylcholinesterase; amyloid beta; dementia; herbal medicine; neurodegenerative disease; neurofibrillary tangles; traditional medicine
+MESH_TERMS: Alzheimer Disease; Humans; Medicine, Ayurvedic; Phytotherapy
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/30884983/
+
+ABSTRACT:
+Alzheimer's disease (AD) is a progressive, neurodegenerative disorder prevalent worldwide among elderly populations. Owing to limited efficacy, side effects, and poor patient compliance for current rationally designed therapies, options are being searched from alternate therapies such as Indian (Ayurvedic), Chinese, or other traditional systems. Areas covered: Following a comprehensive literature search, the authors provide a review encompassing: (1) pathophysiological changes involved in AD, (2) Ayurvedic holistic approach and herbal medicines to manage dementia and AD, and (3) traditional plants and their phytoconstituents effective in AD with description of possible mechanism of action. Expert opinion: Traditional remedies could be adjunct therapeutic options to allay wide-ranging pathological cascades of AD. Ayurveda offers a holistic approach of treatment along with a list of nootropic herbs and formulations that are the rich sources of antioxidants, anti-amyloidogenic, neuroprotective, adaptogenic, anti-inflammatory, and immunomodulatory compounds that are found to modulate neuroendocrine-immune activities, enhance memory, intellect, rejuvenate brain functions, and improve quality of life. A strong knowledge base of traditional systems coupled with contemporary science may provide new functional leads for age-associated neurodegenerative disorders at preventive, promotive, and curative levels, and evolution of new drug therapies and development processes, though further research is needed.

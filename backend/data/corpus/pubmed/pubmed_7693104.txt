@@ -1,0 +1,13 @@
+TITLE: Arsenic and Ayurveda.
+PMID: 7693104
+DOI: 10.3109/10428199309148558
+JOURNAL: Leukemia & lymphoma
+YEAR: 1993
+AUTHORS: J Treleaven; S Meller; P Farmer; D Birchall; J Goldman; G Piller
+KEYWORDS: 
+MESH_TERMS: Antineoplastic Agents; Arsenicals; Blood Cell Count; Child; History, 19th Century; History, 20th Century; History, Ancient; Humans; India; Keratosis; Leukemia; Medicine, Ayurvedic; Metals; Pigmentation Disorders; Plants, Medicinal; Splenomegaly; Sulfur
+PUBLICATION_TYPES: Historical Article; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/7693104/
+
+ABSTRACT:
+Manufacture of an Ayurvedic arsenic-containing compound is described, which is currently in use in India to control blood counts of patients with haematological malignancies. The efficacy and side effects of this compound are evaluated in the light of the fact that arsenic was recognised to be of use in the control of blood counts from patients with chronic myeloid leukaemia as long as 100 years ago, in the West.

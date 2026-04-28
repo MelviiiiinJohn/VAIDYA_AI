@@ -1,0 +1,13 @@
+TITLE: Quantitative HPLC analysis of withanolides in Withania somnifera.
+PMID: 12628397
+DOI: 10.1016/s0367-326x(02)00325-8
+JOURNAL: Fitoterapia
+YEAR: 2003
+AUTHORS: M Ganzera; M I Choudhary; I A Khan
+KEYWORDS: 
+MESH_TERMS: Chromatography, High Pressure Liquid; Ergosterol; Humans; Phytotherapy; Plant Extracts; Plant Leaves; Plant Roots; Plant Stems; Reproducibility of Results; Withania; Withanolides
+PUBLICATION_TYPES: Evaluation Study; Journal Article; Research Support, U.S. Gov't, Non-P.H.S.
+URL: https://pubmed.ncbi.nlm.nih.gov/12628397/
+
+ABSTRACT:
+One of the most widely used herbs in Ayurvedic medicine is Ashwaghanda, Withania somnifera, a shrub commonly found on the Indian subcontinent. As this plant is increasingly becoming a popular adaptogenic in the western world, analytical methods for its identification and quality control are in demand. Thus, a HPLC method for the determination of withaferin A and withanolide D was developed. The system was successfully used to investigate the presence of the markers in different W. somnifera plant parts as well as to analyze their content in market products.

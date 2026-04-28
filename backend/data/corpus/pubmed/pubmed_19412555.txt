@@ -1,0 +1,13 @@
+TITLE: Ayurveda and Panchakarma: measuring the effects of a holistic health intervention.
+PMID: 19412555
+DOI: 10.1100/tsw.2009.35
+JOURNAL: TheScientificWorldJournal
+YEAR: 2009
+AUTHORS: Lisa Conboy; Ingrid Edshteyn; Hilary Garivaltis
+KEYWORDS: 
+MESH_TERMS: Adult; Female; Health Behavior; Holistic Health; Humans; Life Style; Medicine, Ayurvedic; Middle Aged; Perception; Quality of Life; Social Support
+PUBLICATION_TYPES: Journal Article; Research Support, N.I.H., Extramural
+URL: https://pubmed.ncbi.nlm.nih.gov/19412555/
+
+ABSTRACT:
+Ayurveda, the traditional medical system of India, is understudied in western contexts. Using data gathered from an Ayurvedic treatment program, this study examined the role of psychosocial factors in the process of behavior change and the salutogenic process. This observational study examined associations with participation in the 5-day Ayurvedic cleansing retreat program, Panchakarma. Quality of life, psychosocial, and behavior change measurements were measured longitudinally on 20 female participants. Measurements were taken before the start of the program, immediately after the program, and 3 months postprogram. The program did not significantly improve quality of life. Significant improvements were found in self-efficacy towards using Ayurveda to improve health and reported positive health behaviors. In addition, perceived social support and depression showed significant improvements 3 months postprogram after the subjects had returned to their home context. As a program of behavior change, our preliminary results suggest that the complex intervention Panchakarma may be effective in assisting one's expected and reported adherence to new and healthier behavior patterns.

@@ -1,0 +1,13 @@
+TITLE: Elucidating the nanomaterialistic basis for ayurvedic bhasmas using physicochemical experimentation.
+PMID: 21485806
+DOI: 10.1166/jbn.2011.1204
+JOURNAL: Journal of biomedical nanotechnology
+YEAR: 2011
+AUTHORS: Bhaswati Bhattacharya
+KEYWORDS: 
+MESH_TERMS: Evidence-Based Medicine; Medicine, Ayurvedic; Metal Nanoparticles
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/21485806/
+
+ABSTRACT:
+The validity of herbometallic bhasmas described in Ayurveda is nowhere acknowledged by biomedical science. To unravel the knowledge of bhasmas, an algorithm integrating ayurveda- and science-based experiments needs to connect the basic science of rasa shastra, the study of herbometallic medicines in ayurveda, to clinical data.

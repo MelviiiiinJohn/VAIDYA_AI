@@ -1,0 +1,16 @@
+TITLE: People With Non-Communicable Diseases Using Ayurveda: A UK-Based Qualitative Study.
+PMID: 41254991
+DOI: 10.1111/hex.70494
+JOURNAL: Health expectations : an international journal of public participation in health care and health policy
+YEAR: 2025
+AUTHORS: Patricia Egwumba; Kaushik Chattopadhyay; Laura Nellums; Manpreet Bains
+KEYWORDS: Ayurveda; United Kingdom; disease management; non‐communicable diseases; qualitative research
+MESH_TERMS: Humans; Medicine, Ayurvedic; United Kingdom; Noncommunicable Diseases; Qualitative Research; Female; Male; Middle Aged; Adult; Interviews as Topic; Aged
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/41254991/
+
+ABSTRACT:
+INTRODUCTION: Non-communicable diseases (NCDs) are a leading cause of morbidity and mortality in the United Kingdom, placing significant pressure on the National Health Service (NHS). Despite the growing popularity of Ayurveda for managing NCDs, little is known about its use among people with these conditions in the United Kingdom. This study explored the experiences and perspectives of people with NCDs who use Ayurveda to manage their conditions in the United Kingdom.
+METHODS: Twenty qualitative semi-structured interviews were conducted with UK-based adults with NCDs. Interviews were audio-recorded, transcribed verbatim and analysed using thematic analysis.
+FINDINGS: Three key themes were identified. First, participants chose Ayurveda due to its alignment with personal values like natural, holistic healing and dissatisfaction with Western medicine, particularly side effects and impersonal care. Second, they reported positive experiences with Ayurvedic treatment, including personalised consultations, diverse treatment options and improved health outcomes. Third, participants highlighted challenges in sustaining Ayurvedic care, such as concerns over product safety, difficulty following complex regimens, limited medicine availability and financial barriers-especially since treatments are not covered by the NHS.
+CONCLUSION: People living with NCDs described Ayurveda as a more natural and philosophically congruent healing system, reflecting their cultural and personal perspectives. Despite structural and financial challenges, they considered it a relevant option for managing their conditions. These findings suggest that Ayurveda continues to hold significance as a complementary approach to NCD management in the United Kingdom.

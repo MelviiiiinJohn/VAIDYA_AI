@@ -1,0 +1,13 @@
+TITLE: Antioxidant effect of Phaseolus vulgaris in streptozotocin-induced diabetic rats.
+PMID: 12230234
+DOI: 10.1046/j.1440-6047.2002.00292.x
+JOURNAL: Asia Pacific journal of clinical nutrition
+YEAR: 2002
+AUTHORS: Subramanian Venkateswaran; Leelavinothan Pari
+KEYWORDS: 
+MESH_TERMS: Administration, Oral; Animals; Antioxidants; Blood Glucose; Diabetes Mellitus, Experimental; Glutathione; Glyburide; Hydrogen Peroxide; Hypoglycemic Agents; Kidney; Lipid Peroxidation; Liver; Male; Oxidation-Reduction; Phaseolus; Phytotherapy; Plant Extracts; Random Allocation; Rats; Rats, Wistar; Streptozocin; Thiobarbituric Acid Reactive Substances
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/12230234/
+
+ABSTRACT:
+The antioxidant effect of an aqueous extract of Phaseolus vulgaris pods, an indigenous plant used in Ayurvedic medicine in India, was studied in rats with streptozotocin-induced diabetes. Oral administration of Phaseolus vulgaris pod extract (PPEt; 200 mg/kg body weight) for 45 days resulted in a significant reduction in thiobarbituric acid reactive substances and hydroperoxides. The extract also causes a significant increase in reduced glutathione, superoxide dismutase, catalase, glutathione peroxidase and glutathione-S-transferase in the liver and kidneys of rats with streptozotocin-induced diabetes. These results clearly show the antioxidant property of PPEt. The effect of PPEt at 200 mg/kg body weight was more effective than glibenclamide.

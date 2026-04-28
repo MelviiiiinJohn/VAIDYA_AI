@@ -1,0 +1,15 @@
+TITLE: [Integrative management using Ayurvedic medicine in a patient with advanced malignant mixed Muellerian tumor - a case report].
+PMID: 24603630
+DOI: 10.1159/000358446
+JOURNAL: Forschende Komplementarmedizin (2006)
+YEAR: 2014
+AUTHORS: Ludwig Kronpaß; Stefan Krampol; Petra Brattinger; Elmar Stapelfeldt; Christian Kessler
+KEYWORDS: 
+MESH_TERMS: Aged; Carcinosarcoma; Female; Humans; Integrative Medicine; Medicine, Ayurvedic; Quality of Life; Treatment Outcome; Uterine Neoplasms
+PUBLICATION_TYPES: Case Reports; English Abstract; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/24603630/
+
+ABSTRACT:
+BACKGROUND: Carcinosarcoma of the uterus is a rare malignant tumor with an extremely poor prognosis. Because there are just a few cases described, there is little evidence on possible treatment options. An improvement in the overall unsatisfactory therapeutic situation is required.
+CASE REPORT: The management of an advanced stage uterine carcinosarcoma, at the time of primary diagnosis in FIGO stage 4, in a 67-year-old woman is described, including multiple surgical interventions, radiotherapy, chemotherapy, and the complementary use of elements of Ayurvedic medicine. To this date, the 3-year follow-up revealed no evidence of distant metastasis. A high quality of life could be ensured continuously.
+CONCLUSION: Even with poor prognosis, tumor entities can be controlled by using all the available medical resources, enabling a satisfactory quality of life over a longer period of time. For this reason, the complementary use of the traditional medical system Ayurveda could be helpful.

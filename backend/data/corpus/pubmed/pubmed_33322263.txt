@@ -1,0 +1,13 @@
+TITLE: Ayurveda and Epigenetics.
+PMID: 33322263
+DOI: 10.3390/medicina56120687
+JOURNAL: Medicina (Kaunas, Lithuania)
+YEAR: 2020
+AUTHORS: Hari Sharma; Robert Keith Wallace
+KEYWORDS: Ayurveda; Prakriti; doshas; epigenetics; genotype; phenotype
+MESH_TERMS: Epigenesis, Genetic; Genotype; India; Medicine, Ayurvedic; Phenotype
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/33322263/
+
+ABSTRACT:
+Ayurveda is a comprehensive, natural health care system that originated in the ancient Vedic times of India. Epigenetics refers to the external modification of DNA that turns genes on and off, affecting gene expression. This occurs without changes in the basic structure of the DNA. This gene expression can have transgenerational effects. The major factors that cause epigenetic changes are lifestyle and behavior, diet and digestion, stress, and environmental factors. Ayurveda addresses these factors, thereby affecting the Deha (body) Prakriti (psychophysiological constitution), which corresponds to the phenotype, and indirectly the Janma (birth) Prakriti, which corresponds to the genotype. Thus, it is proposed that epigenetics is an important mechanism of Ayurveda. This correlation and understanding will lead to better communication and understanding with the current medical system, and lead to better integration of both sciences in the management of optimal health. In addition, research on Ayurvedic modalities affecting gene expression will further increase correlation and understanding between the current medical system and Ayurveda.

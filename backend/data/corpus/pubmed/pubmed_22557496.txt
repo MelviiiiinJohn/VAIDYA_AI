@@ -1,0 +1,13 @@
+TITLE: Some pharmacological studies on cardiospermum halicacabum linn.
+PMID: 22557496
+DOI: 
+JOURNAL: Ancient science of life
+YEAR: 1985
+AUTHORS: N R Pillai; N Vijayamma
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22557496/
+
+ABSTRACT:
+Cardiospermum halicacabum used in Ayurveda has been investigated for various pharmacological actions in a number of experimental animal models. On central nervous system the decoction of the plant showed sedative effect. It exhibited significant analgesic and anti-inflammatory activities. The drug also showed vasadepressant activity which is considered to be transcient in nature. In vitro studies also revealed its antispasmodic effect. These findigns are in support of its use in Ayurvedic medicine.

@@ -1,0 +1,13 @@
+TITLE: A prospective clinical study of an Ayurveda regimen in COVID 19 patients.
+PMID: 33100779
+DOI: 10.1016/j.jaim.2020.10.008
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2022
+AUTHORS: Pankaj Wanjarkhedkar; Girish Sarade; Bharat Purandare; Dhananjay Kelkar
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/33100779/
+
+ABSTRACT:
+The ancient Indian system of medicine, Ayurveda has a treatment for symptom complexes of a variety of diseases. One such combination of Ayurvedic medications has potential for use in COVID 19 infection, and hence a prospective study was conducted with this formulation as an add-on, in COVID positive patients in a dedicated COVID hospital. The objective of the study was to evaluate the additional benefit of an Ayurvedic regime in COVID positive patients on the basis of rate of clinical improvement. The Ayurvedic formulation was administered as an add-on to Standard of Care (SoC) in patients with mild to moderate symptoms, in this prospective, open-label, comparative study. Control group received SoC only. Patients receiving Dasamoolkaduthrayam Kashaya and Guluchyadi Kwatham in tablet form in addition to the SoC showed a faster recovery from breathlessness with reduced ageusia. Patients on the treatment group could be discharged earlier than those from the control group. Addition of Dasamoolkaduthrayam Kashaya and Guluchyadi Kwatham to SoC appeared to accelerate recovery of patients hospitalized for COVID 19 infection, in terms of reduction of symptoms and duration of hospital stay.

@@ -1,0 +1,13 @@
+TITLE: Ethics Committees in Ayurvedic PG institutions: Losing opportunities of making an impact.
+PMID: 29807751
+DOI: 10.1016/j.jaim.2017.10.005
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2018
+AUTHORS: Sanjeev Rastogi
+KEYWORDS: Ayurveda research; Clinical research; Ethics committee; Research committee
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/29807751/
+
+ABSTRACT:
+Ethics is a crucial component of medical practice world over and also an indispensable part of medical research. Ethics in medical practice primarily refers to not harming the patients by the proposed interventions; similarly ethics in research refers to assuring optimal care of the participants and causing no harm to them on account of research. Ethics in research has come a long way from its voluntarily application on moral grounds to a mandatory condition regulated by the state of law. Ethics Committees (ECs) have been erected at research institutions to safeguard the interest of patients, to ensure their safety during any such trial and to assure the accountability of the researcher in case of any unforeseen event. Such committees therefore have a noble role to play in the form of promoting ethical practices in research. Ayurvedic clinical research also follows the similar path by erecting ECs at its research institutions. However, in reality, such committees are found much away from the principle of their inception and method of functioning. In the absence of accountability and clear objectivity, such ECs at Ayurvedic research institutions are not serving any purpose. This article critically examines the positioning of ECs at Ayurveda research institutions and suggests pragmatic mechanisms to ensure their role in improving the quality of research in Ayurveda.

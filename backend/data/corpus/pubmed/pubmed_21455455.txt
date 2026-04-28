@@ -1,0 +1,13 @@
+TITLE: A protocol for systematic reviews of Ayurveda treatments.
+PMID: 21455455
+DOI: 10.4103/0974-7788.76791
+JOURNAL: International journal of Ayurveda research
+YEAR: 2010
+AUTHORS: Saravu R Narahari; Madhur Guruprasad Aggithaya; Kumbla R Suraj
+KEYWORDS: Ayurveda; clinical trials; quality assessment; systematic reviews; vitiligo
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/21455455/
+
+ABSTRACT:
+This protocol is intended primarily for Ayurveda doctors who wish to take up systematic reviews along with an expert who has experience in doing such reviews. We have structured this protocol by incorporating the principles of patient treatment in Ayurveda, within the Cochrane framework, using Vitiligo as a model. The treatment section provides a comprehensive list of classical medicines used in the treatment of the disease. This will help in increasing the search terms. Such a list also helps to determine the needs of individualized treatment principles used in the trial and to assess the confounding factors. The search strategy includes an extensive listing of eastern data bases and hand searching. In Ayurveda, the titles of articles are not in the Population, Intervention, Control, and Outcome (PICO) pattern and sometimes the title and methodology do not tally. Therefore, a search of all types of studies is necessary to pool all the relevant publications. A data extraction form is proposed for use in assessing the quality of Ayurvedic studies. The form provides a template for performing evidence reviews of Ayurvedic interventions.

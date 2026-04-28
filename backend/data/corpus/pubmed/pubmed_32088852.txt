@@ -1,0 +1,13 @@
+TITLE: Multi-Functional Carbon Dots from an Ayurvedic Medicinal Plant for Cancer Cell Bioimaging Applications.
+PMID: 32088852
+DOI: 10.1007/s10895-020-02515-0
+JOURNAL: Journal of fluorescence
+YEAR: 2020
+AUTHORS: Gaurav Gopal Naik; Md Bayazeed Alam; Vivek Pandey; Debadatta Mohapatra; Pawan K Dubey; Avanish S Parmar; Alakh N Sahu
+KEYWORDS: Andrographis paniculata; Ayurveda; Carbon dots; Cell imaging; Multi-functional
+MESH_TERMS: Andrographis; Anti-Bacterial Agents; Biphenyl Compounds; Carbon; Cell Survival; Drug Resistance, Multiple, Bacterial; Fluorescent Dyes; Free Radical Scavengers; Humans; Klebsiella pneumoniae; MCF-7 Cells; Medicine, Ayurvedic; Microbial Sensitivity Tests; Nanotechnology; Optical Imaging; Particle Size; Picrates; Plant Leaves; Quantum Dots; Spectrometry, Fluorescence; Staphylococcus aureus; Surface Properties
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/32088852/
+
+ABSTRACT:
+The combination of an Ayurvedic wisdom and nanotechnology may help us to resolve the complex healthcare challenges. A facile and economical one-pot hydrothermal synthesis method has been adopted for preparing a blue fluorescent carbon dots (CDs) with a quantum yield of 15.10% from an Ayurvedic medicinal plant Andrographis paniculata (AP). The Andrographis paniculata derived CDs (AAPCDs) were then characterized using different techniques. Through High Performance Thin Layer Chromatography (HPTLC) profiling of the AP extract and the CDs, it was found that some of the phytoconstituents are retained as such while others may have been converted into their derivatives during the process of formation of CDs. The CDs are designed to possess cellular imaging of human breast carcinoma cells (MCF-7), apart from free radicals sensing and scavenging capabilities. AAPCDs showed minimal cytotoxicity in Multi Drug Resistant clinically isolated strains of gram positive and gram negative bacteria which may be employed for microbiology oriented experiments. These results suggest potential of multi-functional AAPCDs as nano-probes for various pharmaceutical, biomedical and bioengineering applications.

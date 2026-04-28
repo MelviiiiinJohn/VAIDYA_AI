@@ -1,0 +1,13 @@
+TITLE: Pharmacovigilance: Boon for the safety and efficacy of Ayuvedic formulations.
+PMID: 21731371
+DOI: 10.4103/0975-9476.74427
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2010
+AUTHORS: Anand Chaudhary; Neetu Singh; Neeraj Kumar
+KEYWORDS: Adverse drug reaction; Awareness; Ayurvedic medicine; Pharmacovigilance; Safety
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/21731371/
+
+ABSTRACT:
+Pharmacovigilance is a corrective process originating in pharmaco-epidemiology. The 1997 Erice Declaration, presented at the World Health Organisation, became the basis on which the concept was implemented internationally for conventional systems of medicine. The increasing international acceptance of Ayurveda, led regulators to implement a similar program for Ayurveda, particularly as some medical professionals, scientists and members of the public reported adverse reactions after taking Ayurvedic formulations. The World Health Organisation therefore persuaded the Department of AYUSH, Ministry of Health and Family Welfare, Government of India, to implement a pharmacovigilance program for Ayurveda, as a means to ensuring the safety and efficacy of Ayurvedic medicines. After a year of due diligence, the pharmacovigilance program was launched nationally on 29 September 2008. Since that time, Ayurveda, Siddha and Unani medicines have been monitored according to the provisions of a protocol prepared by the National Pharmacovigilance Resource Centre, IPGTRA, Jamnagar, and approved by Department of AYUSH. The program was reviewed, first, on 21st January 2009 by the National Pharmaco-vigilance Consultative Committee for ASU drugs (NPCC-ASU), and again, on 15 Feburary, 2010, when an evaluation meeting effectively rubber stamped the program. Among the outcomes of these meetings were several suggestions of measures to improve the program's efficiency. Recent developments include the constitution of pharmacovigilance centers at all Ayurveda Teaching institutes and research centers.

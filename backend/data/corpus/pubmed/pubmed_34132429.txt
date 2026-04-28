@@ -1,0 +1,13 @@
+TITLE: Promising traditional Indian medicinal plants for the management of novel Coronavirus disease: A systematic review.
+PMID: 34132429
+DOI: 10.1002/ptr.7150
+JOURNAL: Phytotherapy research : PTR
+YEAR: 2021
+AUTHORS: Rahul Soloman Singh; Ashutosh Singh; Harpinder Kaur; Gitika Batra; Phulen Sarma; Hardeep Kaur; Anusuya Bhattacharyya; Amit Raj Sharma; Subodh Kumar; Sujata Upadhyay; Vinod Tiwari; Pramod Avti; Ajay Prakash; Bikash Medhi
+KEYWORDS: Ayurvedic medicine; COVID-19; SARS virus; Unani medicine; homeopathy; medicinal plants; respiratory syncytial virus infections
+MESH_TERMS: Humans; India; Medicine, Ayurvedic; Plant Preparations; Plants, Medicinal; Randomized Controlled Trials as Topic; COVID-19 Drug Treatment
+PUBLICATION_TYPES: Journal Article; Systematic Review
+URL: https://pubmed.ncbi.nlm.nih.gov/34132429/
+
+ABSTRACT:
+Traditional Indian medical practices (Ayurveda, Siddha, Unani, and homeopathy) are a vast reservoir of knowledge about medicinal plants. The promising pharmacological properties of these plants have paved the way for developing therapy against novel Coronavirus (CoV) infection. The current review will summarize published works of literature on the effects of traditional Indian medicinal plants against acute respiratory infection (COVID-19, SARS, Influenza, and Respiratory syncytial virus infection) and registered clinical trials of traditional Indian herbal medicines in COVID-19. The current study aims to comprehensively evaluate the data of traditional Indian medicinal plants to warrant their use in COVID-19 management. PubMed, Embase, and Cochrane databases were searched along with different clinical trial databases. A total of 22 relevant traditional Indian medicinal plants (35 relevant studies) were included in the current study having potential antiviral properties against virus-induced respiratory illness along with promising immunomodulatory and thrombolytic properties. Further, 36 randomized and nonrandomized registered clinical trials were also included that were aimed at evaluating the efficacy of herbal plants or their formulations in COVID-19 management. The antiviral, immunomodulatory, and thrombolytic activities of the traditional Indian medicinal plants laid down a strong rationale for their use in developing therapies against SARS-CoV-2 infection. The study identified some important potential traditional Indian medicinal herbs such as Ocimum tenuiflorum, Tinospora cordifolia, Achyranthes bidentata, Cinnamomum cassia, Cydonia oblonga, Embelin ribes, Justicia adhatoda, Momordica charantia, Withania somnifera, Zingiber officinale, Camphor, and Kabusura kudineer, which could be used in therapeutic strategies against SARS-CoV-2 infection.

@@ -1,0 +1,13 @@
+TITLE: Pistia stratiotes (Jalkumbhi).
+PMID: 22228955
+DOI: 10.4103/0973-7847.70909
+JOURNAL: Pharmacognosy reviews
+YEAR: 2010
+AUTHORS: P Tripathi; R Kumar; A K Sharma; A Mishra; R Gupta
+KEYWORDS: Pharmacological activities; phytochemistry; pistia stratiotes
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22228955/
+
+ABSTRACT:
+Pistia stratiotes (Family: Araceae) is commonly used in Ayurvedic medicine. This review article is a compilation of all the updated information on its phytochemical and pharmacological activities, which were performed by different methods. Studies indicate that P. stratiotes possesses diuretic, antidiabetic, antidermatophytic, antifungal, and antimicrobial properties. These results are very encouraging and indicate that this plant should be studied more extensively to confirm the reproducibility of these results and also to reveal other potential therapeutic effects, along with some "leads" with possible isolation of active biomoieties and their mechanism of action.

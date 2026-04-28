@@ -1,0 +1,13 @@
+TITLE: A systematic review and meta-analysis focusing on the use of ayurvedic medicine in cerebral palsy.
+PMID: 39357472
+DOI: 10.1016/j.jaim.2024.101035
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2024
+AUTHORS: A M O Rocha; C A Len; F H Santos; S B O Iglesias; J R Bissoto
+KEYWORDS: Ayurvedic medicine; Cerebral palsy; Complementary therapies; Palliative care; Pediatrics
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/39357472/
+
+ABSTRACT:
+Integrative practices have been incorporated into palliative care to provide holistic and multidimensional care for patients. This study aims to identify the scope of integrative practices, specifically whole medical systems, and demonstrate its safety and efficacy, specially in children with cerebral palsy. Key databases, including Embase, Cochrane, Medline/PubMed, Scopus, Google Scholar, Lilacs and Scielo were searched using specific terms. Only randomized and non-randomized clinical trials were included for meta-analysis purposes. Case-control, cohort, cross-sectional or retrospective observational studies were also included for the systematic review. Participants included children aged 0-18 years receiving palliative care for cerebral palsy and undergoing Ayurvedic Medicine practices. Descriptive analysis was conducted, including data such as year; author; design; sample size; intervention and comparison; outcomes and conclusion. Two interventional studies compared Ayurvedic practices with each other or with physiotherapy in children with cerebral palsy. The meta-analysis demonstrated an improvement in spasticity for children using Ayurvedic medicine. However, there were limitations in terms of heterogeneity in interventions, control groups, and assessed outcomes. Integrative practices, including Ayurvedic medicine have the potential to improve quality of life, manage disease symptoms and provide emotional support. However, more robust evidence is needed to support their widespread use. The use of Ayurvedic medicine showed evidence of improvement in spasticity for children with cerebral palsy. REGISTRATION NUMBER: Prospero CRD 42020198399.

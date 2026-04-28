@@ -1,0 +1,13 @@
+TITLE: Planning action for strengthening the ecosystem for Ayurvedic research.
+PMID: 30578162
+DOI: 10.1016/j.jaim.2018.11.002
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2018
+AUTHORS: V M Katoch
+KEYWORDS: Ayurvedic research; Ecosystem; Planning and implementation
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/30578162/
+
+ABSTRACT:
+The establishment of AYUSH independent ministry has a commitment towards strengthening the AYUSH ecosystem. Health problems involving chronic diseases, non communicable diseases etc, there is a scope for complementary as well as preferential choice of any system including Ayurveda. There are a large number of clinical setups in national/state Ayurveda institutions, but the quality publication outcome is low. In the present article, being a scientist and science manager, I have just summarized my opinion to strengthen and growth of Ayurveda. Development of special validation methods for Ayurveda research based on Ayurveda principle is an hour of need. Randomized controlled trials on the use of new innovations are needed in Ayurveda. To strengthen Ayurveda, interdisciplinary approach may prove beneficial. Value addition based synergy and partnerships with ICMR/DBT/DST/ICAR would be beneficial for the growth of Ayurveda.

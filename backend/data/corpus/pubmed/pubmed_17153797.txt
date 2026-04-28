@@ -1,0 +1,13 @@
+TITLE: Moalejat-e-hindi: a compilation of ăyurvĕdic formulations tested by Nizam--III of Hyderabad.
+PMID: 17153797
+DOI: 
+JOURNAL: Bulletin of the Indian Institute of History of Medicine (Hyderabad)
+YEAR: 2003
+AUTHORS: S A Husain; P V V Prasad; A Narayana
+KEYWORDS: 
+MESH_TERMS: Drug Compounding; History, Ancient; India; Manuscripts, Medical as Topic; Materia Medica; Medicine, Ayurvedic
+PUBLICATION_TYPES: Historical Article; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/17153797/
+
+ABSTRACT:
+This Indian Institute of History of Medicine possesses more than 100 medical manuscripts (paper) in Arabic, Persian and Urdu languages. One of the rare manuscripts is known as "Moalejat-e-Hindi", its specialty is that it is on ăyurvĕda in Persian. It contains shlokas in transliterated form. It contains three sections. It has been compiled by the order of Nizam-III of Hyderabad.

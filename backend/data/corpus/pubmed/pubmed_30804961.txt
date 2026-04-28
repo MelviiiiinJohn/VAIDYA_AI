@@ -1,0 +1,13 @@
+TITLE: DNA Metabarcoding Authentication of Ayurvedic Herbal Products on the European Market Raises Concerns of Quality and Fidelity.
+PMID: 30804961
+DOI: 10.3389/fpls.2019.00068
+JOURNAL: Frontiers in plant science
+YEAR: 2019
+AUTHORS: Gopalakrishnan Saroja Seethapathy; Ancuta-Cristina Raclariu-Manolica; Jarl Andreas Anmarkrud; Helle Wangensteen; Hugo J de Boer
+KEYWORDS: Ayurvedic herbal products; DNA barcoding; botanical authentication; herbal medicines; pharmacovigilance; quality control
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/30804961/
+
+ABSTRACT:
+Ayurveda is one of the oldest systems of medicine in the world, but the growing commercial interest in Ayurveda based products has increased the incentive for adulteration and substitution within this herbal market. Fraudulent practices such as the use of undeclared fillers and use of other species of inferior quality is driven both by the increased as well as insufficient supply capacity of especially wild plant species. Developing novel strategies to exhaustively assess and monitor both the quality of raw materials and final marketed herbal products is a challenge in herbal pharmacovigilance. Seventy-nine Ayurvedic herbal products sold as tablets, capsules, powders, and extracts were randomly purchased via e-commerce and pharmacies across Europe, and DNA metabarcoding was used to assess the ability of this method to authenticate these products. Our analysis reveals that only two out of 12 single ingredient products contained only one species as labeled, eight out of 27 multiple ingredient products contained none of the species listed on the label, and the remaining 19 products contained 1 to 5 of the species listed on the label along with many other species not specified on the label. The fidelity for single ingredient products was 67%, the overall ingredient fidelity for multi ingredient products was 21%, and for all products 24%. The low level of fidelity raises concerns about the reliability of the products, and detection of threatened species raises further concerns about illegal plant trade. The study highlights the necessity for quality control of the marketed herbal products and shows that DNA metabarcoding is an effective analytical approach to authenticate complex multi ingredient herbal products. However, effort needs to be done to standardize the protocols for DNA metabarcoding before this approach can be implemented as routine analytical approaches for plant identification, and approved for use in regulated procedures.

@@ -1,0 +1,15 @@
+TITLE: Chronic arsenic poisoning following ayurvedic medication.
+PMID: 24696169
+DOI: 10.1007/s13181-014-0389-0
+JOURNAL: Journal of medical toxicology : official journal of the American College of Medical Toxicology
+YEAR: 2014
+AUTHORS: Benzeeta Pinto; Palvi Goyal; S J S Flora; K D Gill; Surjit Singh
+KEYWORDS: 
+MESH_TERMS: Adult; Arsenic Poisoning; Chronic Disease; Female; Humans; Male; Medicine, Ayurvedic; Penicillamine
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/24696169/
+
+ABSTRACT:
+BACKGROUND: Ayurveda, Indian traditional system of medicine, is practiced commonly in South East Asia and in many parts of the world. Many ayurvedic drugs contain heavy metals and may lead to metal toxicity. Of these, chronic lead poisoning is the most common. Chronic arsenic poisoning following the use of ayurvedic medication, though reported, is rare.
+CASE REPORTS: We describe three patients who presented with features of chronic arsenic poisoning following prolonged ayurvedic medication use. The diagnosis of chronic arsenic poisoning was confirmed by high arsenic levels in the blood, urine, hair, and nails in all the three patients and in ayurvedic drug in two patients. The ayurvedic medication was discontinued and treatment with D-penicillamine started. At 6 months after treatment, blood arsenic levels returned to normal with clinical recovery in all of them.
+CONCLUSION: Arsenic poisoning following ayurvedic medication is much less common than lead poisoning, though mineral ayurvedic medicines may lead to it. We used D-penicillamine as chelator and all of them recovered. Whether withdrawal of medication alone or D-penicillamine also played a role in recovery is unclear and needs to be assessed.

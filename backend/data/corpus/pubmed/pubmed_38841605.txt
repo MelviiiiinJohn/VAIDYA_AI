@@ -1,0 +1,13 @@
+TITLE: Ayurvedic Medicine: A Traditional Medical System and Its Heavy Metal Poisoning.
+PMID: 38841605
+DOI: 10.4068/cmj.2024.60.2.97
+JOURNAL: Chonnam medical journal
+YEAR: 2024
+AUTHORS: Mohammad Mamun Sikder
+KEYWORDS: Ayurvedic Medicine; Heavy Metals; Herbal Medicine; Mercury
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/38841605/
+
+ABSTRACT:
+Ayurveda is one of the oldest and most widely practiced traditional medical systems in the world. The ancient knowledge in this traditional medical system has yet to be fully explored. The interaction of rich knowledge from various traditional systems of medicine can open new pathways in the herbal drug discovery process. Apart from other hurdles in discovering plant-based medicines, the lack of knowledge of the differences and similarities between the theoretical doctrines of these systems is the greatest impediment to their convergence. Rasashastra is an Ayurvedic medicine section that deals with formulations that include minerals/metals, particularly Parad (mercury). According to the Ayurvedic Formulary of India, the most widely used heavy metals are mercury, arsenic, and lead. However, contemporary scientists are concerned about the use of heavy metals in Ayurvedic preparation. In this review article, we will discuss Ayurvedic medicine and the toxic effects of heavy metals.

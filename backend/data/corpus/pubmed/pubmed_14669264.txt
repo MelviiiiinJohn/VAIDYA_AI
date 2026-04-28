@@ -1,0 +1,13 @@
+TITLE: Supplementation of fenugreek leaves to diabetic rats. Effect on carbohydrate metabolic enzymes in diabetic liver and kidney.
+PMID: 14669264
+DOI: 10.1002/ptr.1357
+JOURNAL: Phytotherapy research : PTR
+YEAR: 2003
+AUTHORS: B Anitha Devi; N Kamalakkannan; P Stanely Mainzen Prince
+KEYWORDS: 
+MESH_TERMS: Animals; Blood Glucose; Diabetes Mellitus, Experimental; Dietary Supplements; Female; Glycated Hemoglobin; Glycogen; Hypoglycemic Agents; Insulin; Liver; Phytotherapy; Plant Leaves; Rats; Rats, Wistar; Streptozocin; Trigonella
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/14669264/
+
+ABSTRACT:
+The present study was designed to evaluate the effect of supplementation of fenugreek leaves, an indigenous plant widely used in Indian Ayurvedic medicine for the treatment of diabetes mellitus, in streptozotocin induced diabetic rats. Supplementation of the diet with fenugreek leaves showed a significant effect on hyperglycaemia, hypoinsulinaemia and glycosylated haemoglobin in streptozotocin diabetic rats. Fenugreek leaves improved the body weight and liver glycogen. Fenugreek leaves also showed a significant effect on key carbohydrate metabolic enzymes in diabetic rats. The effect of fenugreek leaves was found to be similar to that of glibenclamide. Thus, fenugreek leaves exhibited antidiabetic action in streptozotocin-induced diabetic rats. Insulin restored all the parameters to near normal levels in diabetic rats.

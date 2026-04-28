@@ -1,0 +1,13 @@
+TITLE: Patient Assessment and Chronic Pain Self-Management in Ethnomedicine: Seasonal and Ecosystemic Embodiment in Ayurvedic Patient-Centered Care.
+PMID: 32326150
+DOI: 10.3390/ijerph17082842
+JOURNAL: International journal of environmental research and public health
+YEAR: 2020
+AUTHORS: Vinita Agarwal
+KEYWORDS: Ayurveda; Ayurvedic physician; chronic pain; ecosystems; environment; ethnomedicine; geographical regions; mind-body; patient-centered care; self-management
+MESH_TERMS: Chronic Pain; Humans; India; Medicine, Ayurvedic; Pain Management; Patient-Centered Care; Seasons; Self-Management
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/32326150/
+
+ABSTRACT:
+Background: Ayurveda's preventive focus complements its strength with the interventionist approach of the biomedical in chronic pain self-management. Patient-centered care (PCC) using ethnomedicine promises greater patient self-management; however, few studies have examined environmental relationships and PCC in self-management of chronic pain through Ayurveda. Objective: To examine how Ayurveda's philosophical focus on whole system frameworks describes the integration of the individual and the ecological in tailoring an integrative patient-centered diagnostic and prognostic approach to chronic pain management. Methods: This qualitative case study conducted in-depth semi-structured interviews of Ayurvedic physicians from India (N = 10) and a qualitative inductive content analytic approach. Findings: The diagnostic and interpretational framework of the doshas supports the integration of the individual and the ecological through (a) the circadian and seasonal cycles relating mind-body awareness with diet, lifestyle (e.g., yoga), and breath (e.g., pranayama), and (b) biogeographical and ecosystemic regions relating the biogeographical and the ecological (e.g., desh) with the regulatory principle of pain and its physiological and anatomical perception (vata) in an approach that goes beyond treating pain etiology to a whole person PCC approach. Conclusions: The study highlights how circadian and seasonal cycles and evolutionary spatial-temporal factors of biogeographical and ecological regions are employed in patient assessment and self-management to support patient involvement. Recommendations for PCC in integrative chronic pain management include supporting patient ownership of their care through the dosha framework that relates the individual and the ecological in the patient's own life-context and supports co-creation of a collaborative plan of care using an ethnomedical framework.

@@ -1,0 +1,18 @@
+TITLE: Integrating modern dermatology and Ayurveda in the treatment of vitiligo and lymphedema in India.
+PMID: 21342165
+DOI: 10.1111/j.1365-4632.2010.04744.x
+JOURNAL: International journal of dermatology
+YEAR: 2011
+AUTHORS: Saravu R Narahari; Terence J Ryan; Kuthaje S Bose; Kodimoole S Prasanna; Guruprasad M Aggithaya
+KEYWORDS: 
+MESH_TERMS: Delivery of Health Care, Integrated; Dermatology; Evidence-Based Medicine; Humans; India; Lymphedema; Medicine, Ayurvedic; Outcome Assessment, Health Care; Patient-Centered Care; Program Development; Program Evaluation; Vitiligo; Yoga
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/21342165/
+
+ABSTRACT:
+BACKGROUND: Globally, governments have recognized the growing popularity of Complementary and Alternative Medicines and the possibility of their combined use with biomedicine. Decisions within the Government of India have led to a conducive environment for conducting clinical studies, to achieve integration of more than one system of medicine, so that their combined benefits can be brought to bear on chronic, difficult-to-treat conditions.
+AIM: To develop integrative dermatology treatment protocols for patients with long-standing skin diseases who have received treatment from many centers.
+MATERIALS AND METHODS: A team of doctors from modern dermatology, Ayurveda, yoga therapy, and homeopathy studied recruited patients to develop mutual orientation on each therapeutic system and a working knowledge of approach to their clinical diagnosis. Six-hundred thirty-eight patients affected by lower limb lymphedema requiring skin care as a major part of treatment were treated integrating modern dermatology and Ayurveda. Three-hundred eighty-one vitiligo patients were examined and treated to understand the clinical presentations and treatment options in Ayurveda.
+RESULTS: A two-step cluster analysis performed by SPSS Version 16 showed average volume reductions of 13.3% and 23% on day 14, 19.7% and 31.1% on day 45, and 23.4% and 39.7% on day 90 of treatment in small and large lymphedematous limbs. Inflammatory episodes before the onset on this treatment was reported by 79.5% of our lymphedema patients, and 9.4% reported this at the end of three months after our treatment. Among vitiligo patients, we found that 39.6% of patients had kapha, 39.8% pitta, 10.8% had vatha and 0.52% has tridoshaja presentation. There are over 100 treatment options available in Ayurveda to treat vitiligo.
+DISCUSSION: Each system of medicine recognizes the same disease albeit with minor difference in description. Skin care procedures like washing and emollients restore the barrier function and skin health. We have converged Ayurvedic skin care with that of dermatology with an aim of achieving patient management that is better than that achievable by a single system alone. Overload of the lymphatic system due to loss of epidermal barrier function and consequent inflammation from bacteria and soil irritants is responsive to selected Ayurvedic herbal preparations.
+CONCLUSION: It is evident that integration at the therapeutic level is possible, although the pathological basis is interpreted differently. Irrespective of background understanding of the given disease, a mutually oriented multisystem therapeutic team was able to effectively use medicines from more than one system of medicine and to develop guidelines for their prescription and a patient care algorithm.

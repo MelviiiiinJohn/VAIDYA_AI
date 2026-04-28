@@ -1,0 +1,13 @@
+TITLE: Voltammetric determination of trace levels of Hg in ayurvedic medicine and in cobalt-containing samples using a carbon paste electrode.
+PMID: 21157103
+DOI: 10.2116/analsci.26.1309
+JOURNAL: Analytical sciences : the international journal of the Japan Society for Analytical Chemistry
+YEAR: 2010
+AUTHORS: S Sahoo; A K Satpati; A V R Reddy
+KEYWORDS: 
+MESH_TERMS: Carbon; Cobalt; Drug Contamination; Electrochemical Techniques; Electrodes; Hydrogen-Ion Concentration; Limit of Detection; Medicine, Ayurvedic; Mercury; Potentiometry
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/21157103/
+
+ABSTRACT:
+An analytical method has been described for the determination of mercury using a carbon paste electrode. Conditions for the preparation of the carbon paste electrode were optimized for low background current in order to use it for the determination of ultra trace levels of mercury. The carbon paste electrode was found to be a good electrode material for the determination of mercury. The optimized pH for the determination was in the range of 2.5 to 3.5. The three sigma detection limit of mercury was obtained as 0.095 µg L(-1). Method has been modified for determination of mercury in cobalt sulfate samples.

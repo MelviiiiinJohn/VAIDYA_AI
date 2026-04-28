@@ -1,0 +1,16 @@
+TITLE: Lead poisoning from Ayurvedic treatment: a further case.
+PMID: 33881010
+DOI: 10.23749/mdl.v112i2.10576
+JOURNAL: La Medicina del lavoro
+YEAR: 2021
+AUTHORS: Catalina Ciocan; Ihab Mansour; Alessandro Beneduce; Riccardo Corgiat Loia; Nicolò Milanesio; Michael Declementi; Alessandro Godono; Giacomo Garzaro; Enrico Pira
+KEYWORDS: 
+MESH_TERMS: Adult; Humans; Lead; Lead Poisoning; Medicine, Ayurvedic; Mercury; Plant Preparations
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/33881010/
+
+ABSTRACT:
+PURPOSE: We report a case of a 30 years old Indian sailor with microcytic anemia (Hb 9.9), persistent abdominal pain, emesis, dark stool, hyperchromic urine, latent jaundice and asthenia. Lead intoxication was confirmed (blood lead value of 102 μg/dL). The patient assumed Ayurvedic medicines in the previous months. Ayurveda is an ancient form of Indian traditional popular medicine aiming to re-establish health and body function through herbal preparations, heavy metals are often added. Our purpose was to treat the patient and to establish the source of poisoning.
+METHODS: After testing blood and urine lead concentration of other 3 crew members and analyzing over than 150 products used on the ship professional exposure was excluded. We analyzed the two Ayurvedic drugs assumed by the patient with an Inductively Coupled Plasma Mass Spectrometry. The patient underwent three chelation cycles with Calcium Disodium Ethylenediaminetetraacetic acid (EDTA) while monitoring blood and urinary lead levels.
+RESULTS: The final blood lead level at discharge, after three chelation cycles, was 36.27 μg/dL. One of the two drugs contained extremely high concentrations of lead and mercury. The three different mixtures of this preparation showed lead concentrations of 12,638.54 mg/kg (Sample 2A), 23,043.02 mg/kg (Sample 2B), 21,352.97 mg/kg (Sample 2C); these levels are much higher than the highest values reported in literature for the indian soil (32 mg/kg).
+CONCLUSIONS: This case and similar cases raise the safety alert on complementary and alternative medicines; Ayurvedic medicine users should be carefully informed about potential risks and signs of poisoning.

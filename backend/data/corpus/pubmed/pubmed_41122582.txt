@@ -1,0 +1,13 @@
+TITLE: Elevating Research Transparency in Ayurveda: Editorial Insights on the Consolidated Standards of Reporting Trials (CONSORT) 2025.
+PMID: 41122582
+DOI: 10.7759/cureus.92742
+JOURNAL: Cureus
+YEAR: 2025
+AUTHORS: Satyajit P Kulkarni; Pallavi S Kulkarni; Sachin S Chandaliya; Sainath B Sitawar; Naresh Nimbalkar
+KEYWORDS: arrive; ayurveda; clinical trial reporting; consort guidelines; research transparency; spirit guidelines
+MESH_TERMS: 
+PUBLICATION_TYPES: Editorial
+URL: https://pubmed.ncbi.nlm.nih.gov/41122582/
+
+ABSTRACT:
+The release of the novel Consolidated Standards of Reporting Trials (CONSORT) 2025 and Animals in Research: Reporting In Vivo Experiments (ARRIVE) guidelines signifies a transformative shift in the landscape of clinical trial reporting. For the fields of Ayurvedic and herbal medicine, these revisions present a structured framework poised to enhance transparency, reproducibility, and global credibility in research. This editorial aims to delineate the key updates introduced within the revised CONSORT and ARRIVE frameworks and discuss their critical implications for the conduct and reporting of Ayurvedic research. The editorial underscores the imperative of seamless protocol integration, reinforced ethical clarity, and widespread academic adoption of these updated guidelines within the Ayurvedic research community.

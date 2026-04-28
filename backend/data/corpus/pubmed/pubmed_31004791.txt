@@ -1,0 +1,13 @@
+TITLE: Effect of Withania somnifer on CD38 expression on CD8+ T lymphocytes among patients of HIV infection.
+PMID: 31004791
+DOI: 10.1016/j.clim.2019.04.003
+JOURNAL: Clinical immunology (Orlando, Fla.)
+YEAR: 2019
+AUTHORS: Shesh Prakash Maurya; Bimal Kumar Das; Ravinder Singh; Sonu Tyagi
+KEYWORDS: AIDS; Cellular immunity; HIV; T cells; Traditional medicine; Withania somnifer
+MESH_TERMS: ADP-ribosyl Cyclase 1; CD8-Positive T-Lymphocytes; Cells, Cultured; Down-Regulation; HIV Envelope Protein gp120; HIV Infections; HIV-1; Humans; Immunization; Immunologic Factors; Medicine, Ayurvedic; Plant Extracts; Plant Roots; Th1 Cells; Withania
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/31004791/
+
+ABSTRACT:
+CD38 on CD8 + T cells is considered a reliable marker of HIV disease progression. Withania somnifer, a traditional ayurvedic medicine, has Th1 immunomodulatory properties. PBMCs from 38 HIV patients were exposed to Withania somnifer root extract at standardized concentration. An overall decline in the percentage of CD38 expressing CD8 + T lymphocytes was observed, though the statistical significance was varied with different categories of HIV patients. Withania somnifer could have promising impact on HIV disease and therefore warrants a further study on larger parameters.

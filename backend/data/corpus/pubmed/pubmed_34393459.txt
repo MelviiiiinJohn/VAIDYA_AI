@@ -1,0 +1,13 @@
+TITLE: Ayurvedic management of persistent hypoxia in a diabetic and hypertensive COVID-19 patient in the post-hospitalization period-A case report.
+PMID: 34393459
+DOI: 10.1016/j.jaim.2021.08.002
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2022
+AUTHORS: Jyoti Joshi; Sushma Naranappa Salethoor; Shyamasundaran Kulangara; Prajeesh Nath Edamala Narayanan; Rammanohar Puthiyedath
+KEYWORDS: Ayurveda; COVID 19; Case report; Hypoxia; Integrative medicine; SARS-CoV-2
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/34393459/
+
+ABSTRACT:
+COVID-19 patients may require supplemental oxygen therapy at home after recovery from COVID-19. We report benefits of add on Ayurvedic intervention in a 75-year-old gentleman who was oxygen dependent post hospitalisation. He was earlier treated for COVID-19 related bilateral pneumonitis, Acute Respiratory Distress Syndrome and Acute Renal Failure. Patient reported breathing difficulty, generalized weakness, reduced appetite and severe constipation. The Pulse Oximetry readings with oxygen support fluctuated between 80 and 85 %, Blood Pressure was 150/100 mm Hg, LDH raised at 463 IU/L and HbA1c at 8.7%. The patient was administered micro-doses of Rasasindura sublingually every 10 min for one day followed by administration of Indukānta Ghṛita and Suvarṇamālinīvasanta Rasa. The oxygen saturation improved to 95 % in 12 hrs of initiating treatment, oxygen support was weaned off on the third day of starting the Ayurvedic treatment, three weeks earlier than prescribed at the time of discharge. The patient is ambulant and maintaining oxygen saturation between 95 and 98 %. This case report highlights the potential of Ayurvedic intervention to manage patients with persistent hypoxia in post hospitalization phase. Well-designed studies are warranted to confirm the benefits of integrating such interventions with standard of care in COVID-19.

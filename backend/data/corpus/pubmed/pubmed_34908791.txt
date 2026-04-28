@@ -1,0 +1,17 @@
+TITLE: Patterns of concomitant use of Ayurveda and conventional anti-diabetic formulations - Experiences at a tertiary care Ayurveda hospital, India.
+PMID: 34908791
+DOI: 10.4103/ayu.AYU_81_20
+JOURNAL: Ayu
+YEAR: 2020
+AUTHORS: R Galib; Poonam Dang; Vijay Kumar; Rakesh Rana; Pramod Yadav; P K Prajapati
+KEYWORDS: Ayurveda; concomitant use; diabetes; herb-drug interactions
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/34908791/
+
+ABSTRACT:
+BACKGROUND: Majority of the population relies on traditional medicines for many of their health related problems. Particularly individuals with chronic illness like diabetes mellitus (DM) are more likely to simultaneously use herbal medicines. Many of such users believe that traditional medicines are natural and therefore safe, but this is a dangerous over simplification. Some herbal medicines may be associated with adverse effects, which include interactions with prescribed drugs. Information on such concomitant use of anti-diabetic drugs along with Ayurveda medicines is limited in Indian scenario.
+AIMS AND OBJECTIVES: To survey the patterns of concomitant use of Ayurveda and conventional anti-diabetic drugs by diabetic patients attending an out-patient department of a tertiary care teaching hospital in New Delhi, India through a validated questionnaire.
+MATERIALS AND METHODS: This is a questionnaire-based survey, carried out after the approval of the Institutional Ethics Committee, subsequently registered at CTRI. A questionnaire to assess the pattern of concomitant use was developed; content was validated and pre-tested by a pilot study in 40 patients, further refined and used in the survey. The data was analyzed to evaluate the patterns of concomitant use of Ayurvedic and conventional anti-diabetic drugs.
+RESULTS: About 95.9% of diabetic patients were taking herbo-mineral formulations concomitantly with conventional anti-diabetic drugs. Although 45.3% of diabetics were using Ayurveda interventions under the supervision of qualified AYUSH physicians, remaining involved in procuring the drugs over the counter (OTC) or from the local vendors. In majority of these instances, the use of Ayurveda formulations was not communicated with their physicians.
+CONCLUSION: The observations reveal that a majority of the diabetics (95.9%) were taking one or the other form of herbal preparations along with their conventional anti-diabetic drugs and about 44% among them were using these concomitantly. Thus, generating awareness on good practices of drug use seems to be essential.

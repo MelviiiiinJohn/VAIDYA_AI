@@ -1,0 +1,17 @@
+TITLE: Therapeutic ayurvedic interventions for the management of rheumatoid arthritis complicated by adhesive capsulitis - a case report.
+PMID: 38905448
+DOI: 10.1515/jcim-2024-0063
+JOURNAL: Journal of complementary & integrative medicine
+YEAR: 2024
+AUTHORS: Bhavya Khurana; Digambar G Dipankar; Neha Saini; Neha Suresh Dubal
+KEYWORDS: adhesive capsulitis; amavata; avabahuka; ayurveda; case report; rheumatoid arthritis
+MESH_TERMS: Humans; Arthritis, Rheumatoid; Male; Bursitis; Medicine, Ayurvedic; Aged
+PUBLICATION_TYPES: Journal Article; Case Reports
+URL: https://pubmed.ncbi.nlm.nih.gov/38905448/
+
+ABSTRACT:
+BACKGROUND: Rheumatoid Arthritis is an autoimmune disorder that leads to persistent symmetrical polyarthritis accompanied by systemic manifestations. It may lead to an array of deformities and even complications like rheumatoid nodules, carpal tunnel syndrome, adhesive capsulitis, cardiovascular diseases, and many more.
+OBJECTIVES: This case report intends to discuss the ayurvedic management of Rheumatoid Arthritis which was complicated by Adhesive Capsulitis.
+METHODS: A 73-year-old male patient was diagnosed with Rheumatoid Arthritis. He had previously undergone allopathic treatment for a year. In June 2023, the patient sought ayurvedic treatment for his ailment and later acquired signs and symptoms of Adhesive Capsulitis. He was given ayurvedic oral medications along with external therapeutic procedures.
+RESULTS: There was a significant reduction in the values of the Routine Assessment of Patient Index Data 3 (RAPID3) score, Clinical Disease Activity Index (CDAI), Rheumatoid Factor (Quantitative), Visual Analogue Scale (VAS), and improvement in the range of movement of the affected joint.
+CONCLUSIONS: Ayurvedic medicines are effective in managing Rheumatoid Arthritis along with the complication of Adhesive Capsulitis.

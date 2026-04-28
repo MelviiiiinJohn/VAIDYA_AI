@@ -1,0 +1,13 @@
+TITLE: Ayurvedic research for direct public benefit.
+PMID: 30948190
+DOI: 10.1016/j.jaim.2019.02.003
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2019
+AUTHORS: Shailaja Chandra
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/30948190/
+
+ABSTRACT:
+Currently, interest in Ayurveda research from a public health perspective, is increasing globally due to its ability of improving quality of life and assist individuals to stay healthy. However, there is a dearth of evidence which can substantiate the credibility of this ancient traditional medicine system. Ayurveda today, has to face numerous challenges in collecting evidence and documenting it. The way forward may be understanding these challenges and developing policies which can make Ayurveda research beneficial for the public.

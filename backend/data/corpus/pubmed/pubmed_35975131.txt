@@ -1,0 +1,13 @@
+TITLE: COVID-19 patient with B cell lymphoma co-morbidity managed with co-administration of ayurvedic formulation.
+PMID: 35975131
+DOI: 10.1016/j.jaim.2022.100632
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2022
+AUTHORS: Prasad Dilip Pandkar; Santosh Raosaheb Deshmukh; Vinay Sachdeva
+KEYWORDS: Antiviral; COVID-19; Cancer; Host immune response; Immunocompromised; Lymphoma
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/35975131/
+
+ABSTRACT:
+'Renaissance took place in Chaos and plague'. It was COVID-19 pandemic, when world realized ayurveda co-interventions are praiseworthy even in acute, infective and fatal conditions like COVID-19. We report perhaps first case of COVID-19 patient with cancer managed with poly-herbal ayurvedic formulation and integrated approach. In the first wave of COVID-19 (June 2020), a 47 year old male with history of Chronic kidney disease and active B Cell Lymphoma complained of fever, malaise, cattarah and ageusia. He was found positive on RT-PCR which was done promptly and was later treated in home quarantine with antipyretics, Vitamin C and Madhav rasayan a polyherbal preparation containing Piper longum, Glycyrrhiza glabra, Eclipta alba, Achyranthes aspera, Embelia ribes and Aloe vera designed to modulate host response. It was challenging to treat a patient with cancer with immunocompromised status as he had recently finished his chemotherapy cycle (R-CHOP regimen). Patient well tolerated the intervention and recovered symptomatically. He did not developed any respiratory complications and oxygen saturation remained maintained. On 7th day RT-PCR was found to be negative. Plethora of literature is available on anti-viral and immunomodulatory efficacies of Ayurveda herbs based on in vitro studies. Such efficacies can be replicated at patient's level if supported with wisdom of Ayurveda epistemology. Early diagnosis on RT-PCR and early inception of ayurveda medicine and diet interventions might be crucial element for better recovery.

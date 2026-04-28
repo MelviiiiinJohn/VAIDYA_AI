@@ -1,0 +1,13 @@
+TITLE: Exploring the signature gut and oral microbiome in individuals of specific Ayurveda prakriti.
+PMID: 34148877
+DOI: 
+JOURNAL: Journal of biosciences
+YEAR: 2021
+AUTHORS: Tirumalapura Vijayanna Shalin; Apoorva Jnana; Sitaram Jaideep Sriranjin; Ankit Singh Tanwar; Angela Brand; Thokur Sreepathy Murali; Kapaettu Satyamoorthy; G G Gangadharan
+KEYWORDS: 
+MESH_TERMS: Adult; Bacterial Typing Techniques; Bacteroides; DNA, Bacterial; Feces; Female; Gastrointestinal Microbiome; Haemophilus; Healthy Volunteers; Humans; Male; Medicine, Ayurvedic; Metagenome; Mouth; Neisseria; Phylogeny; Porphyromonas; Precision Medicine; Prevotella; Streptococcus; Symbiosis; Veillonella; Veillonellaceae
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/34148877/
+
+ABSTRACT:
+Diagnosis and treatment of various diseases in Ayurveda, the Indian system of medicine, relies on 'prakriti' phenotyping of individuals into predominantly three constitutions, kapha, pitta and vata. Recent studies propose that microbiome play an integral role in precision medicine. A study of the relationship between prakriti - the basis of personalized medicine in Ayurveda and that of gut microbiome, and possible biomarker of an individual's health, would vastly improve precision therapy. Towards this, we analyzed bacterial metagenomes from buccal (oral microbiome) and fecal (gut microbiome) samples of 272 healthy individuals of various predominant prakritis. Major bacterial genera from gut microbiome included Prevotella, Bacteroides and Dialister while oral microbiome included Streptococcus, Neisseria, Veilonella, Haemophilus, Porphyromonas and Prevotella. Though the core microbiome was shared across all individuals, we found prakriti specific signatures such as preferential presence of Paraprevotella and Christensenellaceae in vata individuals. A comparison of core gut microbiome of each prakriti with a database of 'healthy' microbes identified microbes unique to each prakriti with functional roles similar to the physiological characteristics of various prakritis as described in Ayurveda. Our findings provide evidence to Ayurvedic interventions based on prakriti phenotyping and possible microbial biomarkers that can stratify the heterogenous population and aid in precision therapy.

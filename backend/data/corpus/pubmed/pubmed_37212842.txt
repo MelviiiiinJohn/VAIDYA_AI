@@ -1,0 +1,13 @@
+TITLE: [Recommendations of the committee on complementary medicine and nutrition in ayurvedic medicine, homeopathy, nutrition and Mediterranean diet].
+PMID: 37212842
+DOI: 10.1007/s00393-023-01356-z
+JOURNAL: Zeitschrift fur Rheumatologie
+YEAR: 2023
+AUTHORS: Gernot Keyßer; Andreas Michalsen; Monika Reuß-Borst; Inna Frohne; Mandy Gläß; Alexander Pfeil; Olaf Schultz; Olga Seifert; Oliver Sander
+KEYWORDS: Alternative medicine; Complementary medicine; Rheumatic diseases; Rheumatology; Routine practice
+MESH_TERMS: Rheumatic Diseases; Humans; Complementary Therapies; Homeopathy; Diet, Mediterranean; Medicine, Ayurvedic
+PUBLICATION_TYPES: English Abstract; Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/37212842/
+
+ABSTRACT:
+Methods of complementary and alternative medicine (CAM) are appealing for many patients with rheumatic diseases. The scientific data are currently characterized by a large number of publications that stand in contrast to a remarkable shortage of valid clinical studies. The applications of CAM procedures are situated in an area of conflict between efforts for an evidence-based medicine and high-quality therapeutic concepts on the one hand and ill-founded or even dubious offers on the other hand. In 2021 the German Society of Rheumatology (DGRh) launched a committee for CAM and nutrition, which aims to collect and to evaluate the current evidence for CAM applications and nutritional medical interventions in rheumatology, in order to elaborate recommendations for the clinical practice. The current article presents recommendations for nutritional interventions in the rheumatological routine for four areas: nutrition, Mediterranean diet, ayurvedic medicine and homeopathy.

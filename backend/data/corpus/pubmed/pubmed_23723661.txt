@@ -1,0 +1,13 @@
+TITLE: Management of rheumatoid arthritis (Aamavata) using symbiohealth healthcare system.
+PMID: 23723661
+DOI: 10.4103/0974-8520.110513
+JOURNAL: Ayu
+YEAR: 2012
+AUTHORS: Gopal K Basisht; Ram Harsh Singh; Harimohan Chandola
+KEYWORDS: Aama; Aamavata; defense; epigenetics; genetics; offense; symbiohealth
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/23723661/
+
+ABSTRACT:
+Rheumatoid Arthritis (RA), according to modern medicine, and Aamavata according to Ayurveda, has an etiological and clinical relationship. Aamavata is a disease complex of which RA is a part. A comparative study of the pathophysiology of this disease by both systems reveals that modern medicine has investigated the mechanism of inflammation and has developed an offense strategy to control it. Ayurveda follows a defense strategy and it focuses its search on the etiological process, where disequilibrium at a higher level of physiology affects the gastrointestinal tract, causing an immune response that results in inflammation. Understanding the pathophysiology of both systems will help the treating physician to institute a dual treatment plan of modern medicine's offense strategy and Ayurvedic medicine's defense strategy at appropriate stages of the disease. Studying the pathophsiology of the two systems also gives insight into the genetic and epigenetic phenomenon in the treatment of disease and opens the doors for groundbreaking research.

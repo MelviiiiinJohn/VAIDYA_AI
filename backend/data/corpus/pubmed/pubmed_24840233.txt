@@ -1,0 +1,16 @@
+TITLE: Effect of Chinese Medicine Danshen and Indian Ayurvedic Medicine Bark of Arjuna Tree on a Relatively New LOCI Digoxin Assay for Application on the Vista 1500 Analyzer.
+PMID: 24840233
+DOI: 10.1002/jcla.21762
+JOURNAL: Journal of clinical laboratory analysis
+YEAR: 2015
+AUTHORS: Amitava Dasgupta; Tamal K Sengupta; Myrtle Johnson
+KEYWORDS: LOCI digoxin assay; bark of arjuna tree; danshen
+MESH_TERMS: Digoxin; Drugs, Chinese Herbal; Humans; Immunoassay; Luminescence; Medicine, Ayurvedic; Oxygen; Plant Bark; Plant Extracts; Salvia miltiorrhiza; Terminalia
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/24840233/
+
+ABSTRACT:
+BACKGROUND: Danshen is a traditional Chinese medicine and bark of Arjuna tree is an Ayurvedic medicine both indicated as heart tonic. Interference of Danshen in serum digoxin immunoassays has been reported but potential interference of extract of bark of Arjuna tree has not been reported. We studied potential interferences of Danshen and bark of Arjuna tree on a relatively new LOCI digoxin assay for application on the Vista 1500 analyzer (Siemens Diagnostics).
+METHODS: Aliquots of drug-free serum were supplemented with ethyl acetate extract of Danshen (two different brands studied) or aqueous or ethyl alcohol extract of bark of Arjuna tree and apparent digoxin concentrations were measured by the LOCI digoxin assay. In another experiment, aliquots of serum pool containing digoxin were further supplemented with Danshen or bark of Arjuna tree extract and digoxin concentrations were measured again using LOCI digoxin assay.
+RESULTS: Little apparent digoxin concentration was observed when aliquots of drug-free serum pools were supplemented with Danshen or bark of Arjuna tree extract. When aliquots of serum digoxin pool were further supplemented with these extract, we observed statistically significant negative interference but such differences may not be clinically significant.
+CONCLUSION: We conclude that LOCI digoxin assay is virtually free from interferences of Danshen and extract of bark of Arjuna tree.

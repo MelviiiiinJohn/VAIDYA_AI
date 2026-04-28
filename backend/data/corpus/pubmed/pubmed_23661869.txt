@@ -1,0 +1,15 @@
+TITLE: Estimation of total alkaloid in Chitrakadivati by UV-Spectrophotometer.
+PMID: 23661869
+DOI: 10.4103/0257-7941.107361
+JOURNAL: Ancient science of life
+YEAR: 2012
+AUTHORS: Manjunath Ajanal; Mahadev B Gundkalle; Shradda U Nayak
+KEYWORDS: Bromocresol green; UV-Spectrophotometer; ayurveda; chitrakadivati; total alkaloid
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/23661869/
+
+ABSTRACT:
+BACKGROUND: Herbal formulation standardization by adopting newer technique is need of the hour in the field of Ayurvedic pharmaceutical industry. As very few reports exist. These kind of studies would certainly widen the herbal research area. Chitrakadivati is one such popular herbal formulation used in Ayurveda. Many of its ingredients are known for presence of alkaloids.
+METHODOLOGY: Presence of alkaloid was tested qualitatively by Dragondroff's method then subjected to quantitative estimation by UV-Spectrophotometer. This method is based on the reaction between alkaloid and bromocresol green (BCG).
+RESULTS AND CONCLUSION: Study discloses that out of 16 ingredients, 9 contain alkaloid. Chitrakadivati has shown 0.16% of concentration of alkaloid and which is significantly higher than it's individual ingredients.

@@ -1,0 +1,16 @@
+TITLE: Therapeutic Uses of Triphala in Ayurvedic Medicine.
+PMID: 28696777
+DOI: 10.1089/acm.2017.0083
+JOURNAL: Journal of alternative and complementary medicine (New York, N.Y.)
+YEAR: 2017
+AUTHORS: Christine Tara Peterson; Kate Denniston; Deepak Chopra
+KEYWORDS: Ayurveda; anti-inflammatory; antimicrobial; antioxidant; immunomodulating; microbiota
+MESH_TERMS: Anti-Bacterial Agents; Anti-Inflammatory Agents; Antioxidants; Humans; Medicine, Ayurvedic; Phytotherapy; Plant Extracts
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/28696777/
+
+ABSTRACT:
+AIM: The aim of this article is to review the current literature on the therapeutic uses and efficacy of Triphala. Herbal remedies are among the most ancient medicines used in traditional systems of healthcare such as Ayurveda. Triphala, a well-recognized and highly efficacious polyherbal Ayurvedic medicine consisting of fruits of the plant species Emblica officinalis (Amalaki), Terminalia bellerica (Bibhitaki), and Terminalia chebula (Haritaki), is a cornerstone of gastrointestinal and rejuvenative treatment.
+METHODS: A search of the PubMed database was conducted.
+RESULTS: In addition, numerous additional therapeutic uses described both in the Ayurvedic medical literature and anecdotally are being validated scientifically. In addition to laxative action, Triphala research has found the formula to be potentially effective for several clinical uses such as appetite stimulation, reduction of hyperacidity, antioxidant, anti-inflammatory, immunomodulating, antibacterial, antimutagenic, adaptogenic, hypoglycemic, antineoplastic, chemoprotective, and radioprotective effects, and prevention of dental caries. Polyphenols in Triphala modulate the human gut microbiome and thereby promote the growth of beneficial Bifidobacteria and Lactobacillus while inhibiting the growth of undesirable gut microbes. The bioactivity of Triphala is elicited by gut microbiota to generate a variety of anti-inflammatory compounds.
+CONCLUSIONS: This review summarizes recent data on pharmacological properties and clinical effects of Triphala while highlighting areas in need of additional investigation and clinical development.

@@ -1,0 +1,13 @@
+TITLE: Herb-Induced Liver Injury by Ayurvedic Medicine With Severe Lactic Acidosis: A Case Report.
+PMID: 36909122
+DOI: 10.7759/cureus.34761
+JOURNAL: Cureus
+YEAR: 2023
+AUTHORS: Deepak S Sharma; Ahmed Ahmed; Ali A Razak; Priyanka Sharma
+KEYWORDS: ayurvedic medicine; critical care and hospital medicine; drug-induced liver injury (dili); herbal-induced liver injury (hili); rucam score
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/36909122/
+
+ABSTRACT:
+Lactate is the basic blood parameter in the arsenal of an intensivist when managing a critically ill patient. A 62-year-old male presented with nausea and vomiting. He had been using an Ayurvedic medication, Insulin Management Expert (IME-9), for his type 2 diabetes mellitus and was found to have severe lactic acidosis that was resistant to initial fluid resuscitation and Ayurvedic medicine-induced liver injury. He required admission to critical care for organ support and ultimately recovered. Because current literature on the adverse effects of this Ayurvedic medication, particularly hepatotoxicity, is limited, causality was determined using the adverse drug association tool Roussel Uclaf Causality Assessment Method (RUCAM), which determined this as a probable cause with a strong score of seven. As a result, our case adds a vital gear to the wheel of current research literature.

@@ -1,0 +1,13 @@
+TITLE: Herbal medicine induced Stevens-Johnson syndrome: a case report.
+PMID: 15139956
+DOI: 10.1111/j.1365-263X.2004.00515.x
+JOURNAL: International journal of paediatric dentistry
+YEAR: 2004
+AUTHORS: A D Chowdhury; M Oda; A F Markus; T Kirita; C R Choudhury
+KEYWORDS: 
+MESH_TERMS: Child; Fever; Herbal Medicine; Humans; India; Male; Medicine, Ayurvedic; Plant Extracts; Stevens-Johnson Syndrome
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/15139956/
+
+ABSTRACT:
+A severe form of Erythema multiforme (EM), diagnosed as Stevens-Johnson syndrome (SJS) was detected in a 10-year-old Indian male child who took herbal medication of plant origin prescribed by a traditional healer for remission of his fever. The child developed a severe and florid form of mucocutaneous oral ulceration, severe ocular manifestations, along with marked constitutional disturbances and dehydration. An extensive literature search revealed few previous reports of herbal drug induced EM and SJS. In India, traditional therapy with herbal preparation (Ayurvedic medicine) is not uncommon.

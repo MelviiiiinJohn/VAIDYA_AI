@@ -1,0 +1,13 @@
+TITLE: ODQN-Net: Optimized Deep Q Neural Networks for Disease Prediction Through Tongue Image Analysis Using Remora Optimization Algorithm.
+PMID: 37702608
+DOI: 10.1089/big.2023.0014
+JOURNAL: Big data
+YEAR: 2023
+AUTHORS: S V N Sreenivasu; P Santosh Kumar Patra; Vasujadevi Midasala; G S N Murthy; Krishna Chaitanya Janapati; J N V R Swarup Kumar; Pala Mahesh Kumar
+KEYWORDS: Indian ayurvedic medicine; Remora optimization algorithm; deep q-neural network; local ternary pattern; tongue image analysis
+MESH_TERMS: Neural Networks, Computer; Algorithms; Tongue; Machine Learning
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/37702608/
+
+ABSTRACT:
+Tongue analysis plays the major role in disease type prediction and classification according to Indian ayurvedic medicine. Traditionally, there is a manual inspection of tongue image by the expert ayurvedic doctor to identify or predict the disease. However, this is time-consuming and even imprecise. Due to the advancements in recent machine learning models, several researchers addressed the disease prediction from tongue image analysis. However, they have failed to provide enough accuracy. In addition, multiclass disease classification with enhanced accuracy is still a challenging task. Therefore, this article focuses on the development of optimized deep q-neural network (DQNN) for disease identification and classification from tongue images, hereafter referred as ODQN-Net. Initially, the multiscale retinex approach is introduced for enhancing the quality of tongue images, which also acts as a noise removal technique. In addition, a local ternary pattern is used to extract the disease-specific and disease-dependent features based on color analysis. Then, the best features are extracted from the available features set using the natural inspired Remora optimization algorithm with reduced computational time. Finally, the DQNN model is used to classify the type of diseases from these pretrained features. The obtained simulation performance on tongue imaging data set proved that the proposed ODQN-Net resulted in superior performance compared with state-of-the-art approaches with 99.17% of accuracy and 99.75% and 99.84% of F1-score and Mathew's correlation coefficient, respectively.

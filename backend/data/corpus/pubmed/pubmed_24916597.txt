@@ -1,0 +1,12 @@
+TITLE: Editorial: complementary and Alternative Medicine (CAM), Ayurvedic medicine, and research into behavioral and mind/body interventions in headache.
+PMID: 24916597
+DOI: 10.1111/head.12361
+JOURNAL: Headache
+YEAR: 2014
+AUTHORS: Stewart J Tepper
+KEYWORDS: 
+MESH_TERMS: Complementary Therapies; Headache; Humans; Medicine, Ayurvedic; Mind-Body Therapies
+PUBLICATION_TYPES: Editorial
+URL: https://pubmed.ncbi.nlm.nih.gov/24916597/
+
+ABSTRACT:

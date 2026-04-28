@@ -1,0 +1,13 @@
+TITLE: Evaluation of Na and K in anti-diabetic ayurvedic medicine using LIBS.
+PMID: 33755860
+DOI: 10.1007/s10103-021-03289-y
+JOURNAL: Lasers in medical science
+YEAR: 2022
+AUTHORS: Reshu Kumari; Rohit Kumar; Apeksha Rai; Awadhesh Kumar Rai
+KEYWORDS: Ayurvedic medicine; Diabetes mellitus; FT-IR; LIBS; PCA
+MESH_TERMS: Lasers; Medicine, Ayurvedic; Principal Component Analysis; Spectroscopy, Fourier Transform Infrared
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/33755860/
+
+ABSTRACT:
+Diabetes mellitus, known as diabetes, is a challenging issue, and to control diabetes, a large population is lining toward ayurvedic medicine. In the present study, four brands of anti-diabetic ayurvedic medicines, along with a home remedy, are analyzed using the laser-induced breakdown spectroscopic (LIBS) technique. The study is carried out to know the elements responsible for glycemic potential. The laser-induced breakdown (LIB) spectra elucidate the presence of organic and inorganic elements like Al, Ba, C, Ca, Cu, Fe, H, K, Mg, N, Na, O, Si, Sr, Zn, and the molecular band of CN molecule in medicines. LIBS result also reveals Na and K's distinct concentration, which plays a vital role in diabetes management. The presence of the CN band and organic elements indicate the presence of organic molecular compositions in medicines. For confirmation of organic composition in the drugs, Fourier transform infrared spectroscopy (FT-IR) has been performed. Principal component analysis (PCA) on the LIBS data of the medicines has been used for instant discrimination based on their elemental/molecular compositions.

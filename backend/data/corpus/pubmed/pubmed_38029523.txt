@@ -1,0 +1,17 @@
+TITLE: Evaluating Ayurvedic mouthwash and soda-salt mouthwash for oral mucositis in head and neck cancer: A randomized controlled trial.
+PMID: 38029523
+DOI: 10.1016/j.jaim.2023.100829
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2023
+AUTHORS: C K Saniya; Mangalagowri V Rao; Rajkala Patil; Sunil Choudhary; Om Prakash Singh; K S Dhiman
+KEYWORDS: Ayurvedic mouthwash; Chemo-radiation; Draksha guduchyadi kashaya; Head and neck cancer; Kavala; Oral complications
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/38029523/
+
+ABSTRACT:
+BACKGROUND: Patients undergoing radiotherapy (RT) or concurrent chemo-radiation (CCRT) for head and neck squamous cell carcinoma (HNSCC) often suffer from side effects such as mucositis, xerostomia, pharyngitis, laryngitis, and pain, which are being managed symptomatically by alcohol-based mouthwashes.
+OBJECTIVES: To determine the effectiveness of Ayurvedic mouthwash "Draksha Guduchyadi Kashaya" in reducing the severity of oral side effects of chemo-radiation.
+MATERIAL AND METHODS: This concurrent parallel randomized controlled study was conducted at Sir Sunderlal Hospital, BHU, on 70 HNSCC patients scheduled to undergo RT/CCRT. Patients who met the inclusion-exclusion criteria were enrolled, and 35 were randomly assigned to either the intervention group (Ayurveda) or the control group using a simple random technique (lottery method). Blinding was not implemented in this study. Patients in the intervention group (Ayurveda) were instructed to perform kavala with 50 ml of "Draksha Guduchyadi Kashaya" for 2 min, ten times daily, while the control group performed 2-min gargling with soda-salt mouthwash ten times daily.
+RESULTS: Out of the 70 patients enrolled, data from 60 patients were analyzed, revealing statistically significant differences in the onset of mucositis (p = 0.049), pharyngitis (p = 0.034), laryngitis (p = 0.009) and intensity of variables such as mucositis (p = 0.000), xerostomia (p = 0.046), pharyngitis (p = 0.002), laryngitis (p = 0.035), and pain (p = 0.000). These findings indicate that Ayurvedic mouthwash may be beneficial in managing the oral side effects of chemo-radiation in HNSCC.
+CONCLUSION: This AYUSH financially supported trial (Reg No: CTRI/2020/04/024672) demonstrates promise as a safe and cost-effective alternative for managing oral complications of RT/CCRT, offering complementary treatment for comprehensive cancer care.

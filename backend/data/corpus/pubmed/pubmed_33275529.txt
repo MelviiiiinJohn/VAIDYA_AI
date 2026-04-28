@@ -1,0 +1,13 @@
+TITLE: Plant Omics: Metabolomics and Network Pharmacology of Liquorice, Indian Ayurvedic Medicine Yashtimadhu.
+PMID: 33275529
+DOI: 10.1089/omi.2020.0156
+JOURNAL: Omics : a journal of integrative biology
+YEAR: 2020
+AUTHORS: Gayathree Karthikkeyan; Ravishankar Pervaje; Yashwanth Subbannayya; Arun H Patil; Prashant Kumar Modi; Thottethodi Subrahmanya Keshava Prasad
+KEYWORDS: Ayurvedic medicine; Yashtimadhu; bioinformatics; liquorice; metabolomics; neuropharmacology
+MESH_TERMS: Computational Biology; Glycyrrhiza; Metabolome; Metabolomics; Plant Extracts; Plants; Plants, Medicinal
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/33275529/
+
+ABSTRACT:
+Plant omics is an emerging field of systems science and offers the prospects of evidence-based evaluation of traditional herbal medicines in human diseases. To this end, the powdered root of Yashtimadhu (Glycyrrhiza glabra L.), commonly known as liquorice, is frequently used in Indian Ayurvedic medicine with an eye to neuroprotection but its target proteins, mechanisms of action, and metabolites remain to be determined. Using a metabolomics and network pharmacology approach, we identified 98,097 spectra from positive and negative polarities that matched to ∼1600 known metabolites. These metabolites belong to terpenoids, alkaloids, and flavonoids, including both novel and previously reported active metabolites such as glycyrrhizin, glabridin, liquiritin, and other terpenoid saponins. Novel metabolites were also identified such as quercetin glucosides, coumarin derivatives, beta-carotene, and asiatic acid, which were previously not reported in relation to liquorice. Metabolite-protein interaction-based network pharmacology analyses enriched 107 human proteins, which included dopamine, serotonin, and acetylcholine neurotransmitter receptors among other regulatory proteins. Pathway analysis highlighted the regulation of signaling kinases, growth factor receptors, cell cycle, and inflammatory pathways. In vitro validation confirmed the regulation of cell cycle, MAPK1/3, PI3K/AKT pathways by liquorice. The present data-driven, metabolomics and network pharmacology study paves the way for further translational clinical research on neuropharmacology of liquorice and other traditional medicines.

@@ -1,0 +1,13 @@
+TITLE: The Ayurvedic Management of Fungal Sinusitis in Standalone Settings: A Case Report.
+PMID: 39868407
+DOI: 10.1002/ccr3.70068
+JOURNAL: Clinical case reports
+YEAR: 2025
+AUTHORS: Rajanikant Patel; Lakshmanan Skanthesh; Vishal Zaveri; Vinayak Padikkal; Oriparambil Sivaraman Nirmal Ghosh
+KEYWORDS: complementary and alternative medicine; ear; infectious diseases; nose; throat
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/39868407/
+
+ABSTRACT:
+A 42-year-old female with left nasal blockage, facial numbness, upper palate pain, and headache was diagnosed with fungal ball sinusitis via CT scan. Refusing surgery, she opted for Ayurveda. Comprehensive treatment led to complete symptom resolution and a clear CT scan at 3 months.

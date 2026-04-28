@@ -1,0 +1,13 @@
+TITLE: Stansardisation of sringa bhasma.
+PMID: 22557047
+DOI: 
+JOURNAL: Ancient science of life
+YEAR: 2002
+AUTHORS: A Rajasekaran; S Murugesan
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22557047/
+
+ABSTRACT:
+Sringa Bhasma is an Ayurvedic medicine prescribed mainly for asthma. Physico chemical studies and thin layer chromatography for this medicine was worked out to laydown standards. The evolved parameters can be used for prescribing dependable standards to this medicine.

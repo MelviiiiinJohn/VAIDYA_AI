@@ -1,0 +1,13 @@
+TITLE: Hot and Cold Theory: A Personalized Medicine Approach.
+PMID: 35015282
+DOI: 10.1007/978-3-030-80983-6_10
+JOURNAL: Advances in experimental medicine and biology
+YEAR: 2021
+AUTHORS: Yibai Xiong; Lan Yan; Xiaona Li; Naifan Duan; Lin Lin; Mozheng Wu; Cheng Lu; Aiping Lyu
+KEYWORDS: Ayurvedic medicine; Hot and cold theory; Latin American Medicine; Persian medicine; Traditional; Traditional Chinese medicine
+MESH_TERMS: Cold Temperature; Drugs, Chinese Herbal; Hot Temperature; Medicine, Chinese Traditional; Precision Medicine
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/35015282/
+
+ABSTRACT:
+The hot and cold theory is an important part of Traditional Medicines (TMs) which can be used in health care, disease prevention, diagnosis, and treatment purposes. However, little has been said about the material basis of the theory and how the hot and cold theory can be integrated with the conventional medicine. This article will summarize how the Hot and Cold Theory may help health care providers to personalize their treatment, as well as the material basis of the theory and its future prospects.

@@ -1,0 +1,17 @@
+TITLE: Immunomodulatory Effects of a Herbo-Mineral Ayurvedic Formulation in Experimental Models.
+PMID: 38800281
+DOI: 10.7759/cureus.58913
+JOURNAL: Cureus
+YEAR: 2024
+AUTHORS: Vaidya B Prakash; Sneha T Sati; Yashwant K Rao; Shikha Prakash; Neha Negi
+KEYWORDS: allergy; ayurveda; immbo; immunity; immuno-modulator
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/38800281/
+
+ABSTRACT:
+BACKGROUND: Ayurveda, an ancient Indian system of medicine, encapsulates comprehensive principles and formulations for disease prevention and treatment. A herbo-mineral Ayurvedic formulation, IMMBO, comprising Mandoor Bhasma and 18 herbs has shown promising results in treating allergic rhinitis in clinical studies.
+OBJECTIVE: This discussed series of experimental studies were conducted to explore the immuno-modulatory potential of IMMBO.
+METHODOLOGY: A series of experimental studies were carried out in immunosuppressed rats to explore the immune-modulatory effects of IMMBO.
+RESULTS: IMMBO was effective in reinstating neutrophil activation, stimulating cellular and humoral immunity, and counteracting immunosuppression at the molecular level. The modulation of key signalling molecules, including tumour necrosis factor-alpha (TNF-α), interferon-gamma (IFN-γ), interleukin-1 beta (IL-1β), extracellular signal-regulated kinase (ERK), phosphoinositide 3-kinase (PI3K), and nuclear factor-kappa B (NF-κb), showcased the formulation's multifaceted impact. Additionally, its ability to block histamine release suggests potential in controlling allergic states, positioning it as a promising therapeutic candidate for immune-related disorders. However, the precise mode of action remains elusive, warranting further in-depth pharmacological studies.
+CONCLUSION: This research substantiates the ancient Ayurvedic wisdom using modern scientific parameters, endorsing IMMBO's potential as an immune-modulatory agent.

@@ -1,0 +1,13 @@
+TITLE: A reappraisal of herbal medicinal products.
+PMID: 23155905
+DOI: 
+JOURNAL: Nursing times
+YEAR: 2012
+AUTHORS: Sarah Edwards; Ines Da-Costa-Rocha; M Jayne Lawrence; Colin Cable; Michael Heinrich
+KEYWORDS: 
+MESH_TERMS: Dietary Supplements; Holistic Nursing; Humans; Phytotherapy; United Kingdom
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/23155905/
+
+ABSTRACT:
+Complementary and alternative medicine is increasingly popular, and encompasses a number of systems and therapies based on diverse theories and practices, such as homoeopathy, traditional herbalism, reiki, ayurvedic medicine and traditional Chinese medicine. While many are based on metaphysical concepts for which there is no sound evidence, for herbal medicines there is a rational, scientific basis and increasing clinical evidence. This article suggests herbal medicines should no longer be considered part of CAM, but instead sit alongside conventional medicines.

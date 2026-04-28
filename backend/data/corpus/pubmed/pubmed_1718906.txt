@@ -1,0 +1,13 @@
+TITLE: Antiasthmatic effects of Picrorhiza kurroa: androsin prevents allergen- and PAF-induced bronchial obstruction in guinea pigs.
+PMID: 1718906
+DOI: 10.1159/000235416
+JOURNAL: International archives of allergy and applied immunology
+YEAR: 1991
+AUTHORS: W Dorsch; H Stuppner; H Wagner; M Gropp; S Demoulin; J Ring
+KEYWORDS: 
+MESH_TERMS: Acetates; Airway Obstruction; Allergens; Animals; Asthma; Bronchi; Bronchial Provocation Tests; Chloroform; Chromatography, Gel; Complement C5a; Dose-Response Relationship, Drug; Glycosides; Guinea Pigs; Histamine Release; Immunoglobulin E; Male; Neutrophils; Plants, Medicinal; Platelet Activating Factor; Plethysmography
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/1718906/
+
+ABSTRACT:
+In the Ayurvedic medicine, Picrorhiza kurroa Royle ex Benth. is used for the treatment of liver and lung diseases. Using different chemical and pharmacological methods, we could identify the phenol glycoside androsin as active compound preventing allergen and platelet-activating factor induced bronchial obstruction in guinea pigs in vivo (10 mg/kg p.o.; 1 h prior to the inhalation challenge). Histamine release from human polymorphonuclear leukocytes in vitro was inhibited by other compounds yet to be identified.

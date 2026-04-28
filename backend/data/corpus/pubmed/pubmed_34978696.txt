@@ -1,0 +1,13 @@
+TITLE: Role of Ayurvedic Plants as Anticancer Agents.
+PMID: 34978696
+DOI: 10.1007/978-1-0716-1952-0_14
+JOURNAL: Methods in molecular biology (Clifton, N.J.)
+YEAR: 2022
+AUTHORS: Nikhil Pandey; Y B Tripathi
+KEYWORDS: Anticancer; Ayurveda; Cannabidiol (CBD); Curcumin; Genistein; Natural compounds; Phytoconstituents; Tetrahydrocannabinol (THC)
+MESH_TERMS: Antineoplastic Agents; Humans; Neoplasms; Phytochemicals; Plant Extracts; Plants, Medicinal
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/34978696/
+
+ABSTRACT:
+The use of natural products has been increasing at a rapid pace, worldwide, with the aim to maintain a healthy lifestyle and to modify one's dietary habits. Ayurveda is a domain that has numerous wealth of information concerning medicinal plants and its part in controlling numerous ailments, such as neoplastic, cardiovascular, neurological plus immunological ailments. The use of such medicinal plants is important for preventing such diseases, especially "cancer" which is the succeeding foremost cause of mortality collectively. Even though abundant developments have been made in the management and control of cancer progression, substantial deficits and scope for advancement still continue to be unchanged. Several lethal adjacent consequences occur throughout the course of chemotherapy. Natural treatments, such as the use of plant-derived products in the treatment of cancer, might reduce the hostile side effects. Presently, a few plant-based products and its phytoconstituents are being utilized for the management of cancer. Here we have focused on numerous plant-derived phytochemicals and promising compounds from these plants to act as anticancer agents, along with their mechanisms of action.

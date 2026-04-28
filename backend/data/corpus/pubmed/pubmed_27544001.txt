@@ -1,0 +1,18 @@
+TITLE: Management of Parkinson's disease in Ayurveda: Medicinal plants and adjuvant measures.
+PMID: 27544001
+DOI: 10.1016/j.jep.2016.08.020
+JOURNAL: Journal of ethnopharmacology
+YEAR: 2017
+AUTHORS: Namyata Pathak-Gandhi; Ashok D B Vaidya
+KEYWORDS: Ayurveda; Complementary medicine; Curcuma longa; Integrative medicine; Mucuna pruriens; Neurodegenerative; Panchakarma; Parkinson's disease; Withania somnifera
+MESH_TERMS: Adjuvants, Pharmaceutic; Humans; Medicine, Ayurvedic; Parkinson Disease; Phytotherapy; Plant Extracts; Plants, Medicinal
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/27544001/
+
+ABSTRACT:
+ETHNOPHARMACOLOGICAL RELEVANCE: Medicinal plants like Mucuna pruriens L.(DC) and Withania somnifera L.(Dunal) have been used in traditional Ayurvedic medicine to manage neurodegenerative diseases like Parkinson's disease.
+AIM: The aim of this review is to share the role of Ayurveda's insights, traditional usage and contemporary investigations for translational, integrative applications to manage Idiopathic Parkinson's Disease.
+MATERIALS AND METHODS: High impact journals for Parkinson's diseases, traditional textbooks from Ayurveda as well as relevant clinical and para clinical studies with botanicals are selectively incorporated to evolve the aforesaid translational application.
+RESULTS: . A.
+CONTEMPORARY UNDERSTANDING AND EXISTING THERAPEUTIC GAPS: Parkinson's disease (PD) is a complex multi-system, neurodegenerative disease. Though predominantly perceived as a motor disease, it also has debilitating non- motor features, which are frequently missed and not treated. Major treatment goals are to increase striatal dopamine levels with precursor-substitution and/or reduce its breakdown. As the disease progresses, a steady increase in the dose of levodopa is inevitable. However, higher doses cause motor complications of dyskinesia and dystonia and compromise medical treatment. B. ROLE OF MUCUNA PRURIENS L.DC), THE MOST PROMISING BOTANICAL FROM AYURVEDA: Ayurveda offers a natural source of levodopa - the seeds of Mucuna pruriens L.(DC)- which have a long standing safe use in the condition. Its clinical studies have shown pharmacokinetic profile distinct from synthetic levodopa, which is likely to reduce the untoward motor complications. Additionally, its seed extracts have shown neuroprotective benefits which are unrelated to levodopa. C. AYURVEDIC REGIMENS AND MEDICINAL PLANTS FOR NEUROPROTECTIVE AND SYMPTOMATIC BENEFITS: Other regimens (Panchakarma) and medicinal plants used in Ayurveda have been subjected to exploratory studies with promising early results in the condition. The debilitating non motor symptoms in patients have shown response with one of the regimens - medicated oil enema (basti). Effects of two medicinal plants Withania somnifera(L.)Dunal and Curcuma longa Linn in Parkinson's Disease related models have been discussed in detail. We have also shared a shortlist of medicinal plants most likely to be useful in management of specific features of the disease such as cognitive decline, mood disorders, risk of osteoporosis amongst others.
+CONCLUSION: Ayurveda with its medicinal plants and treatment approaches, can strengthen the therapeutic armamentarium of PD to improve clinical outcomes, if these leads are systematically further investigated by well-designed longer term studies.

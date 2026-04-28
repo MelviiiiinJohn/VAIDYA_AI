@@ -1,0 +1,13 @@
+TITLE: Evaluation and standardisation of the antioxidant properties of two Indian remedies with biochemical test assays.
+PMID: 15727162
+DOI: 10.1055/s-0031-1296822
+JOURNAL: Arzneimittel-Forschung
+YEAR: 2005
+AUTHORS: Kerstin M Janisch; Jens Milde; Erich F Elstner
+KEYWORDS: 
+MESH_TERMS: Antioxidants; Cell Survival; Extracellular Space; Granulocytes; Humans; Hyaluronic Acid; Hydrogen Peroxide; Hydroxyl Radical; Hydroxylamine; Hypoxanthine; In Vitro Techniques; India; Leukocytes; Medicine, Ayurvedic; Oxidants; Peroxidase; Phenols; Reactive Oxygen Species; Superoxides; Uric Acid; Xanthine Oxidase
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/15727162/
+
+ABSTRACT:
+Two drugs composed of several different plant extracts are in use in Ayurvedic medicine for the treatment of asthma and arthritis, respectively. There is increasing evidence that reactive oxygen species (ROS) arising from several enzymatic reactions are mediators of inflammatory events such as the above mentioned. Plant extracts have the potential for scavenging such reactive oxygen species, dependent on the individual test system. Using biochemical model reactions relevant for the formation of ROS in vivo at inflammatory sites, inhibition of the indicator reaction for the formation of ROS is thought to represent a potential mechanism of the physiological activity of the corresponding preparation.

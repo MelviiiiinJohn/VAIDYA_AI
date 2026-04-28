@@ -1,0 +1,13 @@
+TITLE: The biology of aging (JARA): an ayurvedic approach.
+PMID: 12841194
+DOI: 
+JOURNAL: Bulletin of the Indian Institute of History of Medicine (Hyderabad)
+YEAR: 2001
+AUTHORS: K G Newton
+KEYWORDS: 
+MESH_TERMS: Aging; Biology; History, 20th Century; History, Ancient; History, Early Modern 1451-1600; History, Medieval; History, Modern 1601-; India; Medicine, Ayurvedic
+PUBLICATION_TYPES: Historical Article; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/12841194/
+
+ABSTRACT:
+Ayurveda considers Rasāyana as one of the foremost branches of Astānga Ayurveda and have rightly justifies its status by the place its given in the Ayurvedic treatises. The word Rasāyana should not be mistaken as a therapy exclusively related to old age. It can be applied from pediatrics to geriatrics. Suśruta defies Rasāyana as a measure, which prolongs and provides positive health, improves mental faculties and provides resistance and immunity against diseases. Caraka states that the means of obtaining optimum nourishment to the Dhātus are called Rasāyanas. This paper is dealt in two ways - components, which accelerate or trigger an early onset of aging and measures adopted to reverse them.

@@ -1,0 +1,13 @@
+TITLE: Kotalanol, a potent alpha-glucosidase inhibitor with thiosugar sulfonium sulfate structure, from antidiabetic ayurvedic medicine Salacia reticulata.
+PMID: 9734318
+DOI: 10.1248/cpb.46.1339
+JOURNAL: Chemical & pharmaceutical bulletin
+YEAR: 1998
+AUTHORS: M Yoshikawa; T Murakami; K Yashiro; H Matsuda
+KEYWORDS: 
+MESH_TERMS: Animals; Binding, Competitive; Chemical Phenomena; Chemistry, Physical; Enzyme Inhibitors; Glycoside Hydrolase Inhibitors; Hypoglycemic Agents; Intestines; Magnetic Resonance Spectroscopy; Medicine, Ayurvedic; Monosaccharides; Plant Extracts; Plants, Medicinal; Rats; Structure-Activity Relationship; Sulfates
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/9734318/
+
+ABSTRACT:
+A potent natural alpha-glucosidase inhibitor called kotalanol has been isolated from an antidiabetic traditional Ayurvedic medicine, the roots and stems of Salacia reticulata Wight, through bioassay-guided separation. The structure of kotalanol was elucidated on the basis of chemical and physicochemical evidence to be the inner salt comprised of 1-deoxyheptosyl-3-sulfate anion and 1-deoxy-4-thio-D-arabinofuranosyl sulfonium cation. Kotalanol was found to show more potent inhibitory activity against sucrase than salacinol and acarbose.

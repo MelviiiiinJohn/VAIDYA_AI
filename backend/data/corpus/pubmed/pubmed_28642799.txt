@@ -1,0 +1,13 @@
+TITLE: Extraoral Taste Receptor Discovery: New Light on Ayurvedic Pharmacology.
+PMID: 28642799
+DOI: 10.1155/2017/5435831
+JOURNAL: Evidence-based complementary and alternative medicine : eCAM
+YEAR: 2017
+AUTHORS: Marilena Gilca; Dorin Dragos
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/28642799/
+
+ABSTRACT:
+More and more research studies are revealing unexpectedly important roles of taste for health and pathogenesis of various diseases. Only recently it has been shown that taste receptors have many extraoral locations (e.g., stomach, intestines, liver, pancreas, respiratory system, heart, brain, kidney, urinary bladder, pancreas, adipose tissue, testis, and ovary), being part of a large diffuse chemosensory system. The functional implications of these taste receptors widely dispersed in various organs or tissues shed a new light on several concepts used in ayurvedic pharmacology (dravyaguna vijnana), such as taste (rasa), postdigestive effect (vipaka), qualities (guna), and energetic nature (virya). This review summarizes the significance of extraoral taste receptors and transient receptor potential (TRP) channels for ayurvedic pharmacology, as well as the biological activities of various types of phytochemical tastants from an ayurvedic perspective. The relative importance of taste (rasa), postdigestive effect (vipaka), and energetic nature (virya) as ethnopharmacological descriptors within Ayurveda boundaries will also be discussed.

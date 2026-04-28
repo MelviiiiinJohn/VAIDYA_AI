@@ -1,0 +1,13 @@
+TITLE: Adverse events with ayurvedic medicines- possible adulteration and some inherent toxicities.
+PMID: 31641694
+DOI: 10.12688/wellcomeopenres.15096.3
+JOURNAL: Wellcome open research
+YEAR: 2019
+AUTHORS: Buddhi Paudyal; Astha Thapa; Keshav Raj Sigdel; Sudeep Adhikari; Buddha Basnyat
+KEYWORDS: Ayurvedic medicine; adulteration; alkaloids; heavy metals
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/31641694/
+
+ABSTRACT:
+Ayurvedic medicine, a traditional system of medicine practiced in the Indian subcontinent is considered to be devoid of adverse events. We report three cases which highlight the possibility of adverse events related with the use of ayurvedic products. A 35 year old woman with hepatitis took ayurvedic powder medicine and swarnabhasma (gold salt) and had her liver injury worsened, possibly due to alkaloids, and developed nephrotic syndrome, possibly due to gold salt. A 57 year old hypertensive man was taking ayurvedic medicine containing reserpine which had long been withdrawn from the allopathic system of medicine due to wide range of side effects. A 47 year old woman with rheumatoid arthritis was taking an unknown tablet containing steroid as an adulterant for 2 years and developed side effects typical of steroid excess. We would like to highlight the fact that ayurvedic medicines do have propensity to cause adverse events due to adulteration or inherent constituents like alkaloids, and hence may not always be completely safe.

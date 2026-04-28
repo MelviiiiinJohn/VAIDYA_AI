@@ -1,0 +1,17 @@
+TITLE: Pharmacoinformatics in identifying therapeutically important chemical species from Ayurvedic formulations employed in treating COVID-19 patients.
+PMID: 40555008
+DOI: 10.1016/j.jaim.2025.101161
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2025
+AUTHORS: Akash G Kendre; Akash Dey; Ramadas Maganti; Sumit Srivastava; Sanjay M Jachak; Prasad V Bharatam
+KEYWORDS: Ayurinformatics; Ayurvedic formulations; MM-GBSA; Molecular docking; Molecular dynamics; Pharmacoinformatics; Phytochemicals; SARS-CoV-2
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/40555008/
+
+ABSTRACT:
+BACKGROUND: Ayurveda provided many innovative solutions during the COVID-19 pandemic. It is important to explore the phytochemical constituents in effective Ayurvedic formulations.
+OBJECTIVE: The main aim of the work is to identify active phytoconstituents from five Ayurvedic formulations employed in treating COVID-19 patients in an Ayurvedic hospital.
+MATERIAL AND METHODS: Pharmacoinformatics technologies were employed in this study. The chemoinformatics, 3D molecular structure building, and molecular docking of 967 compounds on eight different macromolecular viral targets associated with SARS-CoV-2 were carried out using GLIDE software. Molecular dynamics simulations were also performed. SwissADME web server was employed to determine the physicochemical, lipophilicity and absorption, distribution, metabolism, and excretion (ADME) parameters.
+RESULTS: The molecular docking results indicate that quercetin-3-O-arabinoglucoside, quercetin-3,7-O-diglucoside, glycyrrhizin, calceolarioside B, mucic acid-2-gallate, protodioscin and indioside D are the phytochemicals which effectively bind to eight of the proteins of SARS-CoV-2 virus and these may be treated as new lead compounds for multi-target drug discovery for SARS-CoV-2 inhibition. MD simulations helped in identifying five leads out of seven chosen from docking analysis.
+CONCLUSION: Five Ayurvedic formulations were used to treat respiratory illnesses associated with COVID-19. Five phytoconstituents present in these formulations were identified as leads by employing pharmacoinformatics techniques.

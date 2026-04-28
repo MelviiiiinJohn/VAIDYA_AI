@@ -1,0 +1,16 @@
+TITLE: Yogic breathing and Ayurveda in aphasia: a case study.
+PMID: 24985394
+DOI: 10.1310/tsr2103-272
+JOURNAL: Topics in stroke rehabilitation
+YEAR: 2014
+AUTHORS: Bijoyaa Mohapatra; Rebecca Shisler Marshall; Jacqueline Laures-Gore
+KEYWORDS: Ayurveda; aphasia; attention; language; mood; yoga
+MESH_TERMS: Aphasia; Breathing Exercises; Female; Humans; Medicine, Ayurvedic; Middle Aged; Stroke; Stroke Rehabilitation; Treatment Outcome; Yoga
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/24985394/
+
+ABSTRACT:
+PURPOSE: We present a case study of a woman who used yogic breathing as Ayurvedic medicine in her recovery from poststroke aphasia. Ayurvedic medicine is one of the most ancient medicines of the world, but it is not widely used for aphasia rehabilitation in many Western countries. The description of this case aims to further the understanding of the benefits that this type of medicine may provide to poststroke patients living with aphasia.
+METHOD: After her stroke, the patient received brief conventional language therapy for her aphasia. At 5 weeks post stroke, she received no further conventional rehabilitation; instead, she consulted with a Vedic priest. She followed a regimen of different body manipulations, yogic breathing techniques, and ingestion of coconut oil. Cognitive and language testing was performed throughout a 3-month period while she was involved in this therapy.
+RESULTS: Overall, improvement was noted in language, visual attention, and some mood measures.
+CONCLUSION: Although case studies lead to limited conclusions, changes were observed for this individual using Ayurvedic medicine. Given the changes in language and some aspects of cognition seen in this patient, further exploration of the effectiveness of yogic breathing and Ayurvedic medicine in the treatment of poststroke aphasia is warranted.

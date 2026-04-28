@@ -1,0 +1,16 @@
+TITLE: New Approaches in Breast Cancer Therapy Through Green Nanotechnology and Nano-Ayurvedic Medicine - Pre-Clinical and Pilot Human Clinical Investigations.
+PMID: 32021173
+DOI: 10.2147/IJN.S219042
+JOURNAL: International journal of nanomedicine
+YEAR: 2020
+AUTHORS: Menka Khoobchandani; Kavita K Katti; Alice Raphael Karikachery; Velaphi C Thipe; Deepak Srisrimal; Darsha Kumar Dhurvas Mohandoss; Rashmi Dhurvas Darshakumar; Chintamani M Joshi; Kattesh V Katti
+KEYWORDS: NSB; Nano Swarna Bhasma; gold nanoparticles; mangiferin; mango peel; pilot clinical; triple negative breast tumor
+MESH_TERMS: Administration, Oral; Adult; Animals; Breast Neoplasms; Cell Line, Tumor; Female; Gold; Green Chemistry Technology; Humans; India; Mangifera; Medicine, Ayurvedic; Metal Nanoparticles; Mice, SCID; Middle Aged; Nanotechnology; Treatment Outcome; Xanthones; Xenograft Model Antitumor Assays; Young Adult
+PUBLICATION_TYPES: Journal Article; Multicenter Study; Randomized Controlled Trial
+URL: https://pubmed.ncbi.nlm.nih.gov/32021173/
+
+ABSTRACT:
+PURPOSE: The overarching objective of this investigation was to investigate the intervention of green nanotechnology to transform the ancient holistic Ayurvedic medicine scientifically credible through reproducible formulations and rigorous pre-clinical/clinical evaluations.
+METHODS: We provide, herein, full details: (i) on the discovery and full characterization of gold nanoparticles-based Nano Swarna Bhasma (henceforth referred to as NSB drug); (ii) In vitro anti-tumor properties of NSB drug in breast tumor cells; (iii) pre-clinical therapeutic efficacy studies of NSB drug in breast tumor bearing SCID mice through oral delivery protocols and (iv) first results of clinical translation, from mice to human breast cancer patients, through pilot human clinical trials, conducted according to the Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homoeopathy (abbreviated as AYUSH) regulatory guidelines of the Government of India in metastatic breast cancer patients.
+RESULTS: The preclinical in vitro and in vivo investigations, in breast tumor bearing mice, established unequivocally that the NSB Nano-Ayurvedic medicine-gold nanoparticles-based drug is highly effective in controlling the growth of breast tumors in a dose dependent fashion in vivo. These encouraging pre-clinical results prompted us to seek permission from the Indian Government's holistic medicine approval authority, AYUSH, for conducting clinical trials in human patients. Patients treated with the NSB drug capsules along with the "standard of care treatment" (Arm B) exhibited 100% clinical benefits when compared to patients in the treatment Arm A, thus indicating the tremendous clinical benefits of NSB drug in adjuvant therapy.
+CONCLUSION: We have succeeded in clinically translating, from mice to humans, in using proprietary combinations of gold nanoparticles and phytochemicals to develop the Nano-Ayurvedic drug: Nano Swarna Bhasma (NSB), through innovative green nanotechnology, for treating human metastatic breast cancer patients.

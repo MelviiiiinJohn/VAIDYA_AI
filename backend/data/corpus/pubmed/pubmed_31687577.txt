@@ -1,0 +1,13 @@
+TITLE: Fluorescent carbon dots driven from ayurvedic medicinal plants for cancer cell imaging and phototherapy.
+PMID: 31687577
+DOI: 10.1016/j.heliyon.2019.e02483
+JOURNAL: Heliyon
+YEAR: 2019
+AUTHORS: Ramhari Meena; Ranvir Singh; Gobinath Marappan; Garima Kushwaha; Narendra Gupta; Rekhraj Meena; Jay Prakash Gupta; Raja Ram Agarwal; Nighat Fahmi; Omkar Singh Kushwaha
+KEYWORDS: Ayurveda; Biomedical engineering; Cancer; Cancer research; Chemical engineering; Imaging; Materials application; Materials characterization; Materials chemistry; Materials processing; Materials science; Materials synthesis; Medical imaging; Medicinal plants; Nano-dots; Nanomaterials; Nanotechnology; Plant biology; Surface chemistry; Therapy
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/31687577/
+
+ABSTRACT:
+Ayurveda based nanomaterials are recently conceptualized phenomena for biomedical applications especially for imaging and treatment of in vitro cancer cell. Wide range florescent (blue to red emission) quantum dots are versatile materials for imaging and sensing applications. Various procedures and precursors of fluorescent carbon quantum dots (CQDs) are well established and documented in the literature. However, expensive precursors and production, and time consuming process limit their economical design that need to be addressed. Herein, we report a cost effective simple route for fluorescent CQDs by using affordable ayurvedic plant's precursors such as Azadirachta Indica, OcimumTenuiflorum and Tridax Procumbens. Obtained quantum dots from ayurvedic plant leaves namely CQDs-1 (AzadirachtaIndica), CQDs-2 (OcimumTenuiflorum) and CQDs-3 (TridaxProcumbens) showed homogeneous size distribution (∼6-12 nm) and green fluorescent nature, average photo-stability, biocompatibility (more than 85 %), cancer cell imaging and promising phototherapy for cancer and bacterial cell lines.

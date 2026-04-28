@@ -1,0 +1,13 @@
+TITLE: A comprehensive review on technological advancements for sensor-based Nadi Pariksha: An ancient Indian science for human health diagnosis.
+PMID: 38815517
+DOI: 10.1016/j.jaim.2024.100958
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2024
+AUTHORS: Mrunal Fatangare; Sukhada Bhingarkar
+KEYWORDS: Ayurveda; Kapha analysis; Nadi Pariksha; Pitta; Pulse examination; Pulse sensors; Vata
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/38815517/
+
+ABSTRACT:
+Nadi Pariksha is a significant, rather symbolic term for Ayurveda. Ancient Ayurvedic literature has prominently stated its importance in the judgment of Tridoshas (Vata, Pitta, and Kapha) which are the base of ailment diagnosis and prediction. The knowledge about Nadi Pariksha is uncovered in various ancient Ayurvedic literature like Ravansamhita, Bhavprakash, Nadivigyan by Kanad, Sharangdhar, and Yogratnakar. The various Nadi parameters are indicative of the diagnosis of diseases. These techniques were used as popular diagnostic tools in Indian culture from ancient days. Still, nowadays, these are not being used explicitly due to the lack of expertise, so it is necessary to establish their results once gained so that they can be used along with technical aspects in today's era. Ayurveda believes that all the elements of the Universe are present in any human body in minute, proportionate quantity, and the Nadi represents these elements, that is, Vata, Pitta, and Kapha (VPK). To facilitate the Nadi Pariksha using appropriate sensors may help the Ayurveda practitioners diagnose Prakriti and predict some diseases, making the Nadi Pariksha more reliable and faster. This review paper lists, 2 books and 67 research papers, mostly from countries like India, China, Japan, Korea, etc., from various reputed databases. The review primarily concentrates on six research themes: sensors and devices used for Nadi signal acquisition, signal pre-processing methods, feature extraction methods, feature selection approaches, classification practices, diseases diagnosed, and results attained. The paper also reviews the challenges in implementing the automated Nadi Pariksha with technological aid, which is a necessity of this period and is a very vibrant research arena. Yet significant work remains to be done, like bridging the gaps between technical and commercial development, and the procedure standardization is also required.

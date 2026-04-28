@@ -1,0 +1,13 @@
+TITLE: The effect of Shirodhara on essential hypertension: Systematic review and meta-analysis.
+PMID: 40104342
+DOI: 10.4103/jehp.jehp_464_24
+JOURNAL: Journal of education and health promotion
+YEAR: 2025
+AUTHORS: Meenakshi Khapre; Dhanlika Dhanlika; Sriloy Mohanty; Amrita Mehndiratta
+KEYWORDS: Ayurveda; Shirodhara; blood pressure; essential hypertension; meta-analysis
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/40104342/
+
+ABSTRACT:
+Essential hypertension, a common multifactorial condition, is a significant public health concern. In India, the prevalence of hypertension is high, with estimates indicating a rising trend. Shirodhara, an Ayurvedic therapy, has exhibited the potential for stress reduction and relaxation. Thus, the review investigates the effect of Shirodhara on systolic and diastolic blood pressure and its impact on clinical symptoms like palpitation, insomnia, giddiness, fatigue, and headache in essential hypertensive patients. We searched PubMed, Embase, Scopus, Google Scholar, and Shodhganga, Web of Science search for this systematic review and meta-analysis from inception to June 2023. Evidence from RCTs was synthesized as a standardized mean difference (SMDs) for systolic and diastolic blood pressure, comparing participants who received Shirodhara intervention along with Ayurveda medication and those who received only Ayurveda medication. The Revised Cochrane Risk of Bias tool for randomized control trials (RoB-2) was used for the quality assessment of randomized control trials. Analysis was done using Medcalc software. The comparison table is provided for the percentage of relief in clinical symptoms in both groups. Out of four RCTs, only three were included for quantitative analysis, which mentioned the mean and standard deviation of systolic and diastolic blood pressure. Meta-analyses revealed the effects of Shirodhara on systolic blood pressure (n = 100), the mean difference (MD) was - 1.257 mmHg, (2.660-0.145), I 2 = 89.3%, and diastolic blood pressure (n = 100) MD was - 0.40 mmHg, (-0.79-0.01) I 2 = 0. The percentage of relief in clinical symptoms was notably higher in the Shirodhara and Ayurveda groups than in the Ayurvedic drug group. Shirodhara lowered diastolic blood pressure significantly, but it has low clinical value. Shirodhara's effect on systolic blood pressure remained unclear. Relief in clinical symptom score was notable. Larger, well-designed research is needed to prove Shirodhara's effectiveness in hypertension management and optimize therapy methods.

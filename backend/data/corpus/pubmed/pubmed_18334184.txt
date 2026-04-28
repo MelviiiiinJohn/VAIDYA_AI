@@ -1,0 +1,12 @@
+TITLE: [Ayurvedic medicine and Chinese traditional medicine: first molecular bases].
+PMID: 18334184
+DOI: 10.1051/medsci/2008243320
+JOURNAL: Medecine sciences : M/S
+YEAR: 2008
+AUTHORS: Dominique Labie
+KEYWORDS: 
+MESH_TERMS: Clinical Trials as Topic; Drug Evaluation; Drugs, Chinese Herbal; Humans; Medicine, Ayurvedic; Medicine, Chinese Traditional; Multicenter Studies as Topic; Plant Extracts
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/18334184/
+
+ABSTRACT:

@@ -1,0 +1,13 @@
+TITLE: Delivery of antiinflammatory nutraceuticals by nanoparticles for the prevention and treatment of cancer.
+PMID: 20654584
+DOI: 10.1016/j.bcp.2010.07.021
+JOURNAL: Biochemical pharmacology
+YEAR: 2010
+AUTHORS: Hareesh B Nair; Bokyung Sung; Vivek R Yadav; Ramaswamy Kannappan; Madan M Chaturvedi; Bharat B Aggarwal
+KEYWORDS: 
+MESH_TERMS: Animals; Anti-Inflammatory Agents; Anticarcinogenic Agents; Chemistry, Pharmaceutical; Dietary Supplements; Humans; Inflammation; Nanoparticles; Neoplasms
+PUBLICATION_TYPES: Journal Article; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/20654584/
+
+ABSTRACT:
+Extensive research within the last two decades has revealed that most chronic illnesses, including cancer, diabetes, and cardiovascular and pulmonary diseases, are mediated through chronic inflammation. Thus, suppressing chronic inflammation has the potential to delay, prevent, and even treat various chronic diseases, including cancer. Various nutraceuticals from fruits, vegetables, vitamins, spices, legumes, and traditional Chinese and Ayurvedic medicine have been shown to safely suppress proinflammatory pathways; however, their low bioavailability in vivo limits their use in preventing and treating cancer. We describe here the potential of nanotechnology to fill this gap. Several nutraceuticals, including curcumin, green tea polyphenols, coenzyme Q, quercetin, thymoquinone and others, have been packaged as nanoparticles and proven to be useful in "nanochemoprevention" and "nano-chemotherapy".

@@ -1,0 +1,17 @@
+TITLE: Antioxidant Studies of One Ayurvedic Medicine, Srikhandasavam.
+PMID: 40061773
+DOI: 10.4103/jpbs.jpbs_990_24
+JOURNAL: Journal of pharmacy & bioallied sciences
+YEAR: 2024
+AUTHORS: Kondamma Sanapati; J Kalaivannan; Sumathi Jones; C S Janaki; Dhastagir Sheriff; K Prabhu; Deepalakkshmi Balakrishnan; Angelin D Selvam
+KEYWORDS: ABTS; DPPH; FRAP; Srikhandasavam; antioxidant; ayurvedic
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/40061773/
+
+ABSTRACT:
+BACKGROUND: Shrikhandasavam is a wellknown Ayurvedic medication intended to cure the negative effects of alcohol and other intoxicating drugs, such as hangovers, as well as related issues like as headaches, alcohol intoxication, indigestion, and so on. It also regulates insanity and other disorders caused by induced pita.
+AIM: The current work uses established techniques to test the antioxidant activity for one Ayurvedic drug, Srikhandasavam, which is used to treat alcoholism and preserve the liver.
+METHODS: The antioxidant assay was performed through ABTS (2,2'-azino-bis (3ethylbenzothiazoline6sulphonic acid), DPPH (2, 2diphenyl1 picryl hydrazyl, and FRAP (Ferric reducing antioxidant potential).
+RESULTS: It was discovered that Srikhandasavam produced outstanding results at extremely low doses in the FRAP experiment when compared to the ABTS and DPPH assays, which revealed modest antioxidant activity of the drug.
+CONCLUSION: These findings clearly show the antioxidant properties of Srikhandasavam, demonstrating its therapeutic benefits.

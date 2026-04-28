@@ -1,0 +1,12 @@
+TITLE: Lead poisoning secondary to unprescribed ayurvedic medicine intake.
+PMID: 33127713
+DOI: 10.1136/bcr-2020-238576
+JOURNAL: BMJ case reports
+YEAR: 2020
+AUTHORS: Uday Yanamandra; Venkatesan Somasundaram; Rajat Bahl; Suman Kumar Pramanik
+KEYWORDS: complementary medicine; general guidance on prescribing; toxicology; vitamins and supplements
+MESH_TERMS: Adult; Humans; Lead Poisoning; Male; Medicine, Ayurvedic
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/33127713/
+
+ABSTRACT:

@@ -1,0 +1,13 @@
+TITLE: [Computer evaluation of hidden potential of phytochemicals of medicinal plants of the traditional Indian ayurvedic medicine].
+PMID: 25978395
+DOI: 10.18097/PBMC20156102286
+JOURNAL: Biomeditsinskaia khimiia
+YEAR: 2015
+AUTHORS: A A Lagunin; D S Druzhilovsky; A V Rudik; D A Filimonov; D Gawande; K Suresh; R Goel; V V Poroikov
+KEYWORDS: Ayurveda; PASS; PharmaExpert; SAR; biological activity; computational prediction; medicinal plants; phytocomponents
+MESH_TERMS: Animals; Antidepressive Agents; Curcuma; Databases, Factual; Drug Evaluation, Preclinical; Humans; Medicine, Ayurvedic; Mice; Passiflora; Phytochemicals; Plant Extracts; Plants, Medicinal; Reproducibility of Results; Software
+PUBLICATION_TYPES: English Abstract; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/25978395/
+
+ABSTRACT:
+Applicability of our computer programs PASS and PharmaExpert to prediction of biological activity spectra of rather complex and structurally diverse phytocomponents of medicinal plants, both separately and in combinations has been evaluated. The web-resource on phytochemicals of 50 medicinal plants used in Ayurveda was created for the study of hidden therapeutic potential of Traditional Indian Medicine (TIM) (http://ayurveda.pharmaexpert.ru). It contains information on 50 medicinal plants, their using in TIM and their pharmacology activities, also as 1906 phytocomponents. PASS training set was updated by addition of information about 946 natural compounds; then the training procedure and validation were performed, to estimate the quality of PASS prediction. It was shown that the difference between the average accuracy of prediction obtained in leave-5%-out cross-validation (94,467%) and in leave-one-out cross-validation (94,605%) is very small. These results showed high predictive ability of the program. Results of biological activity spectra prediction for all phytocomponents included in our database are in good correspondence with the experimental data. Additional kinds of biological activity predicted with high probability provide the information about most promising directions of further studies. The analysis of prediction results of sets of phytocomponents in each of 50 medicinal plants was made by PharmaExpert software. Based on this analysis, we found that the combination of phytocomponents from Passiflora incarnata may exhibit nootropic, anticonvulsant and antidepressant effects. Experiments carried out in mice models confirmed the predicted effects of Passiflora incarnata extracts.

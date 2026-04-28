@@ -1,0 +1,16 @@
+TITLE: Ayurvedic Treatment in the Rehabilitation of Ischemic Stroke Patients in India: A Randomized Controlled Trial (RESTORE) - Findings from the Process Evaluation.
+PMID: 40652927
+DOI: 10.1159/000547133
+JOURNAL: Cerebrovascular diseases (Basel, Switzerland)
+YEAR: 2026
+AUTHORS: Pheba Susan Raju; Shweta Jain Verma; Aneesh Dhasan; Deepti Arora; Jeyaraj Durai Pandian; Vivek Nambiar; Sunil Narayan; Veena Babu; Meenakshi Sharma; Padmavathy Narayanan Sylaja
+KEYWORDS: Ayurvedic rehabilitation; Ischemic stroke; Physiotherapy; Process evaluation
+MESH_TERMS: Humans; India; Medicine, Ayurvedic; Stroke Rehabilitation; Treatment Outcome; Male; Female; Middle Aged; Recovery of Function; Aged; Ischemic Stroke; Physical Therapy Modalities; Time Factors; Adult; Functional Status; Qualitative Research
+PUBLICATION_TYPES: Journal Article; Randomized Controlled Trial; Multicenter Study
+URL: https://pubmed.ncbi.nlm.nih.gov/40652927/
+
+ABSTRACT:
+INTRODUCTION: The RESTORE trial was the first randomized controlled trial comparing two systems of medicine in stroke. The trial studied about the safety and efficacy of ayurvedic rehabilitative treatment in comparison with conventional physiotherapy in stroke rehabilitation across North and South India. The results showed that ayurvedic rehabilitative treatment was not superior to conventional physiotherapy for improving sensorimotor recovery in ischemic stroke patients, but it was safe to use. The process evaluation assessed the implementation of the trial and its specific rehabilitation effects.
+METHODS: A mixed methods approach, incorporating qualitative in-depth interviews and quantitative data derived from case report forms and activity logs, was employed. Thirty-eight interviews of patient-caregiver dyads and health professionals were conducted. Thematic analysis of qualitative data was done with RE-AIM and realist models. The RE-AIM model aimed to evaluate the reach, effectiveness, adoption, implementation, and maintenance of the RESTORE trial. The context-mechanism-outcome configuration was used as the main structure for realist analysis.
+RESULTS: Participants in the intervention (ayurvedic rehabilitative treatment) and control (physiotherapy) groups experienced advantages from the therapy, like improved mobility. In addition, the intervention group reported enhanced emotional stability and pain relief compared to the control group. Participants, particularly from South India, found ayurveda therapies more acceptable. In this study, three key reasons were identified for ayurvedic rehabilitative therapy not outperforming conventional physiotherapy. First, a standard ayurveda treatment protocol may not suit every patient as ayurveda emphasizes individualized care. Second, certain treatments like nasya were excluded due to safety concerns for stroke patients, likely affecting outcomes. Lastly, a 1-month duration of ayurveda treatment may be too short to enhance stroke recovery.
+CONCLUSION: This process evaluation suggests the need for further studies with a revised protocol that may lead to an important step in integrating ayurveda and physiotherapy in stroke rehabilitation in India.

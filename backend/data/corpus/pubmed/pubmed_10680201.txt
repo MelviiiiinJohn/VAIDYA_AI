@@ -1,0 +1,13 @@
+TITLE: Ayurvedic medicine and arthritis.
+PMID: 10680201
+DOI: 10.1016/s0889-857x(05)70127-7
+JOURNAL: Rheumatic diseases clinics of North America
+YEAR: 2000
+AUTHORS: A Chopra
+KEYWORDS: 
+MESH_TERMS: Arthritis; Humans; Medicine, Ayurvedic
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/10680201/
+
+ABSTRACT:
+The fundamental principles of Ayurveda are briefly reviewed. The ancient classification of arthritis is described along with the comparisons to the modern system. Though the diagnosis is historical and clinical, it is based on the tridosha hypothesis. The Ayurvedic pathogenesis links arthritis to the gut. Management chiefly consists of diet and lifestyle changes, the panchkarma process, and herbal drugs. The rasayana concept of immunomodulation is introduced. Clinical ethno-validation of the ancient therapy is necessary to meet the modern requirements and set up an interface with modern medicine.

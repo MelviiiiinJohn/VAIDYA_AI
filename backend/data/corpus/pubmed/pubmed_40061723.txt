@@ -1,0 +1,17 @@
+TITLE: The GC MS Study of One Ayurvedic Formulation, Navayasa Churnam.
+PMID: 40061723
+DOI: 10.4103/jpbs.jpbs_876_24
+JOURNAL: Journal of pharmacy & bioallied sciences
+YEAR: 2024
+AUTHORS: Aparna Sudhan; K Prabhu; Sumathi Jones; C S Janaki; Dhastagir Sheriff; Mudiganthi R Rao; Muttevi H Kumar; Deepalakkshmi Balakrishnan; M Shresht
+KEYWORDS: Asarone; GC MS; Navayasa Churnam; ayurvedic; n-Pentadecanol; piperine
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/40061723/
+
+ABSTRACT:
+BACKGROUND: Navayasa Churnam is an Ayurvedic medicine traditionally used to treat anemia, heart diseases, skin disorders, piles, and jaundice.
+AIM: The present study involves GC-MS analysis of Navayasa Churnam, an Ayurvedic medicine traditionally used to treat anemia, heart diseases, skin disorders, piles, and jaundice.
+METHODS: The Churnam was sourced from a reputable Ayurvedic vendor in Chennai, India, and prepared according to standard protocols. The medicine was then analyzed to identify its bioactive compounds.
+RESULTS: The GC-MS analysis revealed several key compounds, including Asarone, known for its sedative and antioxidant properties; 17-Octadecynoic acid methyl ester, with potential anti-inflammatory effects; n-Pentadecanol, recognized for its antimicrobial activity; and Chloroacetic acid pentadecyl ester, which may possess antiviral properties. Additional compounds identified include n-Butyl cinnamate, noted for its anti-inflammatory and antioxidant effects; Chloroacetic acid tetradecyl ester, which might offer antimicrobial benefits; and 2-ynyl o-anisate, known for its analgesic properties. Piperine, which enhances the bioavailability of other compounds and has anti-inflammatory effects, was also detected. Other notable compounds are Z-10-Methyl-11-tetradecen-1-ol propionate, Carnosic acid, and Ethyl iso-allocholate.
+CONCLUSION: The identification of these compounds supports the traditional therapeutic uses of Navayasa Churnam and underscores the importance of integrating modern analytical techniques with traditional knowledge to validate and enhance herbal remedies.

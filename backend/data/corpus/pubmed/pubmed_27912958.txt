@@ -1,0 +1,16 @@
+TITLE: A systematic review of the Ayurvedic medicinal herb Bacopa monnieri in child and adolescent populations.
+PMID: 27912958
+DOI: 10.1016/j.ctim.2016.09.002
+JOURNAL: Complementary therapies in medicine
+YEAR: 2016
+AUTHORS: James D Kean; Luke A Downey; Con Stough
+KEYWORDS: ADHD; Ayurveda; Bacopa; Cognition; Complementary medicine; Paediatric
+MESH_TERMS: Adolescent; Attention Deficit Disorder with Hyperactivity; Bacopa; Child; Clinical Trials as Topic; Cognition; Humans; Medicine, Ayurvedic; Plant Extracts; Plants, Medicinal
+PUBLICATION_TYPES: Journal Article; Systematic Review
+URL: https://pubmed.ncbi.nlm.nih.gov/27912958/
+
+ABSTRACT:
+OBJECTIVES: Clinicians utilise critical research to advance their knowledge when prescribing standard and alternative therapies for developmental disorders. Recent research has reported that the traditional Ayurvedic medicine Bacopa monnieri may improve cognitive outcomes in adult populations; however, few studies have investigated its benefits in younger cohorts. The aim of the current review is to systematically assess and critically summarize clinical trial outcomes and safety of Bacopa and its effects on the cognition and behaviour in children and adolescents.
+METHOD: PubMed, Scopus, Cochrane Library, Google and CINAHL were searched up to August 2015 for trials investigating Bacopa monnieri in child and adolescent populations. There were no restrictions in study design. Cognitive and behavioural outcomes were grouped into validated constructs and effect sizes were calculated for all significant data to allow for direct comparisons.
+RESULTS: Five studies met inclusion criteria for this review. The results demonstrated significant consistent improvements in the language behaviour cognitive domain and in a number of the memory sub-domains. Significant improvements were also seen in hyperactivity and attention-deficit domains. Overall outcome data demonstrated small to medium effect sizes (mean d=0.42). Safety and tolerability data was well reported for 80% of studies with only 2.3% of all participants reporting mild side-effects.
+CONCLUSION: This review highlights the safe use of Bacopa monnieri in child and adolescent populations for improving elements of cognition as well as behaviour and attention-deficit domains. However, there is a significant need for replicated study designs and stringent statistical analysis to validate these outcomes.

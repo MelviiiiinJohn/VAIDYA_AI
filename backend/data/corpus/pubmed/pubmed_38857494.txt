@@ -1,0 +1,18 @@
+TITLE: In Silico Approaches to Polyherbal Synergy: Protocol for a Scoping Review.
+PMID: 38857494
+DOI: 10.2196/56646
+JOURNAL: JMIR research protocols
+YEAR: 2024
+AUTHORS: Anjana Chandhiruthil Sathyan; Pramod Yadav; Prashant Gupta; Arun Kumar Mahapathra; Ruknuddin Galib
+KEYWORDS: Ayurveda; Ayurveda system; Ayurvedic medicine; Ayurvedic treatment; computer-aided drug design; herbal; herbal drug; in silico methodology; pharmacodynamic; pharmacology; polyherbal formulation; scoping review
+MESH_TERMS: Computer Simulation; Humans; Medicine, Traditional; Plants, Medicinal; Phytochemicals; Scoping Reviews as Topic
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/38857494/
+
+ABSTRACT:
+BACKGROUND: According to the World Health Organization, more than 80% of the world's population relies on traditional medicine. Traditional medicine is typically based on the use of single herbal drugs or polyherbal formulations (PHFs) to manage diseases. However, the probable mode of action of these formulations is not well studied or documented. Over the past few decades, computational methods have been used to study the molecular mechanism of phytochemicals in single herbal drugs. However, the in silico methods applied to study PHFs remain unclear.
+OBJECTIVE: The aim of this protocol is to develop a search strategy for a scoping review to map the in silico approaches applied in understanding the activity of PHFs used as traditional medicines worldwide.
+METHODS: The scoping review will be conducted based on the methodology developed by Arksey and O'Malley and the recommendations of the Joanna Briggs Institute (JBI). A set of predetermined keywords will be used to identify the relevant studies from five databases: PubMed, Embase, Science Direct, Web of Science, and Google Scholar. Two independent reviewers will conduct the search to yield a list of relevant studies based on the inclusion and exclusion criteria. Mendeley version 1.19.8 will be used to remove duplicate citations, and title and abstract screening will be performed with Rayyan software. The JBI System for the Unified Management, Assessment, and Review of Information tool will be used for data extraction. The scoping review will be reported based on the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) guidelines.
+RESULTS: Based on the core areas of the scoping review, a 3-step search strategy was developed. The initial search produced 3865 studies. After applying filters, 875 studies were short-listed for further review. Keywords were further refined to yield more relevant studies on the topic.
+CONCLUSIONS: The findings are expected to determine the extent of the knowledge gap in the applications of computational methods in PHFs for any traditional medicine across the world. The study can provide answers to open research questions related to the phytochemical identification of PHFs, criteria for target identification, strategies applied for in silico studies, software used, and challenges in adopting in silico methods for understanding the mechanisms of action of PHFs. This study can thus provide a better understanding of the application and types of in silico methods for investigating PHFs.
+INTERNATIONAL REGISTERED REPORT IDENTIFIER (IRRID): PRR1-10.2196/56646.

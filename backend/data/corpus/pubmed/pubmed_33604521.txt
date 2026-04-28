@@ -1,0 +1,14 @@
+TITLE: An Ayurvedic Herbal Extract Inhibits Streptococcus mutans Biofilm Formation and Disrupts Preformed Biofilms in vitro.
+PMID: 33604521
+DOI: 
+JOURNAL: Journal of traditional medicine & clinical naturopathy
+YEAR: 2020
+AUTHORS: Sunethra Rajapakse; Michael A Giardino; Hemantha D Kulasekara; Richard P Darveau; Ana M Chang
+KEYWORDS: Ayurvedic medicine; Biofilms; Gingivitis; Herbal; Oral health; Streptococcus mutans
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/33604521/
+
+ABSTRACT:
+OBJECTIVE: Sudantha® (SUD), a natural proprietary mixture of herbal extracts that has been incorporated into toothpaste, has been shown in two separate placebo controlled human clinical studies to promote gingival health; and reduce gingival bleeding and plaque formation. However, the herbal based anti-gingivitis mechanisms of Sudantha are not fully understood. The objective of this study was to determine the effect of Sudantha on dental plaque biofilms by investigating its effect on mono-culture biofilms of a primary colonizer, Streptococcus mutans, in vitro.
+RESULTS: This study found that SUD contributes to the maintenance of oral health through the inhibition of S. mutans biofilm formation. In addition, SUD disrupted preformed S. mutans biofilms after exposure to SUD for 4 hours. Together, this pilot data suggests the inhibition of S. mutans biofilm formation and disruption represents one potential mechanism by which the herbal extract is able to reduce the oral bacterial biofilm resulting in its effective against gingivitis and its potential use in countering biofilm associated oral disease.

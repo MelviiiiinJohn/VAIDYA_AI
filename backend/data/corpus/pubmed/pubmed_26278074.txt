@@ -1,0 +1,15 @@
+TITLE: The Effect of a Complex Multi-modality Ayurvedic Treatment in a Case of Unknown Female Infertility.
+PMID: 26278074
+DOI: 10.1159/000437376
+JOURNAL: Forschende Komplementarmedizin (2006)
+YEAR: 2015
+AUTHORS: Christian Kessler; Elmar Stapelfeldt; Andreas Michalsen; Ingrid Kowalcek; Ludwig Kronpaß; Anand Dhruva
+KEYWORDS: 
+MESH_TERMS: Adult; Female; Humans; Infertility, Female; Male; Medicine, Ayurvedic; Pregnancy; Reproductive Techniques, Assisted; Treatment Outcome
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/26278074/
+
+ABSTRACT:
+BACKGROUND: Treatment of female infertility has been growing globally in recent years. In spite of improvements in medical strategies and the improved outcomes for infertile couples, treatment attempts remain largely unsuccessful. A growing number of patients pursue complementary and alternative medicine treatment options like Ayurveda that offers a variety of inpatient and outpatient treatments for infertility.
+CASE REPORT: A case of a 38 year-old woman with infertility of unknown origin is presented. She received 18 conventional fertility treatments in 5 different fertility centers and 3 different countries. After several complications, the patient quitted conventional treatment and admitted to an Ayurvedic outpatient clinic where she received a complex Ayurvedic treatment, which included botanicals, dietary and lifestyle advice, manual therapy, yoga, and spiritual elements. The patient then became pregnant and gave birth to a healthy boy in 2012.
+CONCLUSIONS: Ayurveda may be a useful complementary option in the case of futile conventional treatment attempts in female infertility. Nevertheless, the evidence base for Ayurvedic interventions remains weak and requires well-designed clinical trials. This case raises some questions, such as whether the exposure to a large number of assisted reproduction procedures can lead to more health problems than health benefits. The Ayurvedic approach to fertility strives first to improve the health of the patient leading to a higher likelihood of pregnancy. As this is a case report, we are not able to exclude temporal factors stimulating the pregnancy. However, the chronology suggests that this approach might have been an important factor in the eventual pregnancy.

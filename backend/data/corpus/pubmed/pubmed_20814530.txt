@@ -1,0 +1,12 @@
+TITLE: Microbial content in Ayurvedic medicine.
+PMID: 20814530
+DOI: 10.4103/0974-7788.64397
+JOURNAL: International journal of Ayurveda research
+YEAR: 2010
+AUTHORS: Reshmi Sarin
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/20814530/
+
+ABSTRACT:

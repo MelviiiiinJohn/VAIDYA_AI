@@ -1,0 +1,13 @@
+TITLE: Healthcare the Ayurvedic way.
+PMID: 22864077
+DOI: 10.20529/IJME.2012.060
+JOURNAL: Indian journal of medical ethics
+YEAR: 2012
+AUTHORS: Rama Jayasundar
+KEYWORDS: 
+MESH_TERMS: Education, Medical; Ethics, Medical; Humans; India; Medicine, Ayurvedic; Physician-Patient Relations
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22864077/
+
+ABSTRACT:
+Ayurveda, the indigenous medical system of India, has integrated the concept of interconnectedness into its understanding of health and disease. It considers the human body as an indivisible whole with a network of interrelated functions, mind and consciousness, wherein a disturbance in one part will have repercussions in other parts as well. The key to health is for these factors to maintain stability since disease is seen as a perturbation in this network. Ayurvedic treatment aims not only at removal of disease, but also at the restoration of the equilibrium of bodily functions. The centuries-old science of Ayurveda, apart from being a holistic form of medicine, also clearly defines the student-teacher and doctor-patient relationship. It sets high ethical standards of professional and personal integrity for the doctor, teacher and student. In addition to being technically skilled and well-read in the science, practitioners of Ayurveda must be compassionate and empathetic. Students of Ayurveda are taught the importance of compassionate caring for patients and maintaining personal integrity.

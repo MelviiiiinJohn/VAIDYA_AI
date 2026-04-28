@@ -1,0 +1,16 @@
+TITLE: Botanical identity of plant sources of Daśamūla drugs through an analysis of published literature.
+PMID: 23929986
+DOI: 10.4103/0257-7941.113790
+JOURNAL: Ancient science of life
+YEAR: 2012
+AUTHORS: S Aparna; Devendra Kumar Ved; S Lalitha; Padma Venkatasubramanian
+KEYWORDS: Ayurveda; Daśamūla; botanical name correlation; medicinal plants; substitutes
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/23929986/
+
+ABSTRACT:
+BACKGROUND: Daśamūla (DM) is a top-traded group of medicinal plants used by the Ayurvedic industry. Through literature survey and analysis, this article has enlisted the botanical sources of DM, as correlated by several scholars. Such a list is not available from any single, earlier publication. It brings to light the confusion that exists in terms of botanical sources correlated to Ayurvedic entities. There is quite a bit of difference in the botanical correlation, parts, and substitutes reported in the different scholarly works, particularly for Pṛṣṇiparṇī, and Agnimantha. For e.g., is Uraria picta the original intended Pṛṣṇiparṇī, as the Ayurvedic Formulary of India (AFI) stipulates or is it U. lagopoidiodes or Desmodium gangeticum as other scholars report? While AFI provides two botanical correlations to Agnimantha in its two editions, namely Premna integrifolia and Clerodendrum phlomidis, other scholars correlate it to other Premna and Clerodendrum species. Why has AFI provided stem bark and whole plant as substitutes for roots of DM? Are substitutes recommended by AFI only for ecological or practical convenience or is there an Ayurvedic or pharmacological explanation for the same?
+AIM: There are many species used in the name of Daśamūla,, in this article all the species are listed out to find the differences in the usage of the drugs.
+MATERIALS AND METHODS: Ayurveda texts and lexicons along with the texts which have done correlation work were considered to arrive at a list of various species used as Dasmula.
+RESULTS AND CONCLUSION: Since neither the methodology nor the logic behind the correlation have been discussed in these scholarly works, including the AFI, the same is not available for analysis or scrutiny. Such a list as provided in this article can form an essential base for a much needed systematic approach at etymological analysis, botanical correlation, and further scientific work to establish legitimacy of substitutes prescribed.

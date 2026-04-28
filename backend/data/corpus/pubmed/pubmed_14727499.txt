@@ -1,0 +1,13 @@
+TITLE: Ayurveda for diabetes mellitus: a review of the biomedical literature.
+PMID: 14727499
+DOI: 
+JOURNAL: Alternative therapies in health and medicine
+YEAR: 2004
+AUTHORS: Charles Elder
+KEYWORDS: 
+MESH_TERMS: Diabetes Mellitus; Diet Therapy; Health Promotion; Holistic Health; Humans; Medicine, Ayurvedic; Meditation; Patient Education as Topic; Plants, Medicinal; Research Design; Yoga
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/14727499/
+
+ABSTRACT:
+Diabetes mellitus is a condition that is extremely serious from both clinical and public health standpoints. The traditional healthcare system of India, Ayurveda, offers a balanced and holistic multi-modality approach to treating this disorder. Many Ayurvedic modalities have been subjected to empirical scientific evaluation, but most such research has been done in India, receiving little attention in North America. This paper offers a review of the English language literature related to Ayurveda and diabetes care, encompassing herbs, diet, yoga, and meditation as modalities that are accessible and acceptable to Western clinicians and patients. There is a considerable amount of data from both animal and human trials suggesting efficacy of Ayurvedic interventions in managing diabetes. However, the reported human trials generally fall short of contemporary methodological standards. More research is needed in the area of Ayurvedic treatment of diabetes, assessing both whole practice and individual modalities.

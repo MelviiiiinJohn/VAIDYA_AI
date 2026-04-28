@@ -1,0 +1,13 @@
+TITLE: Standardization of Ajmodadi churna, a polyherbal formulation.
+PMID: 21808548
+DOI: 10.4103/0974-8490.62957
+JOURNAL: Pharmacognosy research
+YEAR: 2010
+AUTHORS: Neeraj K Sriwastava; C S Shreedhara; H N Aswatha Ram
+KEYWORDS: Ajmodadi churna; physico-chemical; polyherbal formulation; standardization
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/21808548/
+
+ABSTRACT:
+Standardization of herbal formulations is essential in order to assess the quality of drugs, based on the concentration of their active principles. This article reports on standardization of Ajmodadi churna, a polyherbal ayurvedic medicine used as a carminative and an antispasmodic, and is a strong wormifuge, and helps in all painful conditions like sciatica and stiffness in back and also restores normal digestive functions. Ajmodadi churna was prepared as per Ayurvedic Formulary of India. In-house preparation and the marketed drug have been standardized on the basis of organoleptic characters, physical characteristics, and physico-chemical properties. The set parameters were found to be sufficient to evaluate the churna and can be used as reference standards for the quality control/quality assurance laboratory of a Pharmaceutical house.

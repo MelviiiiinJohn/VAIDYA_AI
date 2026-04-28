@@ -1,0 +1,13 @@
+TITLE: Gut microbiota: One of the new frontiers for elucidating fundamentals of Vipaka in Ayurveda.
+PMID: 32398906
+DOI: 10.4103/ayu.AYU_210_18
+JOURNAL: Ayu
+YEAR: 2019
+AUTHORS: Anagha Vishwas Ranade; Amey Shirolkar; Sharad Daulatrao Pawar
+KEYWORDS: Gut microbiota; Vipaka; pharmacokinetics
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/32398906/
+
+ABSTRACT:
+With the increasing resurgence of Ayurvedic medicine in recent years, a lot of focus is laid on pharmacokinetics of herbs in arresting disease pathology. Ayurveda has enlisted some fundamentals in relation to drug pharmacokinetics, namely Rasa (perception), Virya (potency), Vipaka (postdigestive effect), Guna (properties), and Prabhava (special effect). In recent years, research has emphasized the role of gut microbiota in human health and metabolic processes. A thorough review was done to understand the role of microbiota in drug metabolism if any. The holistic mechanism of gut microbiota coincides to some extent, with the doctrines of Ayurveda in the context of pharmacodynamics and pharmacokinetics. This discussion is a thought put forth with an aim to elucidate the concept of Vipaka vis-a-vis gut microbiota functions.

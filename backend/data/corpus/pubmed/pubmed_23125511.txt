@@ -1,0 +1,17 @@
+TITLE: Adjunct therapy of Ayurvedic medicine with anti tubercular drugs on the therapeutic management of pulmonary tuberculosis.
+PMID: 23125511
+DOI: 10.4103/0975-9476.100180
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2012
+AUTHORS: P K Debnath; Jaydeb Chattopadhyay; Achintya Mitra; Anjan Adhikari; Mirza Samsur Alam; S K Bandopadhyay; Jayram Hazra
+KEYWORDS: Adjunct therapy; Ayurveda; anti-tubercular drugs; tuberculosis
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/23125511/
+
+ABSTRACT:
+BACKGROUND: Pulmonary tuberculosis (PTB) is an age old disease described in Vedic Medicine as 'Yakshma'. Later on, in Ayurveda it earned a prefix and found way into mythology as 'Rajayakshma'. After the discovery of streptomycin, the therapeutic management of PTB received a major breakthrough. The treatment module changed remarkably with the formulation of newer anti-tubercular drugs (ATD) with appreciable success. Recent resurgence of PTB in developed countries like United States posed a threat to the medical community due to resistant strains. Consequently, WHO looked toward traditional medicine. Literature reveals that Ayurvedic treatment of PTB was in vogue in India before the introduction of ATD with limited success. Records show that 2766 patients of PTB were treated with Ayurvedic drugs in a tertiary care hospital in Kolkata in the year 1933-1947.
+OBJECTIVES: To evaluate the toxicity reduction and early restoration by adjunct therapy of Ayurvedic drugs by increasing the bio-availability of ATDs.
+MATERIALS AND METHODS: In the present study, treatment response of 99 patients treated with ATD as an adjunct with Aswagandha (Withania somnifera) and a multi-herbal formulation described in Chikitsa-sthana of Charaka samhita i.e. Chyawanprash were investigated. Hematological profile, sputum bacterial load count, immunoglobulin IgA and IgM, blood sugar, liver function test, serum creatinine were the assessed parameters besides blood isoniazid and pyrazinamide, repeated after 28 days of treatment.
+RESULTS: The symptoms abated, body weight showed improvement, ESR values were normal, there was appreciable change in IgA and IgM patterns and significantly increased bioavailability of isoniazid and pyrazinamide were recorded.
+CONCLUSION: This innovative clinical study coupled with empowered research may turn out to be promising in finding a solution for the treatment of PTB.

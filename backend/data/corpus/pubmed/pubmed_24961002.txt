@@ -1,0 +1,13 @@
+TITLE: [The traditional Ayurvedic medicine about pseudo-doctoring as exemplified by "Charaka Samhita"].
+PMID: 24961002
+DOI: 
+JOURNAL: Problemy sotsial'noi gigieny, zdravookhraneniia i istorii meditsiny
+YEAR: 2014
+AUTHORS: M A Subotiyalov; V D Druhinin; T S Sorokina
+KEYWORDS: 
+MESH_TERMS: History, Ancient; Humans; India; Medicine, Ayurvedic; Physicians
+PUBLICATION_TYPES: English Abstract; Historical Article; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/24961002/
+
+ABSTRACT:
+The article considers the findings about pseudo-doctoring represented in one of the most ancient medical sources on our planet--treatise "Charaka Samhita" (Carakasamhitā). This treatise is the most important text of Ayurveda, a traditional medical system developed in the Hindustan sub-continent during millenniums.

@@ -1,0 +1,16 @@
+TITLE: Correlating traditional Ayurvedic and modern medical perspectives on cancer: results of a qualitative study.
+PMID: 24341342
+DOI: 10.1089/acm.2013.0259
+JOURNAL: Journal of alternative and complementary medicine (New York, N.Y.)
+YEAR: 2014
+AUTHORS: Anand Dhruva; Frederick M Hecht; Christine Miaskowski; Ted J Kaptchuk; Gerard Bodeker; Donald Abrams; Vasant Lad; Shelley R Adler
+KEYWORDS: 
+MESH_TERMS: Attitude of Health Personnel; Health Personnel; Humans; Interviews as Topic; Medicine, Ayurvedic; Neoplasms; Qualitative Research
+PUBLICATION_TYPES: Journal Article; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/24341342/
+
+ABSTRACT:
+OBJECTIVE: To characterize Ayurvedic perspectives on the etiopathogenesis and supportive treatments for a biomedical diagnosis of cancer.
+METHODS: Hour-long, digitally recorded interviews were conducted with 10 experienced Ayurvedic clinicians, transcribed verbatim, and analyzed using techniques of qualitative thematic analysis.
+RESULTS: Four major themes were identified. The Ayurvedic description of the pathophysiology of cancer uses traditional concepts translated into a modern context. Although the biomedical treatment of cancer is considered valuable, from an Ayurvedic perspective it results in degeneration and depletion. In cases where biomedical treatment of cancer is not feasible, an Ayurvedic approach focusing on strengthening digestion, eliminating toxins, reducing tumor growth, and improving tissue metabolism is useful. An Ayurvedic approach to cancer supportive care focuses on restoring equilibrium, building strength, and rejuvenation.
+CONCLUSION: Ayurvedic medicine offers a unique perspective on the biomedical diagnosis of cancer that emphasizes restoring wholeness, uses natural remedies, includes a focus on emotional health, and emphasizes prevention strategies.

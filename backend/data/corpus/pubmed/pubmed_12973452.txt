@@ -1,0 +1,13 @@
+TITLE: Beginnings of drug therapy: drug therapy in ancient India.
+PMID: 12973452
+DOI: 10.1358/dnp.2003.16.6.829312
+JOURNAL: Drug news & perspectives
+YEAR: 2003
+AUTHORS: John K Borchardt
+KEYWORDS: 
+MESH_TERMS: Alkaloids; History, Ancient; Humans; India; Medicine, Ayurvedic; Plant Preparations; Religion and Medicine
+PUBLICATION_TYPES: Historical Article; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/12973452/
+
+ABSTRACT:
+Four thousand years ago, the medical knowledge of the Indian subcontinent was codified into a system called the Ayurveda. Ayurveda remains a vital system of medicine and drug therapy in India and elsewhere. Plant alkaloids are the primary active ingredients of Ayurvedic drugs. Today the pharmacologically active ingredients of many Ayurvedic medicines are being identified and their usefulness in drug therapy being determined.

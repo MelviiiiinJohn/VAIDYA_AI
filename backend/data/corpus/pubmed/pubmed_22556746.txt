@@ -1,0 +1,13 @@
+TITLE: Standardisation of the ayurvedic medicine pindataila.
+PMID: 22556746
+DOI: 
+JOURNAL: Ancient science of life
+YEAR: 1996
+AUTHORS: P T Hepsibah; M P Rosamma; N B Prasad; P S Kumar
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22556746/
+
+ABSTRACT:
+Pinda Taila is a medicated oil used Ayurveda for vaatharakta, the aim of the present study is to fix physicochemical standards for the above Taila. Though the analytical values can be as preliminary reference standards, these values are mostly related to the purity of the sesame oil, the thin layer chromatography (TLC) studies of the Taila are more useful to detect the presence of single drugs present in panda Taila.

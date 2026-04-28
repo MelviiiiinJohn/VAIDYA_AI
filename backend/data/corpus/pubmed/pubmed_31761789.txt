@@ -1,0 +1,13 @@
+TITLE: Akarnan: The Stethoscope and Making of Modern Ayurveda, Bengal, c. 1894-1952.
+PMID: 31761789
+DOI: 10.1353/tech.2019.0097
+JOURNAL: Technology and culture
+YEAR: 2019
+AUTHORS: Projit Bihari Mukharji
+KEYWORDS: 
+MESH_TERMS: History, 19th Century; History, 20th Century; India; Medicine, Ayurvedic; Stethoscopes
+PUBLICATION_TYPES: Historical Article; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/31761789/
+
+ABSTRACT:
+The histories of modern medical technologies have largely been studied exclusively within the biomedical context. Yet historians of medicine have increasingly demonstrated that a number of non-biomedical therapeutic traditions-Ayurvedic and Chinese medicine to name only two-have attained their own distinctive modernity. How has the incorporation of various medical technologies affected these neo-traditional medicines? What is the relationship between technologies and the body knowledge in non-biomedical therapeutics? Do shared technologies such as the stethoscope reveal the same bodily facts in biomedical and Ayurvedic contexts? These are some of the questions explored in this article by focusing on the uptake of the stethoscope in modern Ayurvedic medicine in Bengal. In the process the article also describes the emergence of a new sonic body in modern Ayurveda.

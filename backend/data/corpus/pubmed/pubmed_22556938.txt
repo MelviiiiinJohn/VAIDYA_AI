@@ -1,0 +1,13 @@
+TITLE: Concept of chronopharmacology in ayurveda.
+PMID: 22556938
+DOI: 
+JOURNAL: Ancient science of life
+YEAR: 2000
+AUTHORS: D Arora; M Kumar
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22556938/
+
+ABSTRACT:
+Rhythmicity is a ubiquitous phenomenon. Rhythmic temporal patterns are considered and important factor in therapeutics as effective treatments should work in conjunction with body's clocks. Te concept of chronobiology is well evidenced by the cyclic alterations of dosas in the body. The Ayurvedic way of living as well as healing has been developed keeping in mind these biological clocks so as to maintain a balanced state of dosas in the present paper an attempt is made to review the ayurvedic concept of chronobiology and chronotherapy.

@@ -1,0 +1,13 @@
+TITLE: Premna integrifolia L.: A review of its biodiversity, traditional uses and phytochemistry.
+PMID: 26600661
+DOI: 10.4103/0257-7941.165624
+JOURNAL: Ancient science of life
+YEAR: 2015
+AUTHORS: Prashant Y Mali
+KEYWORDS: Ecological biodiversity; Premna integrifolia; phytochemistry; traditional uses
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/26600661/
+
+ABSTRACT:
+Premna integrifolia Linn. (Verbenaceae) is an important woody, medicinal plant and has been prominent place in Ayurveda, Siddha and Unani system of medicines. Objective of the present review is to avail the comprehensive information on ecological biodiversity, traditional uses and phytochemistry of P. integrifolia. Information of the plant was searched using various electronic databases in reference to the terms Premna integrifolia, ecological biodiversity, traditional uses and phytoconstituents of P. integrifolia along with Ayurvedic books, Indian classical texts, pharmacopoeias, journals, etc. There is an inherent difference within the three Ayurvedic Formulary of India (AFIs) published with regard to the botanical sources of Agnimanthā. Complete data of the plant has been collected manually since from the years 1947-2015 and was arranged accordingly. Available data have reports that roots of P. integrifolia are widely used for the preparation of Ayurvedic formulations like Daśamūlakvātha, Ariṣṭa, Cūrṇa and Chayawanprashavleh for the treatment of a variety of afflictions. It has also reported to have p-methoxy cinnamic acid, linalool, linoleic acid, β-sitosterol and flavone luteolin, iridoid glycoside, premnine, ganiarine and ganikarine, premnazole, aphelandrine, pentacyclic terpene betulin, caryophellen, premnenol, premna spirodiene, clerodendrin-A, etc., phytoconstituents in its various parts. There is need to validate its traditional uses, isolation and confirmation of reported phytoconstituents, biological and clinical efficacy by modern analytical and biological techniques which could be recommendation for further scientific research.

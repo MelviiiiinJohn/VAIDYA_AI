@@ -1,0 +1,17 @@
+TITLE: Ayurvedic medicine offers a good alternative to glucosamine and celecoxib in the treatment of symptomatic knee osteoarthritis: a randomized, double-blind, controlled equivalence drug trial.
+PMID: 23365148
+DOI: 10.1093/rheumatology/kes414
+JOURNAL: Rheumatology (Oxford, England)
+YEAR: 2013
+AUTHORS: Arvind Chopra; Manjit Saluja; Girish Tillu; Sanjeev Sarmukkaddam; Anuradha Venugopalan; Gumdal Narsimulu; Rohini Handa; Venil Sumantran; Ashwinikumar Raut; Lata Bichile; Kalpana Joshi; Bhushan Patwardhan
+KEYWORDS: Ayurvedic medicines; analgesics; arthritis; chondroprotective agents; drug trials; equivalence drug trials; ethnic medicine; herbal drugs; non-steroidal anti-inflammatory drugs (NSAIDs); osteoarthritis
+MESH_TERMS: Aged; Analysis of Variance; Celecoxib; Confidence Intervals; Cyclooxygenase 2 Inhibitors; Dose-Response Relationship, Drug; Double-Blind Method; Drug Administration Schedule; Female; Zingiber officinale; Glucosamine; Humans; India; Male; Medicine, Ayurvedic; Middle Aged; Osteoarthritis, Knee; Pain Measurement; Patient Selection; Plant Extracts; Pyrazoles; Range of Motion, Articular; Recovery of Function; Risk Assessment; Severity of Illness Index; Sulfonamides; Tinospora; Treatment Outcome
+PUBLICATION_TYPES: Comparative Study; Journal Article; Multicenter Study; Randomized Controlled Trial; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/23365148/
+
+ABSTRACT:
+OBJECTIVE: To demonstrate clinical equivalence between two standardized Ayurveda (India) formulations (SGCG and SGC), glucosamine and celecoxib (NSAID).
+METHODS: Ayurvedic formulations (extracts of Tinospora cordifolia, Zingiber officinale, Emblica officinalis, Boswellia serrata), glucosamine sulphate (2 g daily) and celecoxib (200 mg daily) were evaluated in a randomized, double-blind, parallel-efficacy, four-arm, multicentre equivalence drug trial of 24 weeks duration. A total of 440 eligible patients suffering from symptomatic knee OA were enrolled and monitored as per protocol. Primary efficacy variables were active body weight-bearing pain (visual analogue scale) and modified WOMAC pain and functional difficulty Likert score (for knee and hip); the corresponding a priori equivalence ranges were ±1.5 cm, ±2.5 and ±8.5.
+RESULTS: Differences between the intervention arms for mean changes in primary efficacy variables were within the equivalence range by intent-to-treat and per protocol analysis. Twenty-six patients showed asymptomatic increased serum glutamic pyruvic transaminase (SGPT) with otherwise normal liver function; seven patients (Ayurvedic intervention) were withdrawn and SGPT normalized after stopping the drug. Other adverse events were mild and did not differ by intervention. Overall, 28% of patients withdrew from the study.
+CONCLUSION: In this 6-month controlled study of knee OA, Ayurvedic formulations (especially SGCG) significantly reduced knee pain and improved knee function and were equivalent to glucosamine and celecoxib. The unexpected SGPT rise requires further safety assessment.
+TRIAL REGISTRATION: Clinical Drug Trial Registry-India, www.ctri.nic.in, CTRI/2008/091/000063.

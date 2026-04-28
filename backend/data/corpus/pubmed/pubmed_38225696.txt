@@ -1,0 +1,17 @@
+TITLE: DNA barcoding of herbal supplements on the US commercial market associated with the purported treatment of COVID-19.
+PMID: 38225696
+DOI: 10.1002/pca.3320
+JOURNAL: Phytochemical analysis : PCA
+YEAR: 2024
+AUTHORS: Calin M Harris; Diane Y Kim; Chevon R Jordan; Miranda I Miranda; Rosalee S Hellberg
+KEYWORDS: Ayurvedic medicine; DNA barcoding; herbal supplements; mislabeling; species identification
+MESH_TERMS: DNA Barcoding, Taxonomic; Dietary Supplements; United States; Plants, Medicinal; Medicine, Ayurvedic; COVID-19 Drug Treatment; Humans; Drug Contamination; DNA, Plant; SARS-CoV-2; Plant Preparations
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/38225696/
+
+ABSTRACT:
+INTRODUCTION: The COVID-19 pandemic was associated with an increased global use of traditional medicines, including Ayurvedic herbal preparations. Due to their growing demand, their processed nature, and the complexity of the global supply chain, there is an increased risk of adulteration in these products.
+OBJECTIVES: The objective of this study was to assess the use of DNA barcoding for species identification in herbal supplements on the US market associated with the Ayurvedic treatment of respiratory symptoms.
+METHODS: A total of 54 commercial products containing Ayurvedic herbs were tested with four DNA barcoding regions (i.e., rbcL, matK, ITS2, and mini-ITS2) using two composite samples per product. Nine categories of herbs were targeted: amla, ashwagandha, cinnamon, ginger, guduchi, tribulus, tulsi, turmeric, and vacha.
+RESULTS: At least one species was identified in 64.8% of products and the expected species was detected in 38.9% of products. Undeclared plant species, including other Ayurvedic herbs, rice, and pepper, were detected in 19 products, and fungal species were identified in 12 products. The presence of undeclared plant species may be a result of intentional substitution or contamination during harvest or processing, while fungal DNA was likely associated with the plant material or the growing environment. The greatest sequencing success (42.6-46.3%) was obtained with the matK and rbcL primers.
+CONCLUSION: The results of this study indicate that a combination of genetic loci should be used for DNA barcoding of herbal supplements. Due to the limitations of DNA barcoding in identification of these products, future research should incorporate chemical characterization techniques.

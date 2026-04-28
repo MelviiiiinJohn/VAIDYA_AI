@@ -1,0 +1,13 @@
+TITLE: Multi-scale mechanism of antiviral drug-alike phytoligands from Ayurveda in managing COVID-19 and associated metabolic comorbidities: insights from network pharmacology.
+PMID: 34993740
+DOI: 10.1007/s11030-021-10352-x
+JOURNAL: Molecular diversity
+YEAR: 2022
+AUTHORS: Neha Choudhary; Vikram Singh
+KEYWORDS: Antiviral drugs; Ayurveda; COVID-19; Comorbidity; Immunomodulators; Network pharmacology; SARS-CoV-2
+MESH_TERMS: Antiviral Agents; Comorbidity; Humans; Molecular Docking Simulation; Network Pharmacology; Phytochemicals; SARS-CoV-2; COVID-19 Drug Treatment
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/34993740/
+
+ABSTRACT:
+The novel coronavirus disease (COVID-19), which emerged in Wuhan, China, is continuously spreading worldwide, creating a huge burden on public health and economy. Ayurveda, the oldest healing schema of Traditional Indian Medicinal (TIM) system, is considered as a promising CAM therapy to combat various diseases/ disorders. To explore the regulatory mechanisms of 3038 Ayurvedic herbs (AHs) against SARS-CoV-2, in this study, multi-targeting and synergistic actions of constituent 34,472 phytochemicals (APCs) are investigated using a comprehensive approach comprising of network pharmacology and molecular docking. Immunomodulatory prospects of antiviral drug-alike potentially effective phytochemicals (PEPs) are presented as a special case study, highlighting the importance of 6 AHs in eliciting the antiviral immunity. By evaluating binding affinity of 292 PEPs against 24 SARS-CoV-2 proteins, we develop and analyze a high-confidence "bi-regulatory network" of 115 PEPs having ability to regulate protein targets in both virus and its host human system. Furthermore, mechanistic actions of PEPs against cardiovascular complications, diabetes mellitus and hypertension are also investigated to address the regulatory potential of AHs in dealing with COVID-19-associated metabolic comorbidities. The study further reports 12 PEPs as promising source of COVID-19 comorbidity regulators.

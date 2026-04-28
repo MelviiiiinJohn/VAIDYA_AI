@@ -1,0 +1,12 @@
+TITLE: The selling of ayurvedic medicine.
+PMID: 1984817
+DOI: 
+JOURNAL: CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne
+YEAR: 1991
+AUTHORS: B Goldman
+KEYWORDS: 
+MESH_TERMS: Diffusion of Innovation; Education, Medical, Continuing; Forecasting; Holistic Health; Humans; Marketing of Health Services; Medicine, Ayurvedic; North America; Patient Acceptance of Health Care
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/1984817/
+
+ABSTRACT:

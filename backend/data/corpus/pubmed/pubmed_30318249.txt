@@ -1,0 +1,17 @@
+TITLE: A rapid HPTLC method to estimate piperine in Ayurvedic formulations.
+PMID: 30318249
+DOI: 10.1016/j.jaim.2017.07.006
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2019
+AUTHORS: Alok K Hazra; Banti Chakraborty; Achintya Mitra; Tapas Kumar Sur
+KEYWORDS: Alkaloid; Ayurveda; HPTLC; Piper; Piperine
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/30318249/
+
+ABSTRACT:
+BACKGROUND: Trikatu, Sitopaladi, Hingavastaka, Avipattikara, Sringyadi and Talisadya are very popular Ayurvedic (churna) medicines practiced in India; however, unfortunately, they possess several quality control issues.
+OBJECTIVE: The aim of this study was to find out a simple, accurate and sensitive HPTLC method for the detection and quantification of marker molecule, piperine (alkaloid) on these Ayurvedic formulations for standardization.
+MATERIALS AND METHODS: Methanolic extraction (reflux) was performed from the above six churnas as well as three single ingredients Piper longum (pipul), Piper nigrum (marich) and Piper chaba (chai). HPTLC was done using piperine as a standard. The mobile phase was a mixture of toluene-ethyl acetate (7:3, v/v) and detection at 342λ.
+RESULTS: The Rf was detected at 0.39. Piperine was quantified in all samples. P. nigrum showed higher piperine than P. longum and P. chaba. The maximum piperine was noted in Hingavastaka churna and followed by Sringyadi churna, Sitopaladi churna, Talisadya churna, Trikatu churna and Avipattikara churna.
+CONCLUSION: This method can be successfully employed for standardization and quantitative analysis of piperine in Ayurvedic formulations (churnas) and also be helpful to clinicians and pharmacists to draw significant role of piperine present in all these samples.

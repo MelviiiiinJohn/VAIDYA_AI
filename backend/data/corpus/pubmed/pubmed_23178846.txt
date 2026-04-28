@@ -1,0 +1,13 @@
+TITLE: [Aspects of traditional Indian medicine (Ayurveda) in urology].
+PMID: 23178846
+DOI: 10.1007/s00120-012-3063-7
+JOURNAL: Der Urologe. Ausg. A
+YEAR: 2012
+AUTHORS: J Mani; S Kumar; G J Dobos; A Haferkamp
+KEYWORDS: 
+MESH_TERMS: Humans; India; Medicine, Ayurvedic; Urologic Diseases; Urology
+PUBLICATION_TYPES: English Abstract; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/23178846/
+
+ABSTRACT:
+Ayurveda is from a global viewpoint the oldest and the most employed traditional form of medicine in India. The difference to western medicine is that this form of medicine is based on experience, empirical evidence and intuition accumulated over thousands of years and passed down through generations orally as well as by sketches. Ayurveda is not only concerned with the physical but also with the spiritual aspects of the body and according to this doctrine most diseases result from psychological and pathological alterations in the body. Ultimately, the definition of health according to Ayurveda is an equilibrium between the physical, mental and spiritual components. Ayurvedic medicine is used within the framework of the treatment of urolithiasis for diuresis, for litholysis, as an analgetic for spasms and with an antimicrobial function.

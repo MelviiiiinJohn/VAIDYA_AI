@@ -1,0 +1,17 @@
+TITLE: Triphala: current applications and new perspectives on the treatment of functional gastrointestinal disorders.
+PMID: 30034512
+DOI: 10.1186/s13020-018-0197-6
+JOURNAL: Chinese medicine
+YEAR: 2018
+AUTHORS: Aleksandra Tarasiuk; Paula Mosińska; Jakub Fichna
+KEYWORDS: Ayurvedic medicine; Irritable bowel syndrome; Triphala
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/30034512/
+
+ABSTRACT:
+BACKGROUND: Ayurvedic medicine is based on natural healing methods that use herbal medicine to cleanse the body of toxins and to attain physical and mental regeneration. Triphala (TLP) is one of the most important ayurvedic supplements and is believed to have a beneficial effect on the entire gastrointestinal (GI) tract.
+PURPOSE: We aim to summarize available literature focused on the components of TLP (Terminalia chebula, Terminalia bellerica and Phyllanthus emblica) and discusse their effectiveness and therapeutic value for improving lower GI symptoms in functional GI disorders, particularly irritable bowel syndrome (IBS).
+METHODS: This study is based on pertinent papers that were retrieved by a selective search using relevant keywords in PubMed and ScienceDirect databases.
+RESULTS: The components of TLP are believed to cause restoration of the epithelium lining of the digestive tract, and by exhibiting mild laxative properties facilitate passage of stool in the colon. TLP is rich in polyphenols, vitamin C and flavonoids, which provide antioxidant and anti-inflammatory effects. It also contains various types of acids, such as gallic, chebulagic and chebulinic, which additionally possess cytoprotective and antifungal properties.
+CONCLUSION: Triphala holds potential in improving lower GI symptoms and may be a valuable and effective addition to standard treatment of IBS. Supplementation of TLP herbal formulations alone or along with other probiotics can be recommended in ongoing clinical studies.

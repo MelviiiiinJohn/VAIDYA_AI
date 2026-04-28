@@ -1,0 +1,13 @@
+TITLE: Labeling compliance and online claims for Ayurvedic herbal supplements on the U.S. market associated with the purported treatment of COVID-19.
+PMID: 36778101
+DOI: 10.1016/j.foodcont.2023.109673
+JOURNAL: Food control
+YEAR: 2023
+AUTHORS: Chevon R Jordan; Calin M Harris; Miranda I Miranda; Diane Y Kim; Rosalee S Hellberg
+KEYWORDS: Ayurvedic medicine; Dietary supplements; Disease claims; Labeling compliance; Mislabeling; Structure/function claims
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/36778101/
+
+ABSTRACT:
+During the COVID-19 pandemic, many consumers increased their use of supplements that claimed to support immune health, including Ayurvedic preparations. The goal of this study was to analyze labeling compliance and online claims for Ayurvedic herbal supplements associated with the purported treatment of COVID-19. The physical product labels for 51 herbal supplements labeled as ginger, tulsi/holy basil, amla, vacha/calamus root, guduchi/giloy, cinnamon, ashwagandha, tribulus, or turmeric were assessed for U.S. regulatory compliance. Disease claims, structure/function claims, and general well-being claims were also examined. The online listings for products purchased online (n = 42) were examined for claims and for the presence of the required legal disclaimer. Collectively, 61% of products had at least one instance of noncompliance on the physical label. The most common violations included missing/noncompliant disclaimer (33%), noncompliant "Supplement Facts" label (29%), noncompliant statement of identity (27%) and noncompliant domestic mailing address or phone number (25%). Structure/function claims occurred more frequently in the online product listings (average of 5 claims per product) compared to the physical labels (average of 2 claims per product). Disease claims were observed for 38% of online product listings and on 8% of physical labels. The use of disease claims on herbal supplements is a significant concern for public health because it may lead consumers to delay seeking professional treatment for life-threatening diseases. Overall, this study revealed a lack of labeling compliance among Ayurvedic herbal supplements and a need for greater scrutiny and monitoring of online product listings.

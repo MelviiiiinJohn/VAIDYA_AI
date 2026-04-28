@@ -1,0 +1,12 @@
+TITLE: Historical and cross-cultural perspectives on Parkinson's disease.
+PMID: 29738310
+DOI: 10.1515/jcim-2016-0065
+JOURNAL: Journal of complementary & integrative medicine
+YEAR: 2018
+AUTHORS: Lee Xenakis Blonder
+KEYWORDS: Parkinson’s disease; alternative medicine; ayurvedic medicine; history of medicine; therapeutics; traditional Chinese medicine
+MESH_TERMS: Asia; Cross-Cultural Comparison; Europe; Humans; Medicine, Ayurvedic; Medicine, Chinese Traditional; Medicine, Traditional; North America; Parkinson Disease
+PUBLICATION_TYPES: Journal Article; Portrait; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/29738310/
+
+ABSTRACT:

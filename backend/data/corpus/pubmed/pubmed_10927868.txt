@@ -1,0 +1,13 @@
+TITLE: Antianaemic properties of ayurvedic drugs, raktavardhak, punarnavasav and navayas louh in albino rats during phenylhydrazine induced haemolytic anaemia.
+PMID: 10927868
+DOI: 
+JOURNAL: Indian journal of experimental biology
+YEAR: 2000
+AUTHORS: S Patil; A Kanase; P H Kulkarni
+KEYWORDS: 
+MESH_TERMS: Anemia, Hemolytic; Animals; Bone Marrow Cells; Cathepsin D; Erythrocyte Count; Hemoglobins; Male; Medicine, Ayurvedic; Phenylhydrazines; Plant Extracts; Rats; Rats, Inbred Strains; Spleen
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/10927868/
+
+ABSTRACT:
+Single injection of phenylhydrazine[PH] reduced the number of RBC and haemoglobin content; decreased myeloid; erythroid cell ratio in bone marrow and increased Cathepsin D activity in spleen of rats. Ayurvedic drugs raktavardhak, punarnavasav and navayas louh recovered the number of RBC and haemoglobin content and raised myeloid: erythroid cell ratio and normalised cathepsin D activities by counteracting the action phenyl hydrazine. The results confirm the claims of ayurveda that these drugs possess the potency to cure anaemia through protection of RBCs from haemolysis and simultaneously lowering cathepsin D activities from the spleen.

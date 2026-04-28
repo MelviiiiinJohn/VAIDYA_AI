@@ -1,0 +1,16 @@
+TITLE: Lead poisoning associated with Ayurvedic drug presenting as intestinal obstruction: a case report.
+PMID: 20950594
+DOI: 10.1016/j.cca.2010.10.007
+JOURNAL: Clinica chimica acta; international journal of clinical chemistry
+YEAR: 2011
+AUTHORS: Nikhil Gupta; Binita Goswami; Nahar Singh; B C Koner; Ramesh Garg
+KEYWORDS: 
+MESH_TERMS: Adult; Diagnosis, Differential; Humans; Intestinal Obstruction; Lead Poisoning; Male; Medicine, Ayurvedic; Tomography, X-Ray Computed
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/20950594/
+
+ABSTRACT:
+INTRODUCTION: Lead poisoning is most commonly caused by occupational exposure. It presents with a myriad of signs and symptoms ranging from mild anemia to frank encephalopathy, depending on the blood lead levels as well as the duration of exposure. Intake of herbal/Ayurvedic medicine may also lead to plumbism as heavy metals are often incorporated in such medications with the belief that such metals have medicinal properties.
+METHODS: We report a case of lead poisoning caused by Ayurvedic medication. The patient presented with symptoms of intestinal obstruction to the surgical casualty.
+RESULTS: The patient presented with symptoms that mimicked intestinal obstruction. No specific etiology could be determined. Serum lead levels were determined and diagnosis of lead poisoning ascertained. The lead content of the medicine was analyzed and it contained 30% w/w lead.
+CONCLUSIONS: The diagnosis of heavy metal poisoning consequent to intake of alternative medicine must be kept in mind when a patient presents with vague complaints.

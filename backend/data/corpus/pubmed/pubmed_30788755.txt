@@ -1,0 +1,13 @@
+TITLE: Unbalanced Flows in the Subtle Body: Tibetan Understandings of Psychiatric Illness and How to Deal With It.
+PMID: 30788755
+DOI: 10.1007/s10943-019-00774-1
+JOURNAL: Journal of religion and health
+YEAR: 2019
+AUTHORS: Geoffrey Samuel
+KEYWORDS: Autonomic nervous system; Buddhism; Psychiatric illness; Subtle body; Tantra; Tibet
+MESH_TERMS: Autonomic Nervous System; Buddhism; Humans; Mental Disorders; Psychiatry; Tibet; Wind
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/30788755/
+
+ABSTRACT:
+Much of what Western medicine classifies as psychiatric illness is understood by Tibetan thought as associated with imbalance of rlung (wind, breath). Rlung has a dual origin in Indian thought, combining elements from Ayurvedic medicine and Tantric Buddhism. Tibetan theories of rlung seem to correspond in significant ways with Western concepts of the autonomic nervous system (ANS), and Western medicine too has associated psychiatric issues with ANS problems. But what is involved in relating Tibetan ideas of rlung to Western ideas of the emotions and the ANS? The article presents elements of the two systems and then explores similarities and differences between them. It asks whether the similarities could be the basis for a productive encounter between Tibetan and Western modes of understanding and treating psychiatric illness. What could Western psychiatry learn from Tibetan approaches in this area?

@@ -1,0 +1,13 @@
+TITLE: Overdose effect of aconite containing Ayurvedic Medicine ('Mahashankha Vati').
+PMID: 21170213
+DOI: 10.4103/0974-7788.72493
+JOURNAL: International journal of Ayurveda research
+YEAR: 2010
+AUTHORS: Ashok Kumar Panda; Saroj Kumar Debnath
+KEYWORDS: Bradycardia; Mahashankha Vati; Vatsanabha root; hypotension; overdosing
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/21170213/
+
+ABSTRACT:
+There are chances that the use of larger than recommended dose of Ayurvedic medicines containing aconite can produce drug reactions. Vatsanabha (Aconitum ferox Wall.) is a very well-known ingredient of Ayurvedic formulations and is prescribed as an antipyretic, analgesic, anti-rheumatic, appetizer and digestive. The recommended dose of purified Vatsanabha (A. ferox Wall.) root is 15 mg. We present a case of hypotension and bradycardia due to aconite poisoning caused by overdosing of an Ayurvedic medicine (Mahashankha Vati), which was primarily managed by Ayurvedic treatment.

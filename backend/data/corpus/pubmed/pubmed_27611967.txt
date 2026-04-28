@@ -1,0 +1,13 @@
+TITLE: Identification of Altered Metabolomic Profiles Following a Panchakarma-based Ayurvedic Intervention in Healthy Subjects: The Self-Directed Biological Transformation Initiative (SBTI).
+PMID: 27611967
+DOI: 10.1038/srep32609
+JOURNAL: Scientific reports
+YEAR: 2016
+AUTHORS: Christine Tara Peterson; Joseph Lucas; Lisa St John-Williams; J Will Thompson; M Arthur Moseley; Sheila Patel; Scott N Peterson; Valencia Porter; Eric E Schadt; Paul J Mills; Rudolph E Tanzi; P Murali Doraiswamy; Deepak Chopra
+KEYWORDS: 
+MESH_TERMS: Diet, Vegetarian; Female; Healthy Volunteers; Humans; Lipoproteins; Male; Massage; Medicine, Ayurvedic; Meditation; Metabolomics; Phosphatidylcholines; Plants, Medicinal; Sphingomyelins; Yoga
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/27611967/
+
+ABSTRACT:
+The effects of integrative medicine practices such as meditation and Ayurveda on human physiology are not fully understood. The aim of this study was to identify altered metabolomic profiles following an Ayurveda-based intervention. In the experimental group, 65 healthy male and female subjects participated in a 6-day Panchakarma-based Ayurvedic intervention which included herbs, vegetarian diet, meditation, yoga, and massage. A set of 12 plasma phosphatidylcholines decreased (adjusted p < 0.01) post-intervention in the experimental (n = 65) compared to control group (n = 54) after Bonferroni correction for multiple testing; within these compounds, the phosphatidylcholine with the greatest decrease in abundance was PC ae C36:4 (delta = -0.34). Application of a 10% FDR revealed an additional 57 metabolites that were differentially abundant between groups. Pathway analysis suggests that the intervention results in changes in metabolites across many pathways such as phospholipid biosynthesis, choline metabolism, and lipoprotein metabolism. The observed plasma metabolomic alterations may reflect a Panchakarma-induced modulation of metabotypes. Panchakarma promoted statistically significant changes in plasma levels of phosphatidylcholines, sphingomyelins and others in just 6 days. Forthcoming studies that integrate metabolomics with genomic, microbiome and physiological parameters may facilitate a broader systems-level understanding and mechanistic insights into these integrative practices that are employed to promote health and well-being.

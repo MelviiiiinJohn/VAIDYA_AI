@@ -1,0 +1,13 @@
+TITLE: A Narrative Review of the Herbal Preparation of Ayurvedic, Traditional Chinese, and Kampō Medicines Applied as Radioprotectors.
+PMID: 37507975
+DOI: 10.3390/antiox12071437
+JOURNAL: Antioxidants (Basel, Switzerland)
+YEAR: 2023
+AUTHORS: Blanca Ibáñez; Ana Melero; Alegría Montoro; Juan F Merino-Torres; Jose M Soriano; Nadia San Onofre
+KEYWORDS: Ayurveda; Kampō medicines; herbal preparations; radioprotection; traditional Chinese medicine
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/37507975/
+
+ABSTRACT:
+In recent years, there has been growing scientific interest in the search for natural radioprotectors that can be used to mitigate the effects of radiation on patients, healthcare personnel, and even for space travel. This narrative review covers the past fifty years and focuses on herbal preparations of Ayurvedic, Traditional Chinese, and Kampō Medicines that have the potential to reduce or eliminate the harmful effects of radiation. Our findings highlight ten herbal preparations, namely Abana, Amalakyadi Churna, Amritaprasham, Brahma, Bu-zhong-yi-qi-tang (BZYQT), Chyavanaprasha, Cystone, Geriforte, Mentat, and Triphala, which have demonstrated potential radioprotective effects. This review examines their composition, properties, and possible mechanisms of action in relation to their radioprotective properties. Exploring the ethnobotany of traditional Asian medicine is particularly interesting as it may lead to the discovery of new active compounds with radioprotective properties.

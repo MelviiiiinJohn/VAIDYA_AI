@@ -1,0 +1,13 @@
+TITLE: Ayurveda therapy in the management of epilepsy.
+PMID: 39236375
+DOI: 10.1016/j.yebeh.2024.110026
+JOURNAL: Epilepsy & behavior : E&B
+YEAR: 2024
+AUTHORS: Shripathi H Adiga; Ramya S Adiga; Kumar M R Bhat; Dinesh Upadhya
+KEYWORDS: Apasmara; Ayurvedic drugs; Charaka Samhita; Epilepsy; Herbal medicines
+MESH_TERMS: Humans; Medicine, Ayurvedic; Epilepsy; Anticonvulsants
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/39236375/
+
+ABSTRACT:
+Epilepsy, a chronic non-communicable disease of the brain, is one of the most common neurological diseases globally that affects people of all ages. The existence of medical, neurological, psychiatric, and cognitive comorbidities has always undermined the available advanced treatment strategies for epilepsy. New-generation antiepileptic drugs being less successful in completely controlling the seizures and observance of complex diseases, including drug-resistant cases, have provided scope for integrating and incorporating the therapeutic modalities of Ayurveda, the ancient Indian art of holistic medicine, in the effective management of epilepsy. Epilepsy can be correlated to Apasmara, described in the classics of Ayurveda as the transient appearance of unconsciousness with loathsome expression due to derangement of memory, intelligence, and mind. The multifaceted therapeutic approach of Ayurveda, which involves pharmacologic and nonpharmacologic measures, purificatory and pacifying procedures, herbal and herbo-mineral formulations, disease, and host-specific approaches, have enhanced the potential of not only relieving symptoms but also modifying the pathophysiology of the disease. Newer paradigms of research in Ayurveda, along with holistic and integrative approaches with contemporary medicine, can not only benefit the existing healthcare system but also impact future healthcare management in epileptology research. This cursory literature review is an earnest attempt to identify, evaluate, and summarize various studies and provide a comprehensive insight into the potential of Ayurveda in understanding and treating epilepsy.

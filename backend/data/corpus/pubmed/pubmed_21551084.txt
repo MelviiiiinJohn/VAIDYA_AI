@@ -1,0 +1,12 @@
+TITLE: Ayurvedic medicine and NADPH oxidase: a possible approach to the prevention of ESRD in hyperoxaluria.
+PMID: 21551084
+DOI: 10.1093/ndt/gfr182
+JOURNAL: Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association
+YEAR: 2011
+AUTHORS: Giovanni Gambaro; P Manuel Ferraro; Alessandro D'Addessi
+KEYWORDS: 
+MESH_TERMS: Animals; Humans; Hyperoxaluria; Kidney Failure, Chronic; Medicine, Ayurvedic; NADPH Oxidases
+PUBLICATION_TYPES: Editorial; Comment
+URL: https://pubmed.ncbi.nlm.nih.gov/21551084/
+
+ABSTRACT:

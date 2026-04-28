@@ -1,0 +1,18 @@
+TITLE: Effects of tongue cleaning on Ayurvedic digestive power and oral health-related quality of life: A randomized cross-over study.
+PMID: 29458938
+DOI: 10.1016/j.ctim.2017.11.011
+JOURNAL: Complementary therapies in medicine
+YEAR: 2018
+AUTHORS: A Tokinobu; T Yorifuji; M Sasai; H Doi; T Tsuda
+KEYWORDS: Ayurveda; Cross-over control; Digestive power; Oral health-related QOL; RCT; Tongue cleaning
+MESH_TERMS: Adult; Constipation; Cross-Over Studies; Digestion; Humans; Medicine, Ayurvedic; Middle Aged; Oral Health; Oral Hygiene; Quality of Life; Tongue; Young Adult
+PUBLICATION_TYPES: Journal Article; Randomized Controlled Trial
+URL: https://pubmed.ncbi.nlm.nih.gov/29458938/
+
+ABSTRACT:
+OBJECTIVES: The effect of tongue cleaning on digestive power is mentioned in Ayurvedic information sources. However, no study has yet evaluated this. We aimed to evaluate the effects of tongue cleaning on digestive power from Ayurvedic viewpoint, and on oral health-related quality of life (OHRQoL) in healthy adults.
+DESIGN: Randomized cross-over.
+INTERVENTIONS: We recruited healthy adults aged 20-60 years. After randomization, the immediate intervention group started tongue cleaning with a tongue scraper every morning for 4 weeks, and then waited for 4 weeks. The delayed intervention group initially waited for 4 weeks, and then started tongue cleaning in the same way.
+MAIN OUTCOME MEASURES: We assessed the outcomes using the questionnaire on digestive power from Ayurvedic viewpoint, and the General Oral Health Assessment Index for OHRQoL. We estimated the effects of tongue cleaning using generalized estimating equations (GEE). We also conducted a sensitivity analysis, by comparing the changes in outcomes during the first 4 weeks of both groups.
+RESULTS: Of 58 participants, 57 completed the study. In GEE analysis, tongue cleaning showed improvement in some components of Ayurvedic digestive power represented by fecal and body conditions. For example, the odds ratio for improvement of constipation was 2.80 (95% CI: 1.04-7.58). The General Oral Health Assessment Index score was significantly increased by 4.33 points (95% CI: 2.18-6.48) after tongue cleaning. In sensitivity analyses, the trends of the results were similar to the main GEE analyses.
+CONCLUSIONS: Tongue cleaning may be an effective method to improve digestive power and OHRQoL.

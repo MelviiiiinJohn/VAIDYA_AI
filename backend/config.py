@@ -5,9 +5,14 @@ Centralises every tuneable setting and secret.
 Values are read from environment variables (or a .env file).
 """
 
-from pydantic_settings import BaseSettings
+from pathlib import Path
+
 from pydantic import Field
-from typing import Optional
+from pydantic_settings import BaseSettings
+
+
+BASE_DIR = Path(__file__).resolve().parent
+DEFAULT_DATA_DIR = BASE_DIR / "data"
 
 
 class Settings(BaseSettings):
@@ -27,7 +32,7 @@ class Settings(BaseSettings):
 
     # ── FAISS (Vector Store) ─────────────────────────────────────
     faiss_index_path: str = Field(
-        default="data/faiss_index",
+        default=str(DEFAULT_DATA_DIR / "faiss_index"),
         description="Directory where the FAISS index is persisted",
     )
 
@@ -45,8 +50,20 @@ class Settings(BaseSettings):
 
     # ── Paths / Misc ─────────────────────────────────────────────
     data_dir: str = Field(
-        default="data",
+        default=str(DEFAULT_DATA_DIR),
         description="Root directory for raw texts, chunks, etc.",
+    )
+    graph_taxonomy_path: str = Field(
+        default=str(DEFAULT_DATA_DIR / "bootstrap" / "ayurvedic_taxonomy.json"),
+        description="Bootstrap taxonomy JSON used to seed the knowledge graph.",
+    )
+    pubmed_manifest_path: str = Field(
+        default=str(DEFAULT_DATA_DIR / "pubmed" / "papers.jsonl"),
+        description="JSONL manifest written by the PubMed scraper.",
+    )
+    pubmed_corpus_dir: str = Field(
+        default=str(DEFAULT_DATA_DIR / "corpus" / "pubmed"),
+        description="Directory for text exports of scraped PubMed papers.",
     )
 
     class Config:

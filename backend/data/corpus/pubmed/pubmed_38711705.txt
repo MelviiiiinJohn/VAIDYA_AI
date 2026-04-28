@@ -1,0 +1,13 @@
+TITLE: Effectiveness of Ayurveda Intervention in the Management of Infertility: A Systematic Review.
+PMID: 38711705
+DOI: 10.7759/cureus.57730
+JOURNAL: Cureus
+YEAR: 2024
+AUTHORS: Isha Rathi; Aarushi Mavi; Mohd Shannawaz; Shazina Saeed; Ankur Yadav; Shamimul Hasan
+KEYWORDS: ayurveda; ayurveda curative methods; infertility; public health; systematic literature review
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/38711705/
+
+ABSTRACT:
+Infertility is encountered as a stressful condition by couples worldwide, impacting not just their physical and mental well-being but also placing financial strain on them. Ayurvedic management provides a promising, cost-effective avenue for addressing infertility disorders and enhances the success rates of in vitro fertilization (IVF), especially after previous unsuccessful attempts. This study aims to enhance clinical evidence and expand the scope of Ayurvedic approaches for managing infertility. A systematic literature search was conducted in PubMed and Scopus search engines for studies evaluating Ayurveda treatment modalities in infertility. Articles were searched using a combination of Medical Subject Heading (MeSH) terms, and the risk of bias was assessed using Robvis and the Joanna Briggs Institute (JBI) Critical Appraisal Tool. The review followed Preferred Reporting Items for Systematic Reviews and Meta-Analysis (PRISMA) guidelines. A total of 14 studies were considered in this systematic review, involving 248 patients. Among them, 84 were males and 164 were females. Of the 14 included studies, six were original studies, whereas eight were case reports. Our research contributes to addressing a notable research gap by conducting a comprehensive analysis of Ayurvedic treatments for infertility or medical conditions that lead to infertility. However, the limited sample size and lack of standardized protocols highlight the need for rigorous experimental research to establish the efficacy and safety of Ayurvedic treatments for infertility.

@@ -1,0 +1,17 @@
+TITLE: Involvement of Ayurvedic practitioners in oral health care in the United States.
+PMID: 23024310
+DOI: 10.14219/jada.archive.2012.0043
+JOURNAL: Journal of the American Dental Association (1939)
+YEAR: 2012
+AUTHORS: Bhupinder S Brar; Robert G Norman; Ananda P Dasanayake
+KEYWORDS: 
+MESH_TERMS: Asian; Cross-Sectional Studies; Educational Status; Female; Halitosis; Health Personnel; Humans; Logistic Models; Male; Medicine, Ayurvedic; Oral Ulcer; Periodontal Diseases; Plant Preparations; Toothache; United States; White People
+PUBLICATION_TYPES: Journal Article; Research Support, Non-U.S. Gov't
+URL: https://pubmed.ncbi.nlm.nih.gov/23024310/
+
+ABSTRACT:
+BACKGROUND: Ayurveda, an ancient medical science originating in India, also is practiced in the United States. The authors conducted a study primarily to explore the involvement of Ayurvedic practitioners in treating oral diseases.
+METHODS: Eighty-five practitioners participated in this cross-sectional survey. The authors obtained self-reported data on demographics of the practitioners, the general and oral health conditions they treated, and the treatment modalities used. They performed descriptive statistical and logistic regression analyses by using statistical software.
+RESULTS: Participants predominantly were female and white or non-Hispanic, as well as part-time practitioners. Their educational backgrounds ranged from a 5½-year bachelor's degree in Ayurveda to short-term training. Of the 60 respondents who answered the question about treating oral diseases, 25 (42 percent) reported that they did so. Conditions treated were related to oral malodor, gingival or periodontal disease and toothache. Ayurvedic treatments administered for these conditions primarily were preventive in nature.
+CONCLUSIONS: Ayurvedic practitioners in the United States treat a variety of oral diseases by using predominantly preventive traditional care. Ayurvedic practitioners of Asian origin and those who practiced for a longer duration were more likely to report that they treated oral diseases. Larger, population-based studies are needed to understand more fully the current role of Ayurvedic practitioners in oral health care. Ayurvedic treatment modalities aimed at oral diseases need to be evaluated through rigorous randomized controlled trials for safety and effectiveness.
+PRACTICE IMPLICATIONS: Patients with limited or no access to oral health care might seek Ayurvedic treatment, and those who have access to conventional oral health care might wish to complement it with Ayurvedic treatment. Practitioners can incorporate preventive Ayurvedic treatments, which are based mainly on natural products, into overall preventive care regimens, if proven safe and effective.

@@ -1,0 +1,13 @@
+TITLE: Ayurvedic herbal medicine and lead poisoning.
+PMID: 22185092
+DOI: 10.1186/1756-8722-4-51
+JOURNAL: Journal of hematology & oncology
+YEAR: 2011
+AUTHORS: Krishna S Gunturu; Priyadharsini Nagarajan; Peter McPhedran; Thomas R Goodman; Michael E Hodsdon; Matthew P Strout
+KEYWORDS: 
+MESH_TERMS: Chelating Agents; Drug Contamination; Female; Humans; Lead Poisoning; Medicine, Ayurvedic; Middle Aged; Plant Preparations; Succimer
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22185092/
+
+ABSTRACT:
+Although the majority of published cases of lead poisoning come from occupational exposures, some traditional remedies may also contain toxic amounts of lead. Ayurveda is a system of traditional medicine that is native to India and is used in many parts of world as an alternative to standard treatment regimens. Here, we report the case of a 58-year-old woman who presented with abdominal pain, anemia, liver function abnormalities, and an elevated blood lead level. The patient was found to have been taking the Ayurvedic medicine Jambrulin prior to presentation. Chemical analysis of the medication showed high levels of lead. Following treatment with an oral chelating agent, the patient's symptoms resolved and laboratory abnormalities normalized. This case highlights the need for increased awareness that some Ayurvedic medicines may contain potentially harmful levels of heavy metals and people who use them are at risk of developing associated toxicities.

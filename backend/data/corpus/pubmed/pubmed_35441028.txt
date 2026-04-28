@@ -1,0 +1,13 @@
+TITLE: Complete tumor regression with exclusive Ayurvedic rasayana regimen in high-grade diffuse large B-cell lymphoma: A case report.
+PMID: 35441028
+DOI: 10.1002/ccr3.5696
+JOURNAL: Clinical case reports
+YEAR: 2022
+AUTHORS: Yogesh Narayan Bendale; Avinash Kadam; Anandrao Patil; Poonam Kantilal Birari-Gawande
+KEYWORDS: Ayurveda; ECOG; FACT G; cancer; lymphoma
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/35441028/
+
+ABSTRACT:
+We are presenting a case of 51-year-old female patient, diagnosed with high-grade NHL-DLBCL by PET-CT scan. Immediately, she was started with Rasayana therapy, a specially designed anti-cancer treatment regimen by our clinic. We observed significant clinical improvement and regression in tumor size in this patient after treatment.

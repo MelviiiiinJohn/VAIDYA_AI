@@ -1,0 +1,13 @@
+TITLE: Concept of interactions between consumable substances in Ayurveda with special reference to foods and drugs.
+PMID: 23740680
+DOI: 10.1515/dmdi-2013-0014
+JOURNAL: Drug metabolism and drug interactions
+YEAR: 2013
+AUTHORS: Prasanta Kumar Sarkar; Supriyo Chaudhari; Abichal Chattopadhyay
+KEYWORDS: 
+MESH_TERMS: Drug-Related Side Effects and Adverse Reactions; Food; Food-Drug Interactions; Humans; Medicine, Ayurvedic; Treatment Outcome
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/23740680/
+
+ABSTRACT:
+Ayurvedic medicines are available in the market as over-the-counter products. Today people use prescription and nonprescription medicines along with Ayurvedic medicines for quick relief from ailments. In the ancient texts of Ayurveda, the concept of interactions with various examples of food interactions and food-drug interactions are mentioned. Recent studies and publications reported drug interactions of Ayurveda medicines and modern drugs. In the present review article, the concept of interactions mentioned in the Ayurvedic texts along with the examples of food interactions, food-drug interactions and the recent research work and publications indicating the interactions of the Ayurvedic drugs and drug interactions of Ayurvedic medicines and modern drugs are compiled. This will help the consumer of the prescription and nonprescription medicines with the Ayurvedic medicines to be cautious about the probable interactions.

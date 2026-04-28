@@ -1,0 +1,13 @@
+TITLE: An Ayurgenomics Approach: Prakriti-Based Drug Discovery and Development for Personalized Care.
+PMID: 35431922
+DOI: 10.3389/fphar.2022.866827
+JOURNAL: Frontiers in pharmacology
+YEAR: 2022
+AUTHORS: Zoufang Huang; Vivek P Chavda; Rajashri Bezbaruah; Vladimir N Uversky; Sucharitha P; Aayushi B Patel; Zhe-Sheng Chen
+KEYWORDS: ayurgenomics; ayurveda; diet; disease; genomics; lifestyle; pharmacogenomics
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/35431922/
+
+ABSTRACT:
+Originating in ancient India, Ayurveda is an alternative medicinal approach that provides substantial evidence for a theoretical-level analysis of all aspects of life. Unlike modern medicine, Ayurveda is based upon tridoshas (Vata, pitta, and Kapha) and Prakriti. On the other hand, the research of all the genes involved at the proteomics, metabolomics, and transcriptome levels are referred to as genomics. Geoclimatic regions (deshanupatini), familial characteristics (kulanupatini), and ethnicity (jatiprasakta) have all been shown to affect phenotypic variability. The combination of genomics with Ayurveda known as ayurgenomics provided new insights into tridosha that may pave the way for precision medicine (personalized medicine). Through successful coordination of "omics," Prakriti-based treatments can help change the existing situation in health care. Prakriti refers to an individual's behavioral trait, which is established at the moment of birth and cannot be fully altered during one's existence. Ayurvedic methodologies are based on three Prakriti aspects: aushadhi (medication), vihara (lifestyle), and ahara (diet). A foundation of Prakriti-based medicine, preventative medicine, and improvement of life quality with longevity can be accomplished through these ayurvedic characteristics. In this perspective, we try to understand prakriti's use in personalized medicine, and how to integrate it with programs for drug development and discovery.

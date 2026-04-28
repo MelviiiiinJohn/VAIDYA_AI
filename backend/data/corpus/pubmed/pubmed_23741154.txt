@@ -1,0 +1,13 @@
+TITLE: Approaches to pre-formulation R and D for phytopharmaceuticals emanating from herb based traditional Ayurvedic processes.
+PMID: 23741154
+DOI: 10.4103/0975-9476.109542
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2013
+AUTHORS: Narayana D B Anantha
+KEYWORDS: Ayurveda; integrative; phytopharmaceuticals; preformulation
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/23741154/
+
+ABSTRACT:
+Botanicals constitute a large part of the drugs from the traditional medicine (TM) and ethno medicine (EM) known for their history of safe use (HOSU). Phytopharmaceuticals having a base of such origin offer high advantages as they come with safety profiles, and often allow extrapolation of the HOSU data, under certain circumstances. However, while current pharmaceutical technologies are being adopted by the industry to make phytopharmaceuticals with such origin, there is a need for preformulation research and development (R and D) during formulation. Some suggestions for R and D studies in case of aqueous extracts known in Ayurveda, converted on an industrial scale to obtain a phytopharmaceutical, and formulated as a solid dosage form (granules, tablets, or capsules) are discussed.

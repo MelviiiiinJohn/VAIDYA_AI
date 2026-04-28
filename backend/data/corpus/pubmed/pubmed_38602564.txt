@@ -1,0 +1,13 @@
+TITLE: Spectroscopic evaluation of sesame and mustard oils treated with Murchana method.
+PMID: 38602564
+DOI: 10.1007/s10103-024-04050-x
+JOURNAL: Lasers in medical science
+YEAR: 2024
+AUTHORS: S Deekshitha; Kausalya Neelavara Makkithaya; Sharmila Sajankila Nadumane; Gazala Hussain; Sib Sankar Mal; Babitha K Sundara; Padmini Pai; Nirmal Mazumder
+KEYWORDS: Murchana process; FTIR spectroscopy; Fluorescence; UV-Vis absorbance; Vegetable oils
+MESH_TERMS: Mustard Plant; Sesamum; Plant Oils; Spectrometry, Fluorescence; Spectroscopy, Fourier Transform Infrared
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/38602564/
+
+ABSTRACT:
+In recent years, there has been a growing interest in traditional medicinal practices such as Ayurveda, which emphasizes the use of natural ingredients for various therapeutic purposes. Vegetable oils are an integral part of our diet and have several applications in the cosmetics and healthcare industries. These oils have also been prescribed in ancient Ayurveda texts to treat various health problems. Ayurveda prescribes a processing technique called 'Murchana' to improve the therapeutic nature of the oils. Spectroscopic techniques have been used for quality assessment in many fields. High sensitivity and a low detection rate make spectroscopy a formidable analytical technique. This study focusses on the spectroscopic analysis of sesame and mustard oils prepared using the ayurvedic processing method 'Murchana'. Spectroscopic analysis techniques including UV-Vis absorbance spectroscopy, fluorescence spectroscopy, and FTIR spectroscopy were employed to study the oils. Origin software was used to plot graphs of the spectra. The results indicated that the murchana process may reduce the components of the oil responsible for its oxidation, thereby increasing the shelf life of the oils. However, further investigations, including other spectroscopy and chromatography techniques, will prove beneficial in ascertaining the effects of the murchana process on vegetable oils. The study's findings also suggest that spectroscopic techniques can be used to supplement chemical techniques to investigate the characteristics of vegetable oils.

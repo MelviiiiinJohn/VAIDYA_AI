@@ -1,0 +1,13 @@
+TITLE: From traditional Ayurvedic medicine to modern medicine: identification of therapeutic targets for suppression of inflammation and cancer.
+PMID: 16441231
+DOI: 10.1517/14728222.10.1.87
+JOURNAL: Expert opinion on therapeutic targets
+YEAR: 2006
+AUTHORS: Bharat B Aggarwal; Haruyo Ichikawa; Prachi Garodia; Priya Weerasinghe; Gautam Sethi; Indra D Bhatt; Manoj K Pandey; Shishir Shishodia; Muraleedharan G Nair
+KEYWORDS: 
+MESH_TERMS: Animals; Anti-Inflammatory Agents, Non-Steroidal; Antineoplastic Agents, Phytogenic; Drug Delivery Systems; Humans; Medicine, Ayurvedic; Neoplasms
+PUBLICATION_TYPES: Journal Article; Research Support, N.I.H., Extramural; Research Support, Non-U.S. Gov't; Research Support, U.S. Gov't, Non-P.H.S.; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/16441231/
+
+ABSTRACT:
+Cancer is a hyperproliferative disorder that involves transformation, dysregulation of apoptosis, proliferation, invasion, angiogenesis and metastasis. Extensive research during the last 30 years has revealed much about the biology of cancer. Drugs used to treat most cancers are those that can block cell signalling, including growth factor signalling (e.g., epidermal growth factor); prostaglandin production (e.g., COX-2); inflammation (e.g., inflammatory cytokines: NF-kappaB, TNF, IL-1, IL-6, chemokines); drug resistance gene products (e.g., multi-drug resistance); cell cycle proteins (e.g., cyclin D1 and cyclin E); angiogenesis (e.g., vascular endothelial growth factor); invasion (e.g., matrix metalloproteinases); antiapoptosis (e.g., bcl-2, bcl-X(L), XIAP, survivin, FLIP); and cellular proliferation (e.g., c-myc, AP-1, growth factors). Numerous reports have suggested that Ayurvedic plants and their components mediate their effects by modulating several of these recently identified therapeutic targets. However, Ayurvedic medicine requires rediscovery in light of our current knowledge of allopathic (modern) medicine. The focus of this review is to elucidate the Ayurvedic concept of cancer, including its classification, causes, pathogenesis and prevention; surgical removal of tumours; herbal remedies; dietary modifications; and spiritual treatments.

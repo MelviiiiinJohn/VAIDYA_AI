@@ -1,0 +1,16 @@
+TITLE: RAACFDb: Rheumatoid arthritis ayurvedic classical formulations database.
+PMID: 27329782
+DOI: 10.1016/j.jep.2016.06.047
+JOURNAL: Journal of ethnopharmacology
+YEAR: 2017
+AUTHORS: A M Mohamed Thoufic Ali; Aakash Agrawal; S Sajitha Lulu; A Mohana Priya; S Vino
+KEYWORDS: Ayurveda database; Ayurvedic formulations; Rheumatoid arthritis; Vedic samhita
+MESH_TERMS: Antirheumatic Agents; Arthritis, Rheumatoid; Chemistry, Pharmaceutical; Complementary Therapies; Databases, Factual; Ethnopharmacology; Humans; Medicine, Ayurvedic; Phytotherapy
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/27329782/
+
+ABSTRACT:
+ETHNOPHARMACOLOGICAL RELEVANCE: In the past years, the treatment of rheumatoid arthritis (RA) has undergone remarkable changes in all therapeutic modes. The present newfangled care in clinical research is to determine and to pick a new track for better treatment options for RA. Recent ethnopharmacological investigations revealed that traditional herbal remedies are the most preferred modality of complementary and alternative medicine (CAM). However, several ayurvedic modes of treatments and formulations for RA are not much studied and documented from Indian traditional system of medicine. Therefore, this directed us to develop an integrated database, RAACFDb (acronym: Rheumatoid Arthritis Ayurvedic Classical Formulations Database) by consolidating data from the repository of Vedic Samhita - The Ayurveda to retrieve the available formulations information easily.
+MATERIALS AND METHODS: Literature data was gathered using several search engines and from ayurvedic practitioners for loading information in the database. In order to represent the collected information about classical ayurvedic formulations, an integrated database is constructed and implemented on a MySQL and PHP back-end.
+RESULTS: The database is supported by describing all the ayurvedic classical formulations for the treatment rheumatoid arthritis. It includes composition, usage, plant parts used, active ingredients present in the composition and their structures.
+CONCLUSION: The prime objective is to locate ayurvedic formulations proven to be quite successful and highly effective among the patients with reduced side effects. The database (freely available at www.beta.vit.ac.in/raacfdb/index.html) hopefully enables easy access for clinical researchers and students to discover novel leads with reduced side effects.

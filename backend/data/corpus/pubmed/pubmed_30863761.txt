@@ -1,0 +1,15 @@
+TITLE: Exercise-induced anaphylaxis with an Ayurvedic drug as cofactor: A case report.
+PMID: 30863761
+DOI: 10.12998/wjcc.v7.i5.623
+JOURNAL: World journal of clinical cases
+YEAR: 2019
+AUTHORS: Francesca Losa; Margherita Deidda; Davide Firinu; Maria Luisa Di Martino; Maria Pina Barca; Stefano Del Giacco
+KEYWORDS: Anaphylaxis; Case report; Exercise-induced anaphylaxis; Indian Ayurvedic medicine; Mast cell activation syndrome
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/30863761/
+
+ABSTRACT:
+BACKGROUND: The practice of Indian Ayurvedic medicine is spreading in Western countries and Shilajit is one of the most used drugs, for its antioxidant activities and immunomodulatory effects. Albeit Shilajit has showed a high degree of safety, it can act as cofactor of anaphylaxis, especially in condition at high risk, such as mast cell activation syndrome (MCAS). We reported this case to sensitize practitioners to investigate to the use of complementary and alternative medicine, in case of exercise-induced anaphylaxis (EIAn).
+CASE SUMMARY: A 43-year-old woman, working as a dance teacher, developed urticaria after ingestion of rice, tuna and Shilajit, which did not respond to intramuscular corticosteroids. Subsequently, she developed dyspnoea and hypotension with loss of consciousness that arose 1 h after sexual activity. The patient did not refer personal history of atopy. Specific IgE for main food allergens resulted negative, with total IgE levels of 14 IU/L. Oral provocation test with Shilajit was not perfomed because the patient refused, but we performed prick-by-prick and patch test that resulted negative. Serum tryptase at the time of anaphylaxis was 20.6 μg/L that fell down to of 10.6 μg/L after therapy, but has remained at the high value after two days and during the follow-up. We performed an analysis of the c-KIT gene in peripheral blood, which was negative. We felt the diagnosis consistent with EIAn in a patient with a possible MCAS.
+CONCLUSION: In Western countries the use of drugs from Ayurvedic medicine is more common than in the past. These substances can be cofactors of anaphylaxis in patients with risk factors.

@@ -1,0 +1,16 @@
+TITLE: An Insight of Clinical Evidence of Ayurveda Interventions in the Management of COVID-19 Patients.
+PMID: 35319399
+DOI: 10.2174/1871526522666220321152504
+JOURNAL: Infectious disorders drug targets
+YEAR: 2022
+AUTHORS: Naina Mohamed Pakkir Maideen; Rajkapoor Balasubramanian; Gobinath Manavalan; Kumar Balasubramanian; Nivedhitha Subramanian; Thirumal Murugesan; Vasanth Kumar Solaimalai
+KEYWORDS: COVID-19; Rasayana churna; SARS CoV-2; Triphala churna; agastya haritaki rasayana; anuthaila; ashwagandha (Withania somnifera); ayurvedic medicines; chyawanprash; guduchi (Tinospora cordifolia); pippali (Piper longum); shamshamani vati
+MESH_TERMS: Anti-Inflammatory Agents; Antioxidants; COVID-19; Humans; Medicine, Ayurvedic; SARS-CoV-2
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/35319399/
+
+ABSTRACT:
+BACKGROUND: Coronavirus disease 2019 (COVID-19) was caused by the severe acute respiratory syndrome coronavirus-2 (SARS-CoV-2) and patients with COVID-19 may be treated with traditional medicine like Ayurveda alone or in combination with standard allopathic treatment, as Ayurveda is one of the oldest traditional medicinal systems followed by millions around the world.
+METHODS: The literature was searched in databases such as LitCOVID, Google Scholar, Science Direct, EBSCO, Scopus, Web of Science, EMBASE, and reference lists to identify articles relevant to the use of Ayurvedic medicines in the management of COVID-19.
+RESULTS: Several clinical studies have determined the efficacy of Ayurvedic medicines and formulations in the management of patients with COVID-19.
+CONCLUSION: The Ayurvedic medicines and formulations with antiviral, antioxidant, anti-inflammatory, and immunomodulatory properties could be used along with standard allopathic medicines to assist in the earlier detection of virus, speedy recovery of patients with COVID-19, faster discharge from hospitals, and the prevention of further deterioration.

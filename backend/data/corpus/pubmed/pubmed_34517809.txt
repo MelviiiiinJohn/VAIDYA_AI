@@ -1,0 +1,13 @@
+TITLE: Interaction of Host Pattern Recognition Receptors (PRRs) with Mycobacterium Tuberculosis and Ayurvedic Management of Tuberculosis: A Systemic Approach.
+PMID: 34517809
+DOI: 10.2174/1871526521666210913110834
+JOURNAL: Infectious disorders drug targets
+YEAR: 2022
+AUTHORS: Nirmaladevi Ponnusamy; Mohanapriya Arumugam
+KEYWORDS: Mycobacterium tuberculosis; anti-tuberculosis drugs; ayurvedic medicine; pattern recognition receptor; toll-like receptor
+MESH_TERMS: Humans; Immunity, Innate; Lectins, C-Type; Mycobacterium tuberculosis; Receptors, Pattern Recognition; Toll-Like Receptors; Tuberculosis
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/34517809/
+
+ABSTRACT:
+Tuberculosis (TB), an infectious disease caused by Mycobacterium tuberculosis (Mtb), infects the lungs' alveolar surfaces through aerosol droplets. At this stage, the disease progression may have many consequences, determined primarily by the reactions of the human immune system. However, one approach will be to more actively integrate the immune system, especially the pattern recognition receptor (PRR) systems of the host, which notices pathogen-associated molecular patterns (PAMPs) of Mtb. Several types of PRRs are involved in the detection of Mtb, including Toll-like receptors (TLRs), C-type lectin receptors (CLRs), Dendritic cell (DC) -specific intercellular adhesion molecule-3-grabbing non-integrin (DC-SIGN), Mannose receptor (MR), and NOD-like receptors (NLRs) related to inflammasome activation. In this study, we focus on reviewing the Mtb pathophysiology and interaction of host PPRs with Mtb as well as adverse drug effects of anti-tuberculosis drugs (ATDs) and systematic TB treatment via Ayurvedic medicine.

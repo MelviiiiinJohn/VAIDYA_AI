@@ -1,0 +1,13 @@
+TITLE: Ashwagandha as a Unique Cause of Thyrotoxicosis Presenting With Supraventricular Tachycardia.
+PMID: 35475098
+DOI: 10.7759/cureus.23494
+JOURNAL: Cureus
+YEAR: 2022
+AUTHORS: Hawra I Kamal; Kunjal Patel; Alexandra Brdak; Jeremy Heffernan; Naseer Ahmad
+KEYWORDS: ashwagandha; herbal supplement; hyperthyroidism; supraventricular tachycardia; thyrotoxicosis
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/35475098/
+
+ABSTRACT:
+Ashwagandha root extract (ARE) is a reputed herbal supplement in Ayurvedic medicine for a variety of health conditions. To date, scant attention has been paid to thyrotoxicosis associated with Ashwagandha and it is rarely reported in the literature. We report a 73-year-old female who presented with supraventricular tachycardia, symptoms of hyperthyroidism and significantly low TSH levels, after two years of using ARE as a self-administered treatment for hypothyroidism. Full symptomatic resolution and biochemical improvement ensued upon cessation of the supplement. Though the pathophysiology remains obscure, we hope to promote awareness concerning this rare yet possible side effect of Ashwagandha.

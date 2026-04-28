@@ -1,0 +1,13 @@
+TITLE: Concept of cancer in ayurveda.
+PMID: 22556485
+DOI: 
+JOURNAL: Ancient science of life
+YEAR: 1982
+AUTHORS: G C Prasad; M Sahu; P J Deshpande
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22556485/
+
+ABSTRACT:
+The knowledge and management of the disease, cancer was not unknown to the ancient surgeons of India. Though the Sanskrit equivalent for this word is not found in Ayurvedic literature, diseases having the signs and symptoms similar to those of Cancer are discussed in various contexts. The present paper expounds those diseases with possible interpretations in modern system of medicine.

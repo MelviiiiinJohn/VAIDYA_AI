@@ -1,0 +1,13 @@
+TITLE: Acute renal failure secondary to ingestion of ayurvedic medicine containing mercury.
+PMID: 23960350
+DOI: 10.4103/0971-4065.114485
+JOURNAL: Indian journal of nephrology
+YEAR: 2013
+AUTHORS: K Sathe; U Ali; A Ohri
+KEYWORDS: Children; d-Penicillamine; heavy metal poisoning; hemodialysis; mercury intoxication; tubulointerstitial nephritis
+MESH_TERMS: 
+PUBLICATION_TYPES: Case Reports; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/23960350/
+
+ABSTRACT:
+Several traditional medicines contain potentially toxic heavy metals. Heavy metal poisoning is not an uncommon cause of renal damage, although the diagnosis can be easily missed. We report a case of chronic ingestion of an ayurvedic medicine containing mercury in a 2-year-old girl, resulting in anuric renal failure due to acute interstitial nephritis.

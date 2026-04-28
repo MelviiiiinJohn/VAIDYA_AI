@@ -1,0 +1,18 @@
+TITLE: Exploring the prevalence of Ayurveda use among Asian Indians.
+PMID: 19123878
+DOI: 10.1089/acm.2008.0106
+JOURNAL: Journal of alternative and complementary medicine (New York, N.Y.)
+YEAR: 2008
+AUTHORS: Yumi E Satow; Praveena D Kumar; Adam Burke; John F Inciardi
+KEYWORDS: 
+MESH_TERMS: Adult; Aged; Aged, 80 and over; Asian People; Attitude to Health; California; Cultural Characteristics; Female; Health Behavior; Health Knowledge, Attitudes, Practice; Herbal Medicine; Humans; India; Male; Medicine, Ayurvedic; Middle Aged; Phytotherapy; Surveys and Questionnaires
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/19123878/
+
+ABSTRACT:
+OBJECTIVE: Despite a growing body of literature on complementary and alternative medicine, there is still limited information on the use of Ayurveda in the United States. Because Ayurveda is one of the world's major traditional medical systems, knowledge of its use is important. In particular, information on utilization by Asian Indians living in the United States is needed due to increased immigration from India and related regions. Recent reports of heavy metal contamination of some imported Ayurveda products underscore this need. For this reason, an exploratory survey was conducted.
+DESIGN: A semistructured 21-item questionnaire was administered using face-to-face interviews.
+PARTICIPANTS AND SETTING: The study comprised a convenience sample of 64 Asian Indians living in Northern California.
+OUTCOME MEASURES: Main outcome measures included sociodemographic variables, questions on awareness, knowledge and use of Ayurvedic products or services, use of other nutritional/herbal products, and reasons for use.
+RESULTS: In the sample, 95% of the participants were aware of Ayurveda, 78% had knowledge of Ayurvedic products or treatments, and about 59% had used or were currently using Ayurveda. Only 18% of those using Ayurveda had informed their Western medical doctors.
+CONCLUSIONS: Given its common use in the United States by Asian Indians, its cultural relevance, potential therapeutic value, and possible safety concerns, physician and consumer education along with more empirical research is warranted.

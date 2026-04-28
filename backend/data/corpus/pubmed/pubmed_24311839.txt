@@ -1,0 +1,13 @@
+TITLE: Anti cancerous efficacy of Ayurvedic milk extract of Semecarpus anacardium nuts on hepatocellular carcinoma in Wistar rats.
+PMID: 24311839
+DOI: 
+JOURNAL: African journal of traditional, complementary, and alternative medicines : AJTCAM
+YEAR: 2013
+AUTHORS: Joice P Joseph; Sunant K Raval; Kamlesh A Sadariya; Mayur Jhala; Pranay Kumar
+KEYWORDS: Hepatocellular carcinoma; N-nitrosodiethylamine; Semecarpus anacardium; Wistar rats
+MESH_TERMS: Animals; Antineoplastic Agents, Phytogenic; Carcinoma, Hepatocellular; Diethylnitrosamine; Female; Liver; Liver Neoplasms; Medicine, Ayurvedic; Milk; Nuts; Phenobarbital; Phytotherapy; Plant Extracts; Rats; Rats, Wistar; Semecarpus
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/24311839/
+
+ABSTRACT:
+The objective of the study was to determine the anticancerous efficacy of Ayurvedic preparation made of Semecarpus anacardium (SA) nuts. Five groups of rats were used for the study. Group I served as water control. Hepatocellular carcinoma (HCC) was induced in groups II, III and IV animals using N-nitrosodiethylamine as inducing agent followed by phenobarbitone as promoter for 13 weeks. Group-II animals were kept untreated as hepatocellular carcinoma control. Group-III animals were treated with Ayurvedic milk extract of Semecarpus anacardium nuts at dose mentioned in Ashtangahridaya, an authentic book of Ayurveda for 49 days and group-IV animals were treated with doxorubicin as reference drug at dose of 1mg/kg twice a week for 7 weeks. Group V animals were kept as drug (SA nut milk extract) control for studying the effect of nut milk extract on normal rats. After 154 days of experiment, all animals were subjected to screening for HCC by estimation of liver enzymes, HCC marker (alpha-2 macroglobulin) and histopathology. Both liver enzymes and HCC marker were increased in hepatocellular carcinoma control along with neoplastic changes in liver and were decreased in Semecarpus anacardium nut milk extract treated group. The Ayurvedic drug showed positive correlation with the action of doxorubicin. This study demonstrated the efficacy of Semecarpus anacardium nut milk extract for the treatment of hepatocellular carcinoma either alone or along with chemotherapy.

@@ -1,0 +1,13 @@
+TITLE: Ayurvedic medicine. Core concept, therapeutic principles, and current relevance.
+PMID: 11795092
+DOI: 10.1016/s0025-7125(03)00073-7
+JOURNAL: The Medical clinics of North America
+YEAR: 2002
+AUTHORS: Arvind Chopra; Vijay V Doiphode
+KEYWORDS: 
+MESH_TERMS: Arthritis; Disease; Humans; Medicine, Ayurvedic; Obesity; Plant Preparations
+PUBLICATION_TYPES: Journal Article; Review
+URL: https://pubmed.ncbi.nlm.nih.gov/11795092/
+
+ABSTRACT:
+In the prebiblical Ayurvedic origins, every creation inclusive of a human being is a model of the universe. In this model, the basic matter and the dynamic forces (Dosha) of the nature determine health and disease, and the medicinal value of any substance (plant and mineral). The Ayurvedic practices (chiefly that of diet, life style, and the Panchkarama) aim to maintain the Dosha equilibrium. Despite a holistic approach aimed to cure disease, therapy is customized to the individual's constitution (Prakruti). Numerous Ayurvedic medicines (plant derived in particular) have been tested for their biological (especially immunomodulation) and clinical potential using modern ethnovalidation, and thereby setting an interface with modern medicine. To understand Ayurvedic medicine, it would be necessary to first understand the origin, basic concept and principles of Ayurveda.

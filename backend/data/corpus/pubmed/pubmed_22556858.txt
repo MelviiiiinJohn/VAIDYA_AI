@@ -1,0 +1,13 @@
+TITLE: Anti - tumour effect of berberis asiatica roxb. Ex. Dc. On dalton's lymphoma ascite.
+PMID: 22556858
+DOI: 
+JOURNAL: Ancient science of life
+YEAR: 1998
+AUTHORS: E P Kumar; A A Elshurafa; K Elango; T Subburaju; B Suresh
+KEYWORDS: 
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22556858/
+
+ABSTRACT:
+Berberis asiatica Roxb. Ex. Dc., non Griff. Belongs to the family berberidaceae commonly occurring in the dry outer Himalaya, Assam etc. Roots along with stem bark s a reputed drug in Ayurvedic medicine contain several alkaloids. 50% Ethaolnic extract of roots reported to posses anti-cancer activity. The present study examines the antitumour effect of ethanolic root extract (BRE) against Dalton's lymphoma ascites tumour cells and solid tumour in swiss albino mice, A significant enhancement of mean survival time of BRE treated tumour bearing mice was found. Oral administration of BRE reduced the solid tumour induced by DLE and restored the altered haematological parameters to normal.

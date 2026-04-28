@@ -1,0 +1,13 @@
+TITLE: Natural Protective Mechanisms of Cucumis callosus Leaves in Escherichia Species-Induced Urinary Tract Infection: An Integrated In Silico and In Vivo Study.
+PMID: 41599095
+DOI: 10.3390/pathogens15010111
+JOURNAL: Pathogens (Basel, Switzerland)
+YEAR: 2026
+AUTHORS: Meenal Sahu; Tripti Paliwal; Radhika Joshi; Arya Kuhu Vishwapriya; Namita Misra; Smita Jain; Gautam Singhvi; Gulshan Kumar; Devesh U Kapoor; Dipjyoti Chakraborty; Swapnil Sharma
+KEYWORDS: Cucumis callosus; LC-MS analysis; ayurvedic medicine; bioassay-guided fractionation; urinary tract infection
+MESH_TERMS: Urinary Tract Infections; Plant Leaves; Animals; Plant Extracts; Female; Molecular Docking Simulation; Anti-Bacterial Agents; Rats; Disease Models, Animal; Escherichia coli Infections; Computer Simulation; Microbial Sensitivity Tests
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/41599095/
+
+ABSTRACT:
+Leaves of Cucumis callosus, traditionally employed in Ayurvedic medicine for the treatment of urinary disorders, were investigated in depth for their therapeutic potential against bacterially induced urinary tract infection (UTI) for the first time. The present work is the first to explore the antibacterial activity of C. callosus leaf fractions with an integrative in silico, in vitro, and in vivo approach. Through bioassay-guided fractionation, the chloroform fraction (F1) was identified as the most active, exhibiting potent activity against Uropathogenic Escherichia spp. species. Liquid chromatography-mass spectrometry (LC-MS) analysis of F1 revealed the presence of bioactive compounds, including stigmasterol, 1,2,3,4-tetrahydroisoquinoline, lactose, hydroxy(mesityl)acetic acid, and 2,4-di-tert-butylphenol. Molecular docking studies validated the strong binding affinities of these compounds for bacterial resistance enzymes, including AmpC β-lactamase and carbapenemases, thereby providing plausible mechanisms of antimicrobial action. In vivo studies carried out on female rats infected with Escherichia spp. species revealed a dose-dependent reduction in bacterial load, with a significant decrease in urinary tract inflammation upon F1 administration. Histopathological evaluation confirmed the protective effect, with reduced epithelial damage and inflammation in bladder tissues. These findings indicate significant antibacterial and tissue-protective effects of the C. callosus leaf fraction F1, supporting its ethnomedicinal use and establishing it as a promising phytotherapeutic agent for the treatment of urinary tract infections.

@@ -1,0 +1,13 @@
+TITLE: Acute and subacute oral toxicity evaluation of Ayurvedic formulation Tapyadi loha in rats.
+PMID: 39165010
+DOI: 10.1080/01480545.2024.2389965
+JOURNAL: Drug and chemical toxicology
+YEAR: 2024
+AUTHORS: Piyush H Hinge; Mukul S Tambe; Prajakta H Murudkar; Akshay M Baheti; Chandrashekhar S Mote; S B Chandrasekar; Manasi R Nimbalkar; Anil T Pawar
+KEYWORDS: Acute toxicity; OECD guidelines; Tapyadi loha; rats; repeated dose toxicity; sub-acute toxicity
+MESH_TERMS: Animals; Medicine, Ayurvedic; Male; Administration, Oral; Female; Toxicity Tests, Acute; Rats; Toxicity Tests, Subacute; Dose-Response Relationship, Drug; Rats, Wistar
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/39165010/
+
+ABSTRACT:
+Ayurveda is one of the oldest systems of traditional medicine that provides treatments for a wide range of acute and chronic health problems. It is a common myth amongst people that Ayurvedic drugs have no side effects, whereas the fact is that these drugs can cause adverse effects. Despite their wide use, the safety data of many Ayurvedic formulations are still unavailable. Tapyadi loha is an Ayurvedic formulation traditionally claimed for iron deficiency anemia in pregnant and non-pregnant patients. However, no scientific study has been conducted to evaluate its oral toxicity. Hence, the present study evaluated the acute and subacute oral toxicity of the Tapyadi loha according to the OECD test guidelines 425 and 407, respectively. Tapyadi loha did not cause mortality nor any signs of toxicity when given once orally at a dose of 2000 mg/kg. Subacute toxicity study showed no mortality as well as no behavioral, hematological, biochemical and histopathological abnormalities in rats treated with Tapyadi loha formulation at 250, 500 and 1000 mg/kg for 28 days. It is concluded that the Tapyadi loha is safe at a single dose of 2000 mg/kg and 28 days repeated dose of 1000 mg/kg by oral route in rats.

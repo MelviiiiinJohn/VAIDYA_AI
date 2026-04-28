@@ -1,0 +1,13 @@
+TITLE: Effects of Ayurvedic practices on quality of life of health professionals in Brazil: trends from a quasi experimental study.
+PMID: 38925044
+DOI: 10.1016/j.jaim.2024.100932
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2024
+AUTHORS: Barbara Esteves das Neves; Nina Claudia Barboza da Silva
+KEYWORDS: Ayurveda; Health promotion; Integrative medicine; Lifestyle medicine; Public health; Traditional medicine
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/38925044/
+
+ABSTRACT:
+Integral health encompasses the way individuals live, considering their quality of life. An inadequate lifestyle can harm human health, increasing the risk of developing chronic non-communicable diseases, which represent 71% of the causes of death worldwide and 54.7% in Brazil. The COVID-19 pandemic has led to impacts on quality of life, resulting from lifestyle changes, especially among health professionals. This constitutes an important factor in the health-disease relationship and the core of the healthcare approach embraced by Ayurveda. The present study evaluated the role of daily Ayurvedic practices in improving the quality of life of health professionals working in the Family Health Strategy of SUS in Paty do Alferes/RJ, Brazil. Ayurveda practices based on Trayopastamba were introduced to 30 health professionals through lectures and guided activities from July to October 2021, spanning three months. Quality of life was assessed using the WHOQOL-BREF questionnaire before and after the intervention. An improvement in perceived quality of life was observed in the physical, psychological, and environmental domains (p > 0.05), while the social domain did not show statistically significant results. The physical domain demonstrated the most substantial score increase (10.95). Conversely, the social domain displayed the smallest rise in scores (5.83). In conclusion, the daily Ayurvedic practices demonstrated the potential to enhance the quality of life in this group, contributing to health promotion in a practical and economically accessible manner.

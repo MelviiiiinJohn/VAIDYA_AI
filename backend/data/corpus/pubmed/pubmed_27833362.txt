@@ -1,0 +1,13 @@
+TITLE: Ayurvedic research and methodology: Present status and future strategies.
+PMID: 27833362
+DOI: 10.4103/0974-8520.190699
+JOURNAL: Ayu
+YEAR: 2015
+AUTHORS: Ashutosh Chauhan; Deepak Kumar Semwal; Satyendra Prasad Mishra; Ruchi Badoni Semwal
+KEYWORDS: Ayurvedic research and methodology; Rasayana; personalized medicine; traditional medicine
+MESH_TERMS: 
+PUBLICATION_TYPES: Review; Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/27833362/
+
+ABSTRACT:
+Ayurveda is a science of life with a holistic approach to health and personalized medicine. It is one of the oldest medical systems, which comprises thousands of medical concepts and hypothesis. Interestingly, Ayurveda has ability to treat many chronic diseases such as cancer, diabetes, arthritis, and asthma, which are untreatable in modern medicine. Unfortunately, due to lack of scientific validation in various concepts, this precious gift from our ancestors is trailing. Hence, evidence-based research is highly needed for global recognition and acceptance of Ayurveda, which needs further advancements in the research methodology. The present review highlights various fields of research including literary, fundamental, drug, pharmaceutical, and clinical research in Ayurveda. The review further focuses to improve the research methodology for Ayurveda with main emphasis on the fundamental research. This attempt will certainly encourage young researchers to work on various areas of research for the development and promotion of Ayurveda.

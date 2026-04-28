@@ -1,0 +1,13 @@
+TITLE: Pharmacognostical and physicochemical analysis of Tamarindus indica Linn. stem.
+PMID: 22529673
+DOI: 10.4103/0975-9476.93939
+JOURNAL: Journal of Ayurveda and integrative medicine
+YEAR: 2012
+AUTHORS: Naveena Kodlady; B J Patgiri; C R Harisha; V J Shukla
+KEYWORDS: Ayurveda; Chincha; powder microscopy; tamarind; thin layer chromatography
+MESH_TERMS: 
+PUBLICATION_TYPES: Journal Article
+URL: https://pubmed.ncbi.nlm.nih.gov/22529673/
+
+ABSTRACT:
+Tamarindus indica Linn. fruits (Chincha) are extensively used in culinary preparations in Indian civilization. Its vast medicinal uses are documented in Ayurvedic classics and it can be used singly or as a component of various formulations. Besides fruit, the Kasta (wood) of T. indica L. is also important and used to prepare Kshara (alkaline extract) an Ayurvedic dosage form. Pharmacognostical and physicochemical details of Chincha Kasta are not available in authentic literature including API (Ayurvedic Pharmacopoeia of India). The study is an attempt in this direction. T. indica L. stem with heartwood was selected and morphological, microscopic and physicochemical standardization characters along with TLC finger print, and fluorescence analysis were documented. Transverse section of stem showed important characters such as phelloderm, stone cells layer, fiber groups, calcium oxalate, crystal fibers, and tylosis in heartwood region. Four characteristic spots were observed under UV long wave, in thin layer chromatography with the solvent combination of toluene: ethyl acetate (8:2). The study can help correct identification and standardization of this plant material.
