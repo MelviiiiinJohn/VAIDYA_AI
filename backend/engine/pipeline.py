@@ -23,6 +23,7 @@ def ingest_corpus(
     corpus_dir: str | None = None,
     chunk_size: int = 400,
     chunk_overlap: int = 80,
+    reset_index: bool = False,
 ) -> dict[str, Any]:
     """
     Full ingestion pipeline:
@@ -37,6 +38,7 @@ def ingest_corpus(
                        Defaults to ``<data_dir>/corpus``.
         chunk_size:    Target chunk size in characters.
         chunk_overlap: Character overlap between chunks.
+        reset_index:   Clear the existing FAISS index before re-indexing.
 
     Returns:
         Summary dict with keys:
@@ -82,6 +84,9 @@ def ingest_corpus(
 
     # ── Step 3: Embed + Store ──
     store = get_vector_store()
+    if reset_index:
+        logger.info("Resetting vector store before ingestion.")
+        store.clear()
 
     texts = [c.text for c in chunks]
     metadatas = [
@@ -112,6 +117,7 @@ def ingest_corpus(
         "files_processed": len(documents),
         "total_chunks": len(chunks),
         "source_breakdown": source_breakdown,
+        "reset_index": reset_index,
         "errors": [],
     }
 
