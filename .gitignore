@@ -35,3 +35,5 @@ Thumbs.db
 *.enc
 
 frontend/env.txt
+
+.venv
