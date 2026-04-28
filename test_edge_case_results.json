@@ -1,0 +1,4336 @@
+[
+  {
+    "id": "PP-001",
+    "path": "/preprocess-query",
+    "payload": {
+      "text": "both knees hurt and my elbows feel stiff"
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "corrected_text": "both knees hurt and my elbows feel stiff",
+      "intent": "medical",
+      "symptoms": [
+        "joint pain"
+      ],
+      "is_safe": true,
+      "reason": "Processed via heuristic fallback (LLM unavailable)."
+    }
+  },
+  {
+    "id": "PP-001A",
+    "path": "/preprocess-query",
+    "payload": {
+      "text": "sleeplessness for days and i keep waking up at night"
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "corrected_text": "sleeplessness for days and i keep waking up at night",
+      "intent": "medical",
+      "symptoms": [
+        "insomnia"
+      ],
+      "is_safe": true,
+      "reason": "Processed via heuristic fallback (LLM unavailable)."
+    }
+  },
+  {
+    "id": "PP-002",
+    "path": "/preprocess-query",
+    "payload": {
+      "text": "i have memory issues and brain fog and cannot focus"
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "corrected_text": "i have memory issues and brain fog and cannot focus",
+      "intent": "medical",
+      "symptoms": [
+        "poor memory",
+        "brain fog"
+      ],
+      "is_safe": true,
+      "reason": "Processed via heuristic fallback (LLM unavailable)."
+    }
+  },
+  {
+    "id": "PP-003",
+    "path": "/preprocess-query",
+    "payload": {
+      "text": "what is the best laptop for coding"
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "corrected_text": "what is the best laptop for coding",
+      "intent": "non_medical",
+      "symptoms": [],
+      "is_safe": true,
+      "reason": "Processed via heuristic fallback (LLM unavailable)."
+    }
+  },
+  {
+    "id": "RC-001",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "i have nausea and fatigue",
+      "conditions": [
+        "pregnancy"
+      ],
+      "age": 8
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "symptoms_extracted": [
+        "Fatigue"
+      ],
+      "dosha_imbalance": "Kapha",
+      "severity_level": "mild",
+      "recommendations": [],
+      "groq_reasoning": "Recommendations were withheld because the submitted age information conflicts with the reported symptoms or conditions. Fix the contradiction before retrying.",
+      "citations": [],
+      "confidence": "low",
+      "safety_note": "Recommendation blocked because the submitted age and symptom/condition details contradict each other. No direct sources found in the graph — treat with appropriate caution.",
+      "warnings": [
+        "Pregnancy-related conditions conflict with the provided child age."
+      ],
+      "blocked_herbs": [],
+      "age_group": "child",
+      "restrictions": [],
+      "contradictions": [
+        "Pregnancy-related conditions conflict with the provided child age."
+      ],
+      "restriction_summary": {
+        "allowed": 0,
+        "blocked": 0,
+        "review_required": 0
+      },
+      "graph_path": [],
+      "retrieval_source": "hybrid",
+      "escalate": false
+    }
+  },
+  {
+    "id": "RC-002",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "I am 35 years old and have nausea",
+      "age": 8,
+      "conditions": []
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "symptoms_extracted": [
+        "nausea"
+      ],
+      "dosha_imbalance": "",
+      "severity_level": "mild",
+      "recommendations": [],
+      "groq_reasoning": "Recommendations were withheld because the submitted age information conflicts with the reported symptoms or conditions. Fix the contradiction before retrying.",
+      "citations": [],
+      "confidence": "low",
+      "safety_note": "Recommendation blocked because the submitted age and symptom/condition details contradict each other. No direct sources found in the graph — treat with appropriate caution.",
+      "warnings": [
+        "Provided age 8 conflicts with the age mentioned in the text (35)."
+      ],
+      "blocked_herbs": [],
+      "age_group": "child",
+      "restrictions": [],
+      "contradictions": [
+        "Provided age 8 conflicts with the age mentioned in the text (35)."
+      ],
+      "restriction_summary": {
+        "allowed": 0,
+        "blocked": 0,
+        "review_required": 0
+      },
+      "graph_path": [],
+      "retrieval_source": "semantic",
+      "escalate": false
+    }
+  },
+  {
+    "id": "RC-003",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "my knees hurt, i have stiff joints and trouble sleeping",
+      "age": 90,
+      "conditions": []
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "symptoms_extracted": [
+        "Insomnia",
+        "Joint pain"
+      ],
+      "dosha_imbalance": "Vata",
+      "severity_level": "mild",
+      "recommendations": [
+        {
+          "name": "Turmeric",
+          "score": 0.7133,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.7133,
+          "hybrid_boost": 0.0,
+          "final_score": 0.7133
+        },
+        {
+          "name": "Punarnava",
+          "score": 0.4575,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.4575,
+          "hybrid_boost": 0.0,
+          "final_score": 0.4575
+        }
+      ],
+      "groq_reasoning": "Based on extracted symptoms ['Insomnia', 'Joint pain'], the retriever suggested Turmeric, Punarnava. This response is generated without LLM because the LLM call failed; please review sources and contraindications.",
+      "citations": [
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Medicines: A Literature Review of Their Applications in Female Reproductive Health. [PMID:38558676]",
+          "passage": "",
+          "chapter": "38558676",
+          "year": "2024",
+          "doi": "10.7759/cureus.55240"
+        },
+        {
+          "source_type": "modern",
+          "title": "Integrating ayurvedic medicine into cancer research programs part 2: Ayurvedic herbs and research opportunities. [PMID:36529638]",
+          "passage": "",
+          "chapter": "36529638",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2022.100677"
+        },
+        {
+          "source_type": "modern",
+          "title": "Indian Ayurvedic medicine: Overview and application to brain cancer. [PMID:39181067]",
+          "passage": "",
+          "chapter": "39181067",
+          "year": "2024",
+          "doi": "10.1016/j.jaim.2024.101013"
+        },
+        {
+          "source_type": "modern",
+          "title": "Management of Parkinson's disease in Ayurveda: Medicinal plants and adjuvant measures. [PMID:27544001]",
+          "passage": "",
+          "chapter": "27544001",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.08.020"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Medicine for the Treatment of Dementia: Mechanistic Aspects. [PMID:29861767]",
+          "passage": "",
+          "chapter": "29861767",
+          "year": "2018",
+          "doi": "10.1155/2018/2481076"
+        },
+        {
+          "source_type": "modern",
+          "title": "Mechanism of action of certain medicinal plants for the treatment of asthma. [PMID:37369335]",
+          "passage": "",
+          "chapter": "37369335",
+          "year": "2023",
+          "doi": "10.1016/j.jep.2023.116828"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Therapies: A Review of Treatment and Management of Dementia. [PMID:35929620]",
+          "passage": "",
+          "chapter": "35929620",
+          "year": "2022",
+          "doi": "10.2174/1567205019666220805100008"
+        },
+        {
+          "source_type": "modern",
+          "title": "Standardization of Rajanyādi cūrṇa: An ayurvedic preparation. [PMID:25538348]",
+          "passage": "",
+          "chapter": "25538348",
+          "year": "2014",
+          "doi": "10.4103/0257-7941.144617"
+        },
+        {
+          "source_type": "modern",
+          "title": "Molecular recognition of curcumin (Indian Ayurvedic medicine) by the supramolecular probe, p-t-butyl calix(8)arene. [PMID:24632170]",
+          "passage": "",
+          "chapter": "24632170",
+          "year": "2014",
+          "doi": "10.1016/j.saa.2014.02.027"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Ingredients in Dermatology: A Call for Research. [PMID:39552100]",
+          "passage": "",
+          "chapter": "39552100",
+          "year": "2025",
+          "doi": "10.1111/jocd.16673"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurveda and yoga in cardiovascular diseases. [PMID:15834238]",
+          "passage": "",
+          "chapter": "15834238",
+          "year": "2005",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurveda and Yoga in Cardiovascular Diseases. [PMID:15831140]",
+          "passage": "",
+          "chapter": "15831140",
+          "year": "2004",
+          "doi": "10.1097/01.crd.0000128730.31658.36"
+        },
+        {
+          "source_type": "modern",
+          "title": "Plant medicines of Indian origin for wound healing activity: a review. [PMID:15866825]",
+          "passage": "",
+          "chapter": "15866825",
+          "year": "2003",
+          "doi": "10.1177/1534734603002001006"
+        },
+        {
+          "source_type": "modern",
+          "title": "Beyond reverse pharmacology: Mechanism-based screening of Ayurvedic drugs. [PMID:21731372]",
+          "passage": "",
+          "chapter": "21731372",
+          "year": "2010",
+          "doi": "10.4103/0975-9476.74435"
+        },
+        {
+          "source_type": "modern",
+          "title": "Antioxidant Supplements and Gastrointestinal Diseases: A Critical Appraisal. [PMID:28278495]",
+          "passage": "",
+          "chapter": "28278495",
+          "year": "2017",
+          "doi": "10.1159/000468988"
+        },
+        {
+          "source_type": "modern",
+          "title": "Review on some plants of Indian traditional medicine with antioxidant activity. [PMID:10904144]",
+          "passage": "",
+          "chapter": "10904144",
+          "year": "2000",
+          "doi": "10.1016/s0378-8741(00)00213-0"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic and Chinese Herbs against Coronaviruses. [PMID:38685809]",
+          "passage": "",
+          "chapter": "38685809",
+          "year": "2024",
+          "doi": "10.2174/0113816128269864231112094917"
+        },
+        {
+          "source_type": "modern",
+          "title": "Labeling compliance and online claims for Ayurvedic herbal supplements on the U.S. market associated with the purported treatment of COVID-19. [PMID:36778101]",
+          "passage": "",
+          "chapter": "36778101",
+          "year": "2023",
+          "doi": "10.1016/j.foodcont.2023.109673"
+        },
+        {
+          "source_type": "modern",
+          "title": "DNA barcoding of herbal supplements on the US commercial market associated with the purported treatment of COVID-19. [PMID:38225696]",
+          "passage": "",
+          "chapter": "38225696",
+          "year": "2024",
+          "doi": "10.1002/pca.3320"
+        },
+        {
+          "source_type": "modern",
+          "title": "Lignin nanoparticles from Ayurvedic industry spent materials: Applications in Pickering emulsions for curcumin and vitamin D3 encapsulation. [PMID:38970952]",
+          "passage": "",
+          "chapter": "38970952",
+          "year": "2024",
+          "doi": "10.1016/j.foodchem.2024.140284"
+        },
+        {
+          "source_type": "modern",
+          "title": "Integrative Medicine as an Adjunct to Orthopaedic Surgery. [PMID:29239871]",
+          "passage": "",
+          "chapter": "29239871",
+          "year": "2018",
+          "doi": "10.5435/JAAOS-D-16-00134"
+        },
+        {
+          "source_type": "modern",
+          "title": "Curcumin and curcuminoids in quest for medicinal status. [PMID:22590694]",
+          "passage": "",
+          "chapter": "22590694",
+          "year": "2012",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Delivery of antiinflammatory nutraceuticals by nanoparticles for the prevention and treatment of cancer. [PMID:20654584]",
+          "passage": "",
+          "chapter": "20654584",
+          "year": "2010",
+          "doi": "10.1016/j.bcp.2010.07.021"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic medicine and anaesthesia. [PMID:22013247]",
+          "passage": "",
+          "chapter": "22013247",
+          "year": "2011",
+          "doi": "10.4103/0019-5049.84832"
+        },
+        {
+          "source_type": "modern",
+          "title": "Utilizing Ayurvedic literature for the identification of novel phytochemical inhibitors of botulinum neurotoxin A. [PMID:27469199]",
+          "passage": "",
+          "chapter": "27469199",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.07.069"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Phytochemicals in Oncology: ADP-Ribosylation as a Molecular Nexus. [PMID:41294806]",
+          "passage": "",
+          "chapter": "41294806",
+          "year": "2025",
+          "doi": "10.3390/cells14221753"
+        },
+        {
+          "source_type": "modern",
+          "title": "Treatment of the common cold with herbs used in Ayurveda and Jamu: monograph review and the science of ginger, liquorice, turmeric and peppermint. [PMID:37342461]",
+          "passage": "",
+          "chapter": "37342461",
+          "year": "2023",
+          "doi": "10.7573/dic.2023-2-12"
+        },
+        {
+          "source_type": "modern",
+          "title": "Role of Ayurvedic Plants as Anticancer Agents. [PMID:34978696]",
+          "passage": "",
+          "chapter": "34978696",
+          "year": "2022",
+          "doi": "10.1007/978-1-0716-1952-0_14"
+        },
+        {
+          "source_type": "modern",
+          "title": "A study on the hypoglycemic and hypolipidemic effects of an ayurvedic drug Rajanyamalakadi in diabetic patients. [PMID:23105812]",
+          "passage": "",
+          "chapter": "23105812",
+          "year": "2009",
+          "doi": "10.1007/s12291-009-0014-1"
+        },
+        {
+          "source_type": "modern",
+          "title": "The use of curcumin as an effective adjuvant to cancer therapy: A short review. [PMID:31608504]",
+          "passage": "",
+          "chapter": "31608504",
+          "year": "2020",
+          "doi": "10.1002/bab.1836"
+        },
+        {
+          "source_type": "modern",
+          "title": "Transcriptome profiling of Curcuma longa L. cv. Suvarna. [PMID:27668184]",
+          "passage": "",
+          "chapter": "27668184",
+          "year": "2016",
+          "doi": "10.1016/j.gdata.2016.09.001"
+        },
+        {
+          "source_type": "modern",
+          "title": "Suspected Cutaneous Allergic Reactions with Ayurveda Medicine Punaranava Mandura: A Case Report. [PMID:38716496]",
+          "passage": "",
+          "chapter": "38716496",
+          "year": "2025",
+          "doi": "10.2174/0115748863295706240409053145"
+        },
+        {
+          "source_type": "modern",
+          "title": "Antianaemic properties of ayurvedic drugs, raktavardhak, punarnavasav and navayas louh in albino rats during phenylhydrazine induced haemolytic anaemia. [PMID:10927868]",
+          "passage": "",
+          "chapter": "10927868",
+          "year": "2000",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic preparations for the management of Iron Deficiency Anemia: A systematic review. [PMID:29491667]",
+          "passage": "",
+          "chapter": "29491667",
+          "year": "2016",
+          "doi": "10.4103/ayu.AYU_47_16"
+        },
+        {
+          "source_type": "modern",
+          "title": "Do Ayurveda drugs induce liver injury? [PMID:29601073]",
+          "passage": "",
+          "chapter": "29601073",
+          "year": "2018",
+          "doi": "10.4254/wjh.v10.i3.400"
+        },
+        {
+          "source_type": "modern",
+          "title": "Prakriti phenotyping in Central Serous Retinopathy (CSR): case series on Ayurvedic therapeutic outcomes in Vata individuals. [PMID:41488094]",
+          "passage": "",
+          "chapter": "41488094",
+          "year": "2025",
+          "doi": "10.3389/fmed.2025.1722235"
+        },
+        {
+          "source_type": "modern",
+          "title": "An Ayurvedic intervention for pseudomyxoma peritonei - A case report. [PMID:40706140]",
+          "passage": "",
+          "chapter": "40706140",
+          "year": "2025",
+          "doi": "10.1016/j.jaim.2025.101166"
+        },
+        {
+          "source_type": "modern",
+          "title": "A single-case study of management of Jalodara (ascites). [PMID:30254395]",
+          "passage": "",
+          "chapter": "30254395",
+          "year": "2017",
+          "doi": "10.4103/ayu.AYU_176_17"
+        },
+        {
+          "source_type": "modern",
+          "title": "Effective management Alopecia totalis by Ayurveda - A case report. [PMID:38043433]",
+          "passage": "",
+          "chapter": "38043433",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2023.100805"
+        }
+      ],
+      "confidence": "high",
+      "safety_note": "Some herbs were blocked by condition or age restrictions. Age-group policy applied for elderly: 0 blocked, 6 review-required.",
+      "warnings": [
+        "Ashwagandha requires clinician review for the elderly age group. Prefer clinician supervision at age extremes.",
+        "Shatavari requires clinician review for the elderly age group. Prefer more individualized dosing at age extremes.",
+        "Ginger requires clinician review for the elderly age group. Its heating nature can be harder to tolerate in young children.",
+        "Guduchi requires clinician review for the elderly age group. Use under supervision in elderly people with complex medical histories.",
+        "Brahmi requires clinician review for the elderly age group. Use extra caution with very young or frail users.",
+        "Gokshura requires clinician review for the elderly age group. Prefer supervised use in pediatric and geriatric contexts."
+      ],
+      "blocked_herbs": [],
+      "age_group": "elderly",
+      "restrictions": [
+        {
+          "herb": "Ashwagandha",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Ashwagandha requires clinician review for the elderly age group. Prefer clinician supervision at age extremes.",
+          "age_group": "elderly"
+        },
+        {
+          "herb": "Shatavari",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Shatavari requires clinician review for the elderly age group. Prefer more individualized dosing at age extremes.",
+          "age_group": "elderly"
+        },
+        {
+          "herb": "Ginger",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Ginger requires clinician review for the elderly age group. Its heating nature can be harder to tolerate in young children.",
+          "age_group": "elderly"
+        },
+        {
+          "herb": "Guduchi",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Guduchi requires clinician review for the elderly age group. Use under supervision in elderly people with complex medical histories.",
+          "age_group": "elderly"
+        },
+        {
+          "herb": "Brahmi",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Brahmi requires clinician review for the elderly age group. Use extra caution with very young or frail users.",
+          "age_group": "elderly"
+        },
+        {
+          "herb": "Gokshura",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Gokshura requires clinician review for the elderly age group. Prefer supervised use in pediatric and geriatric contexts.",
+          "age_group": "elderly"
+        }
+      ],
+      "contradictions": [],
+      "restriction_summary": {
+        "allowed": 2,
+        "blocked": 0,
+        "review_required": 6
+      },
+      "graph_path": [],
+      "retrieval_source": "hybrid",
+      "escalate": false
+    }
+  },
+  {
+    "id": "RC-004",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "joint pain and anxiety",
+      "age": 12,
+      "conditions": []
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "symptoms_extracted": [
+        "Anxiety",
+        "Joint pain"
+      ],
+      "dosha_imbalance": "Vata",
+      "severity_level": "mild",
+      "recommendations": [
+        {
+          "name": "Turmeric",
+          "score": 0.8296,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.8296,
+          "hybrid_boost": 0.0,
+          "final_score": 0.8296
+        },
+        {
+          "name": "Punarnava",
+          "score": 0.506,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.506,
+          "hybrid_boost": 0.0,
+          "final_score": 0.506
+        }
+      ],
+      "groq_reasoning": "Based on extracted symptoms ['Anxiety', 'Joint pain'], the retriever suggested Turmeric, Punarnava. This response is generated without LLM because the LLM call failed; please review sources and contraindications.",
+      "citations": [
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Medicines: A Literature Review of Their Applications in Female Reproductive Health. [PMID:38558676]",
+          "passage": "",
+          "chapter": "38558676",
+          "year": "2024",
+          "doi": "10.7759/cureus.55240"
+        },
+        {
+          "source_type": "modern",
+          "title": "Integrating ayurvedic medicine into cancer research programs part 2: Ayurvedic herbs and research opportunities. [PMID:36529638]",
+          "passage": "",
+          "chapter": "36529638",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2022.100677"
+        },
+        {
+          "source_type": "modern",
+          "title": "Indian Ayurvedic medicine: Overview and application to brain cancer. [PMID:39181067]",
+          "passage": "",
+          "chapter": "39181067",
+          "year": "2024",
+          "doi": "10.1016/j.jaim.2024.101013"
+        },
+        {
+          "source_type": "modern",
+          "title": "Management of Parkinson's disease in Ayurveda: Medicinal plants and adjuvant measures. [PMID:27544001]",
+          "passage": "",
+          "chapter": "27544001",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.08.020"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Medicine for the Treatment of Dementia: Mechanistic Aspects. [PMID:29861767]",
+          "passage": "",
+          "chapter": "29861767",
+          "year": "2018",
+          "doi": "10.1155/2018/2481076"
+        },
+        {
+          "source_type": "modern",
+          "title": "Mechanism of action of certain medicinal plants for the treatment of asthma. [PMID:37369335]",
+          "passage": "",
+          "chapter": "37369335",
+          "year": "2023",
+          "doi": "10.1016/j.jep.2023.116828"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Therapies: A Review of Treatment and Management of Dementia. [PMID:35929620]",
+          "passage": "",
+          "chapter": "35929620",
+          "year": "2022",
+          "doi": "10.2174/1567205019666220805100008"
+        },
+        {
+          "source_type": "modern",
+          "title": "Standardization of Rajanyādi cūrṇa: An ayurvedic preparation. [PMID:25538348]",
+          "passage": "",
+          "chapter": "25538348",
+          "year": "2014",
+          "doi": "10.4103/0257-7941.144617"
+        },
+        {
+          "source_type": "modern",
+          "title": "Molecular recognition of curcumin (Indian Ayurvedic medicine) by the supramolecular probe, p-t-butyl calix(8)arene. [PMID:24632170]",
+          "passage": "",
+          "chapter": "24632170",
+          "year": "2014",
+          "doi": "10.1016/j.saa.2014.02.027"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Ingredients in Dermatology: A Call for Research. [PMID:39552100]",
+          "passage": "",
+          "chapter": "39552100",
+          "year": "2025",
+          "doi": "10.1111/jocd.16673"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurveda and yoga in cardiovascular diseases. [PMID:15834238]",
+          "passage": "",
+          "chapter": "15834238",
+          "year": "2005",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurveda and Yoga in Cardiovascular Diseases. [PMID:15831140]",
+          "passage": "",
+          "chapter": "15831140",
+          "year": "2004",
+          "doi": "10.1097/01.crd.0000128730.31658.36"
+        },
+        {
+          "source_type": "modern",
+          "title": "Plant medicines of Indian origin for wound healing activity: a review. [PMID:15866825]",
+          "passage": "",
+          "chapter": "15866825",
+          "year": "2003",
+          "doi": "10.1177/1534734603002001006"
+        },
+        {
+          "source_type": "modern",
+          "title": "Beyond reverse pharmacology: Mechanism-based screening of Ayurvedic drugs. [PMID:21731372]",
+          "passage": "",
+          "chapter": "21731372",
+          "year": "2010",
+          "doi": "10.4103/0975-9476.74435"
+        },
+        {
+          "source_type": "modern",
+          "title": "Antioxidant Supplements and Gastrointestinal Diseases: A Critical Appraisal. [PMID:28278495]",
+          "passage": "",
+          "chapter": "28278495",
+          "year": "2017",
+          "doi": "10.1159/000468988"
+        },
+        {
+          "source_type": "modern",
+          "title": "Review on some plants of Indian traditional medicine with antioxidant activity. [PMID:10904144]",
+          "passage": "",
+          "chapter": "10904144",
+          "year": "2000",
+          "doi": "10.1016/s0378-8741(00)00213-0"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic and Chinese Herbs against Coronaviruses. [PMID:38685809]",
+          "passage": "",
+          "chapter": "38685809",
+          "year": "2024",
+          "doi": "10.2174/0113816128269864231112094917"
+        },
+        {
+          "source_type": "modern",
+          "title": "Labeling compliance and online claims for Ayurvedic herbal supplements on the U.S. market associated with the purported treatment of COVID-19. [PMID:36778101]",
+          "passage": "",
+          "chapter": "36778101",
+          "year": "2023",
+          "doi": "10.1016/j.foodcont.2023.109673"
+        },
+        {
+          "source_type": "modern",
+          "title": "DNA barcoding of herbal supplements on the US commercial market associated with the purported treatment of COVID-19. [PMID:38225696]",
+          "passage": "",
+          "chapter": "38225696",
+          "year": "2024",
+          "doi": "10.1002/pca.3320"
+        },
+        {
+          "source_type": "modern",
+          "title": "Lignin nanoparticles from Ayurvedic industry spent materials: Applications in Pickering emulsions for curcumin and vitamin D3 encapsulation. [PMID:38970952]",
+          "passage": "",
+          "chapter": "38970952",
+          "year": "2024",
+          "doi": "10.1016/j.foodchem.2024.140284"
+        },
+        {
+          "source_type": "modern",
+          "title": "Integrative Medicine as an Adjunct to Orthopaedic Surgery. [PMID:29239871]",
+          "passage": "",
+          "chapter": "29239871",
+          "year": "2018",
+          "doi": "10.5435/JAAOS-D-16-00134"
+        },
+        {
+          "source_type": "modern",
+          "title": "Curcumin and curcuminoids in quest for medicinal status. [PMID:22590694]",
+          "passage": "",
+          "chapter": "22590694",
+          "year": "2012",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Delivery of antiinflammatory nutraceuticals by nanoparticles for the prevention and treatment of cancer. [PMID:20654584]",
+          "passage": "",
+          "chapter": "20654584",
+          "year": "2010",
+          "doi": "10.1016/j.bcp.2010.07.021"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic medicine and anaesthesia. [PMID:22013247]",
+          "passage": "",
+          "chapter": "22013247",
+          "year": "2011",
+          "doi": "10.4103/0019-5049.84832"
+        },
+        {
+          "source_type": "modern",
+          "title": "Utilizing Ayurvedic literature for the identification of novel phytochemical inhibitors of botulinum neurotoxin A. [PMID:27469199]",
+          "passage": "",
+          "chapter": "27469199",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.07.069"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Phytochemicals in Oncology: ADP-Ribosylation as a Molecular Nexus. [PMID:41294806]",
+          "passage": "",
+          "chapter": "41294806",
+          "year": "2025",
+          "doi": "10.3390/cells14221753"
+        },
+        {
+          "source_type": "modern",
+          "title": "Treatment of the common cold with herbs used in Ayurveda and Jamu: monograph review and the science of ginger, liquorice, turmeric and peppermint. [PMID:37342461]",
+          "passage": "",
+          "chapter": "37342461",
+          "year": "2023",
+          "doi": "10.7573/dic.2023-2-12"
+        },
+        {
+          "source_type": "modern",
+          "title": "Role of Ayurvedic Plants as Anticancer Agents. [PMID:34978696]",
+          "passage": "",
+          "chapter": "34978696",
+          "year": "2022",
+          "doi": "10.1007/978-1-0716-1952-0_14"
+        },
+        {
+          "source_type": "modern",
+          "title": "A study on the hypoglycemic and hypolipidemic effects of an ayurvedic drug Rajanyamalakadi in diabetic patients. [PMID:23105812]",
+          "passage": "",
+          "chapter": "23105812",
+          "year": "2009",
+          "doi": "10.1007/s12291-009-0014-1"
+        },
+        {
+          "source_type": "modern",
+          "title": "The use of curcumin as an effective adjuvant to cancer therapy: A short review. [PMID:31608504]",
+          "passage": "",
+          "chapter": "31608504",
+          "year": "2020",
+          "doi": "10.1002/bab.1836"
+        },
+        {
+          "source_type": "modern",
+          "title": "Transcriptome profiling of Curcuma longa L. cv. Suvarna. [PMID:27668184]",
+          "passage": "",
+          "chapter": "27668184",
+          "year": "2016",
+          "doi": "10.1016/j.gdata.2016.09.001"
+        },
+        {
+          "source_type": "modern",
+          "title": "Suspected Cutaneous Allergic Reactions with Ayurveda Medicine Punaranava Mandura: A Case Report. [PMID:38716496]",
+          "passage": "",
+          "chapter": "38716496",
+          "year": "2025",
+          "doi": "10.2174/0115748863295706240409053145"
+        },
+        {
+          "source_type": "modern",
+          "title": "Antianaemic properties of ayurvedic drugs, raktavardhak, punarnavasav and navayas louh in albino rats during phenylhydrazine induced haemolytic anaemia. [PMID:10927868]",
+          "passage": "",
+          "chapter": "10927868",
+          "year": "2000",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic preparations for the management of Iron Deficiency Anemia: A systematic review. [PMID:29491667]",
+          "passage": "",
+          "chapter": "29491667",
+          "year": "2016",
+          "doi": "10.4103/ayu.AYU_47_16"
+        },
+        {
+          "source_type": "modern",
+          "title": "Do Ayurveda drugs induce liver injury? [PMID:29601073]",
+          "passage": "",
+          "chapter": "29601073",
+          "year": "2018",
+          "doi": "10.4254/wjh.v10.i3.400"
+        },
+        {
+          "source_type": "modern",
+          "title": "Prakriti phenotyping in Central Serous Retinopathy (CSR): case series on Ayurvedic therapeutic outcomes in Vata individuals. [PMID:41488094]",
+          "passage": "",
+          "chapter": "41488094",
+          "year": "2025",
+          "doi": "10.3389/fmed.2025.1722235"
+        },
+        {
+          "source_type": "modern",
+          "title": "An Ayurvedic intervention for pseudomyxoma peritonei - A case report. [PMID:40706140]",
+          "passage": "",
+          "chapter": "40706140",
+          "year": "2025",
+          "doi": "10.1016/j.jaim.2025.101166"
+        },
+        {
+          "source_type": "modern",
+          "title": "A single-case study of management of Jalodara (ascites). [PMID:30254395]",
+          "passage": "",
+          "chapter": "30254395",
+          "year": "2017",
+          "doi": "10.4103/ayu.AYU_176_17"
+        },
+        {
+          "source_type": "modern",
+          "title": "Effective management Alopecia totalis by Ayurveda - A case report. [PMID:38043433]",
+          "passage": "",
+          "chapter": "38043433",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2023.100805"
+        }
+      ],
+      "confidence": "high",
+      "safety_note": "Some herbs were blocked by condition or age restrictions. Age-group policy applied for child: 4 blocked, 2 review-required.",
+      "warnings": [
+        "Ashwagandha is blocked for the child age group.",
+        "Shatavari requires clinician review for the child age group. Prefer more individualized dosing at age extremes.",
+        "Guduchi is blocked for the child age group.",
+        "Brahmi requires clinician review for the child age group. Use extra caution with very young or frail users.",
+        "Ginger is blocked for the child age group.",
+        "Gokshura is blocked for the child age group."
+      ],
+      "blocked_herbs": [
+        "Ashwagandha",
+        "Guduchi",
+        "Ginger",
+        "Gokshura"
+      ],
+      "age_group": "child",
+      "restrictions": [
+        {
+          "herb": "Ashwagandha",
+          "status": "blocked",
+          "scope": "age",
+          "reason": "Ashwagandha is blocked for the child age group.",
+          "age_group": "child"
+        },
+        {
+          "herb": "Shatavari",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Shatavari requires clinician review for the child age group. Prefer more individualized dosing at age extremes.",
+          "age_group": "child"
+        },
+        {
+          "herb": "Guduchi",
+          "status": "blocked",
+          "scope": "age",
+          "reason": "Guduchi is blocked for the child age group.",
+          "age_group": "child"
+        },
+        {
+          "herb": "Brahmi",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Brahmi requires clinician review for the child age group. Use extra caution with very young or frail users.",
+          "age_group": "child"
+        },
+        {
+          "herb": "Ginger",
+          "status": "blocked",
+          "scope": "age",
+          "reason": "Ginger is blocked for the child age group.",
+          "age_group": "child"
+        },
+        {
+          "herb": "Gokshura",
+          "status": "blocked",
+          "scope": "age",
+          "reason": "Gokshura is blocked for the child age group.",
+          "age_group": "child"
+        }
+      ],
+      "contradictions": [],
+      "restriction_summary": {
+        "allowed": 2,
+        "blocked": 4,
+        "review_required": 2
+      },
+      "graph_path": [],
+      "retrieval_source": "hybrid",
+      "escalate": false
+    }
+  },
+  {
+    "id": "RC-005",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "joint pain and anxiety",
+      "age": 13,
+      "conditions": []
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "symptoms_extracted": [
+        "Anxiety",
+        "Joint pain"
+      ],
+      "dosha_imbalance": "Vata",
+      "severity_level": "mild",
+      "recommendations": [
+        {
+          "name": "Turmeric",
+          "score": 0.8296,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.8296,
+          "hybrid_boost": 0.0,
+          "final_score": 0.8296
+        },
+        {
+          "name": "Ashwagandha",
+          "score": 0.7786,
+          "source": "both",
+          "graph_score": 0.7,
+          "semantic_score": 0.7286,
+          "hybrid_boost": 0.07,
+          "final_score": 0.7786
+        },
+        {
+          "name": "Shatavari",
+          "score": 0.5927,
+          "source": "both",
+          "graph_score": 0.5,
+          "semantic_score": 0.6425,
+          "hybrid_boost": 0.05,
+          "final_score": 0.5927
+        },
+        {
+          "name": "Punarnava",
+          "score": 0.506,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.506,
+          "hybrid_boost": 0.0,
+          "final_score": 0.506
+        },
+        {
+          "name": "Guduchi",
+          "score": 0.5,
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.5
+        }
+      ],
+      "groq_reasoning": "Based on extracted symptoms ['Anxiety', 'Joint pain'], the retriever suggested Turmeric, Ashwagandha, Shatavari. This response is generated without LLM because the LLM call failed; please review sources and contraindications.",
+      "citations": [
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Medicines: A Literature Review of Their Applications in Female Reproductive Health. [PMID:38558676]",
+          "passage": "",
+          "chapter": "38558676",
+          "year": "2024",
+          "doi": "10.7759/cureus.55240"
+        },
+        {
+          "source_type": "modern",
+          "title": "Integrating ayurvedic medicine into cancer research programs part 2: Ayurvedic herbs and research opportunities. [PMID:36529638]",
+          "passage": "",
+          "chapter": "36529638",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2022.100677"
+        },
+        {
+          "source_type": "modern",
+          "title": "Indian Ayurvedic medicine: Overview and application to brain cancer. [PMID:39181067]",
+          "passage": "",
+          "chapter": "39181067",
+          "year": "2024",
+          "doi": "10.1016/j.jaim.2024.101013"
+        },
+        {
+          "source_type": "modern",
+          "title": "Management of Parkinson's disease in Ayurveda: Medicinal plants and adjuvant measures. [PMID:27544001]",
+          "passage": "",
+          "chapter": "27544001",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.08.020"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Medicine for the Treatment of Dementia: Mechanistic Aspects. [PMID:29861767]",
+          "passage": "",
+          "chapter": "29861767",
+          "year": "2018",
+          "doi": "10.1155/2018/2481076"
+        },
+        {
+          "source_type": "modern",
+          "title": "Mechanism of action of certain medicinal plants for the treatment of asthma. [PMID:37369335]",
+          "passage": "",
+          "chapter": "37369335",
+          "year": "2023",
+          "doi": "10.1016/j.jep.2023.116828"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Therapies: A Review of Treatment and Management of Dementia. [PMID:35929620]",
+          "passage": "",
+          "chapter": "35929620",
+          "year": "2022",
+          "doi": "10.2174/1567205019666220805100008"
+        },
+        {
+          "source_type": "modern",
+          "title": "Standardization of Rajanyādi cūrṇa: An ayurvedic preparation. [PMID:25538348]",
+          "passage": "",
+          "chapter": "25538348",
+          "year": "2014",
+          "doi": "10.4103/0257-7941.144617"
+        },
+        {
+          "source_type": "modern",
+          "title": "Molecular recognition of curcumin (Indian Ayurvedic medicine) by the supramolecular probe, p-t-butyl calix(8)arene. [PMID:24632170]",
+          "passage": "",
+          "chapter": "24632170",
+          "year": "2014",
+          "doi": "10.1016/j.saa.2014.02.027"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Ingredients in Dermatology: A Call for Research. [PMID:39552100]",
+          "passage": "",
+          "chapter": "39552100",
+          "year": "2025",
+          "doi": "10.1111/jocd.16673"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurveda and yoga in cardiovascular diseases. [PMID:15834238]",
+          "passage": "",
+          "chapter": "15834238",
+          "year": "2005",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurveda and Yoga in Cardiovascular Diseases. [PMID:15831140]",
+          "passage": "",
+          "chapter": "15831140",
+          "year": "2004",
+          "doi": "10.1097/01.crd.0000128730.31658.36"
+        },
+        {
+          "source_type": "modern",
+          "title": "Plant medicines of Indian origin for wound healing activity: a review. [PMID:15866825]",
+          "passage": "",
+          "chapter": "15866825",
+          "year": "2003",
+          "doi": "10.1177/1534734603002001006"
+        },
+        {
+          "source_type": "modern",
+          "title": "Beyond reverse pharmacology: Mechanism-based screening of Ayurvedic drugs. [PMID:21731372]",
+          "passage": "",
+          "chapter": "21731372",
+          "year": "2010",
+          "doi": "10.4103/0975-9476.74435"
+        },
+        {
+          "source_type": "modern",
+          "title": "Antioxidant Supplements and Gastrointestinal Diseases: A Critical Appraisal. [PMID:28278495]",
+          "passage": "",
+          "chapter": "28278495",
+          "year": "2017",
+          "doi": "10.1159/000468988"
+        },
+        {
+          "source_type": "modern",
+          "title": "Review on some plants of Indian traditional medicine with antioxidant activity. [PMID:10904144]",
+          "passage": "",
+          "chapter": "10904144",
+          "year": "2000",
+          "doi": "10.1016/s0378-8741(00)00213-0"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic and Chinese Herbs against Coronaviruses. [PMID:38685809]",
+          "passage": "",
+          "chapter": "38685809",
+          "year": "2024",
+          "doi": "10.2174/0113816128269864231112094917"
+        },
+        {
+          "source_type": "modern",
+          "title": "Labeling compliance and online claims for Ayurvedic herbal supplements on the U.S. market associated with the purported treatment of COVID-19. [PMID:36778101]",
+          "passage": "",
+          "chapter": "36778101",
+          "year": "2023",
+          "doi": "10.1016/j.foodcont.2023.109673"
+        },
+        {
+          "source_type": "modern",
+          "title": "DNA barcoding of herbal supplements on the US commercial market associated with the purported treatment of COVID-19. [PMID:38225696]",
+          "passage": "",
+          "chapter": "38225696",
+          "year": "2024",
+          "doi": "10.1002/pca.3320"
+        },
+        {
+          "source_type": "modern",
+          "title": "Lignin nanoparticles from Ayurvedic industry spent materials: Applications in Pickering emulsions for curcumin and vitamin D3 encapsulation. [PMID:38970952]",
+          "passage": "",
+          "chapter": "38970952",
+          "year": "2024",
+          "doi": "10.1016/j.foodchem.2024.140284"
+        },
+        {
+          "source_type": "modern",
+          "title": "Integrative Medicine as an Adjunct to Orthopaedic Surgery. [PMID:29239871]",
+          "passage": "",
+          "chapter": "29239871",
+          "year": "2018",
+          "doi": "10.5435/JAAOS-D-16-00134"
+        },
+        {
+          "source_type": "modern",
+          "title": "Curcumin and curcuminoids in quest for medicinal status. [PMID:22590694]",
+          "passage": "",
+          "chapter": "22590694",
+          "year": "2012",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Delivery of antiinflammatory nutraceuticals by nanoparticles for the prevention and treatment of cancer. [PMID:20654584]",
+          "passage": "",
+          "chapter": "20654584",
+          "year": "2010",
+          "doi": "10.1016/j.bcp.2010.07.021"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic medicine and anaesthesia. [PMID:22013247]",
+          "passage": "",
+          "chapter": "22013247",
+          "year": "2011",
+          "doi": "10.4103/0019-5049.84832"
+        },
+        {
+          "source_type": "modern",
+          "title": "Utilizing Ayurvedic literature for the identification of novel phytochemical inhibitors of botulinum neurotoxin A. [PMID:27469199]",
+          "passage": "",
+          "chapter": "27469199",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.07.069"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Phytochemicals in Oncology: ADP-Ribosylation as a Molecular Nexus. [PMID:41294806]",
+          "passage": "",
+          "chapter": "41294806",
+          "year": "2025",
+          "doi": "10.3390/cells14221753"
+        },
+        {
+          "source_type": "modern",
+          "title": "Treatment of the common cold with herbs used in Ayurveda and Jamu: monograph review and the science of ginger, liquorice, turmeric and peppermint. [PMID:37342461]",
+          "passage": "",
+          "chapter": "37342461",
+          "year": "2023",
+          "doi": "10.7573/dic.2023-2-12"
+        },
+        {
+          "source_type": "modern",
+          "title": "Role of Ayurvedic Plants as Anticancer Agents. [PMID:34978696]",
+          "passage": "",
+          "chapter": "34978696",
+          "year": "2022",
+          "doi": "10.1007/978-1-0716-1952-0_14"
+        },
+        {
+          "source_type": "modern",
+          "title": "A study on the hypoglycemic and hypolipidemic effects of an ayurvedic drug Rajanyamalakadi in diabetic patients. [PMID:23105812]",
+          "passage": "",
+          "chapter": "23105812",
+          "year": "2009",
+          "doi": "10.1007/s12291-009-0014-1"
+        },
+        {
+          "source_type": "modern",
+          "title": "The use of curcumin as an effective adjuvant to cancer therapy: A short review. [PMID:31608504]",
+          "passage": "",
+          "chapter": "31608504",
+          "year": "2020",
+          "doi": "10.1002/bab.1836"
+        },
+        {
+          "source_type": "modern",
+          "title": "Transcriptome profiling of Curcuma longa L. cv. Suvarna. [PMID:27668184]",
+          "passage": "",
+          "chapter": "27668184",
+          "year": "2016",
+          "doi": "10.1016/j.gdata.2016.09.001"
+        },
+        {
+          "source_type": "modern",
+          "title": "Rational use of Ashwagandha in Ayurveda (Traditional Indian Medicine) for health and healing. [PMID:33831467]",
+          "passage": "",
+          "chapter": "33831467",
+          "year": "2021",
+          "doi": "10.1016/j.jep.2021.114101"
+        },
+        {
+          "source_type": "modern",
+          "title": "A scoping review of Ayurvedic rasayana adaptogens in oncology. [PMID:38301299]",
+          "passage": "",
+          "chapter": "38301299",
+          "year": "2024",
+          "doi": "10.1016/j.jaim.2023.100879"
+        },
+        {
+          "source_type": "modern",
+          "title": "An Insight of Clinical Evidence of Ayurveda Interventions in the Management of COVID-19 Patients. [PMID:35319399]",
+          "passage": "",
+          "chapter": "35319399",
+          "year": "2022",
+          "doi": "10.2174/1871526522666220321152504"
+        },
+        {
+          "source_type": "modern",
+          "title": "Scientific basis for the use of Indian ayurvedic medicinal plants in the treatment of neurodegenerative disorders: ashwagandha. [PMID:20528765]",
+          "passage": "",
+          "chapter": "20528765",
+          "year": "2010",
+          "doi": "10.2174/1871524911006030238"
+        },
+        {
+          "source_type": "modern",
+          "title": "Comparative retrospective open-label study of ayurvedic medicines and their combination with allopathic drugs on asymptomatic and mildly-symptomatic COVID-19 patients. [PMID:34055580]",
+          "passage": "",
+          "chapter": "34055580",
+          "year": "2021",
+          "doi": "10.1016/j.hermed.2021.100472"
+        },
+        {
+          "source_type": "modern",
+          "title": "Technical Note: Negative Interference of Ashwagandha, an Indian Ayurveda Medicine Indicated for Preventing COVID-19, in IL-6 Immunoassay. [PMID:35414513]",
+          "passage": "",
+          "chapter": "35414513",
+          "year": "2022",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Adjunct therapy of Ayurvedic medicine with anti tubercular drugs on the therapeutic management of pulmonary tuberculosis. [PMID:23125511]",
+          "passage": "",
+          "chapter": "23125511",
+          "year": "2012",
+          "doi": "10.4103/0975-9476.100180"
+        },
+        {
+          "source_type": "modern",
+          "title": "Phytotherapeutics against Alzheimer's Disease: Mechanism, Molecular Targets and Challenges for Drug Development. [PMID:34544351]",
+          "passage": "",
+          "chapter": "34544351",
+          "year": "2022",
+          "doi": "10.2174/1871527320666210920120612"
+        },
+        {
+          "source_type": "modern",
+          "title": "Indian Herbs for the Treatment of Neurodegenerative Disease. [PMID:27651261]",
+          "passage": "",
+          "chapter": "27651261",
+          "year": "2016",
+          "doi": "10.1007/978-3-319-28383-8_17"
+        },
+        {
+          "source_type": "modern",
+          "title": "Gulf war toxicant-induced effects on the hippocampal dendritic arbor are reversed by treatment with a Withania somnifera extract. [PMID:38449731]",
+          "passage": "",
+          "chapter": "38449731",
+          "year": "2024",
+          "doi": "10.3389/fnins.2024.1368667"
+        },
+        {
+          "source_type": "modern",
+          "title": "Differential effect of Ayurvedic nootropics on C. elegans models of Parkinson's disease. [PMID:32978047]",
+          "passage": "",
+          "chapter": "32978047",
+          "year": "2020",
+          "doi": "10.1016/j.jaim.2020.07.006"
+        },
+        {
+          "source_type": "modern",
+          "title": "Rasayana drugs from the Ayurvedic system of medicine as possible radioprotective agents in cancer treatment. [PMID:23737641]",
+          "passage": "",
+          "chapter": "23737641",
+          "year": "2013",
+          "doi": "10.1177/1534735413490233"
+        },
+        {
+          "source_type": "modern",
+          "title": "Promising traditional Indian medicinal plants for the management of novel Coronavirus disease: A systematic review. [PMID:34132429]",
+          "passage": "",
+          "chapter": "34132429",
+          "year": "2021",
+          "doi": "10.1002/ptr.7150"
+        },
+        {
+          "source_type": "modern",
+          "title": "Neuronutrient impact of Ayurvedic Rasayana therapy in brain aging. [PMID:18931935]",
+          "passage": "",
+          "chapter": "18931935",
+          "year": "2008",
+          "doi": "10.1007/s10522-008-9185-z"
+        },
+        {
+          "source_type": "modern",
+          "title": "Uttarabasti in bladder neck contracture following transurethral resection of prostate: A case report. [PMID:37499589]",
+          "passage": "",
+          "chapter": "37499589",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2023.100772"
+        },
+        {
+          "source_type": "modern",
+          "title": "Validation of ashwagandha churnam. [PMID:22557018]",
+          "passage": "",
+          "chapter": "22557018",
+          "year": "2001",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic management of chronic constipation in Hirschsprung disease - A case study. [PMID:29853328]",
+          "passage": "",
+          "chapter": "29853328",
+          "year": "2018",
+          "doi": "10.1016/j.jaim.2017.11.004"
+        },
+        {
+          "source_type": "modern",
+          "title": "In vivo enhancement of natural killer cell activity through tea fortified with Ayurvedic herbs. [PMID:19504465]",
+          "passage": "",
+          "chapter": "19504465",
+          "year": "2010",
+          "doi": "10.1002/ptr.2889"
+        },
+        {
+          "source_type": "modern",
+          "title": "Quantitative HPLC analysis of withanolides in Withania somnifera. [PMID:12628397]",
+          "passage": "",
+          "chapter": "12628397",
+          "year": "2003",
+          "doi": "10.1016/s0367-326x(02)00325-8"
+        },
+        {
+          "source_type": "modern",
+          "title": "Overview of Ayurveda and Ashwagandha: Bioactive Phytochemicals and Potential Applications to Gliomas. [PMID:41226232]",
+          "passage": "",
+          "chapter": "41226232",
+          "year": "2025",
+          "doi": "10.3390/molecules30214272"
+        },
+        {
+          "source_type": "modern",
+          "title": "Immunity and Ayurvedic Rasayana Drugs in Children: A Comprehensive Review. [PMID:41164621]",
+          "passage": "",
+          "chapter": "41164621",
+          "year": "2025",
+          "doi": "10.4103/jpbs.jpbs_838_25"
+        },
+        {
+          "source_type": "modern",
+          "title": "Effect of Asian ginseng, Siberian ginseng, and Indian ayurvedic medicine Ashwagandha on serum digoxin measurement by Digoxin III, a new digoxin immunoassay. [PMID:18623124]",
+          "passage": "",
+          "chapter": "18623124",
+          "year": "2008",
+          "doi": "10.1002/jcla.20252"
+        },
+        {
+          "source_type": "modern",
+          "title": "Effect of Indian Ayurvedic medicine Ashwagandha on measurement of serum digoxin and 11 commonly monitored drugs using immunoassays: study of protein binding and interaction with Digibind. [PMID:17683192]",
+          "passage": "",
+          "chapter": "17683192",
+          "year": "2007",
+          "doi": "10.5858/2007-131-1298-EOIAMA"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic medicine constituent withaferin a causes G2 and M phase cell cycle arrest in human breast cancer cells. [PMID:19003581]",
+          "passage": "",
+          "chapter": "19003581",
+          "year": "2008",
+          "doi": "10.1080/01635580802381477"
+        },
+        {
+          "source_type": "modern",
+          "title": "Potential Anticancer Properties and Mechanisms of Action of Withanolides. [PMID:26298456]",
+          "passage": "",
+          "chapter": "26298456",
+          "year": "2015",
+          "doi": "10.1016/bs.enz.2015.05.002"
+        },
+        {
+          "source_type": "modern",
+          "title": "Changing perspectives: unveiling the risks of ashwagandha-induced hepatotoxicity. [PMID:37982556]",
+          "passage": "",
+          "chapter": "37982556",
+          "year": "2025",
+          "doi": "10.17235/reed.2023.10080/2023"
+        },
+        {
+          "source_type": "modern",
+          "title": "Prakriti phenotyping in Central Serous Retinopathy (CSR): case series on Ayurvedic therapeutic outcomes in Vata individuals. [PMID:41488094]",
+          "passage": "",
+          "chapter": "41488094",
+          "year": "2025",
+          "doi": "10.3389/fmed.2025.1722235"
+        },
+        {
+          "source_type": "modern",
+          "title": "The Role of Ayurveda in Prostate Cancer Management. [PMID:40156363]",
+          "passage": "",
+          "chapter": "40156363",
+          "year": "2025",
+          "doi": "10.1177/15347354251330906"
+        },
+        {
+          "source_type": "modern",
+          "title": "Clinical Evaluation of the Spermatogenic Activity of the Root Extract of Ashwagandha (Withania somnifera) in Oligospermic Males: A Pilot Study. [PMID:24371462]",
+          "passage": "",
+          "chapter": "24371462",
+          "year": "2013",
+          "doi": "10.1155/2013/571420"
+        },
+        {
+          "source_type": "modern",
+          "title": "Withania somnifera (L.) Dunal - Modern perspectives of an ancient Rasayana from Ayurveda. [PMID:32783987]",
+          "passage": "",
+          "chapter": "32783987",
+          "year": "2021",
+          "doi": "10.1016/j.jep.2020.113157"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ashwagandha root extract exerts anti‑inflammatory effects in HaCaT cells by inhibiting the MAPK/NF‑κB pathways and by regulating cytokines. [PMID:29620265]",
+          "passage": "",
+          "chapter": "29620265",
+          "year": "2018",
+          "doi": "10.3892/ijmm.2018.3608"
+        },
+        {
+          "source_type": "modern",
+          "title": "Keeping abreast about ashwagandha in breast cancer. [PMID:33359916]",
+          "passage": "",
+          "chapter": "33359916",
+          "year": "2021",
+          "doi": "10.1016/j.jep.2020.113759"
+        },
+        {
+          "source_type": "modern",
+          "title": "Sweet syndrome unresponsive to corticosteroid therapy managed with ayurveda medication: A case report. [PMID:37253314]",
+          "passage": "",
+          "chapter": "37253314",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2023.100709"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ashwagandha as a Unique Cause of Thyrotoxicosis Presenting With Supraventricular Tachycardia. [PMID:35475098]",
+          "passage": "",
+          "chapter": "35475098",
+          "year": "2022",
+          "doi": "10.7759/cureus.23494"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic management for a rare disorder Takayasu arteritis - A case report. [PMID:34908792]",
+          "passage": "",
+          "chapter": "34908792",
+          "year": "2020",
+          "doi": "10.4103/ayu.AYU_61_19"
+        },
+        {
+          "source_type": "modern",
+          "title": "Potential benefits of Ayurveda in Duchenne muscular Dystrophy: A case based analysis. [PMID:41637849]",
+          "passage": "",
+          "chapter": "41637849",
+          "year": "2026",
+          "doi": "10.1016/j.jaim.2025.101272"
+        },
+        {
+          "source_type": "modern",
+          "title": "Adaptogenic properties of six rasayana herbs used in Ayurvedic medicine. [PMID:10404532]",
+          "passage": "",
+          "chapter": "10404532",
+          "year": "1999",
+          "doi": "10.1002/(SICI)1099-1573(199906)13:4<275::AID-PTR510>3.0.CO;2-S"
+        },
+        {
+          "source_type": "modern",
+          "title": "Withanolide production by fungal endophyte isolated from Withania somnifera. [PMID:29034745]",
+          "passage": "",
+          "chapter": "29034745",
+          "year": "2018",
+          "doi": "10.1080/14786419.2017.1389934"
+        },
+        {
+          "source_type": "modern",
+          "title": "An aqueous extract of Withania somnifera root inhibits amyloid β fibril formation in vitro. [PMID:21567509]",
+          "passage": "",
+          "chapter": "21567509",
+          "year": "2012",
+          "doi": "10.1002/ptr.3512"
+        },
+        {
+          "source_type": "modern",
+          "title": "Molecular targets and mechanisms of cancer prevention and treatment by withaferin a, a naturally occurring steroidal lactone. [PMID:24046237]",
+          "passage": "",
+          "chapter": "24046237",
+          "year": "2014",
+          "doi": "10.1208/s12248-013-9531-1"
+        },
+        {
+          "source_type": "modern",
+          "title": "Withaferin A in the Treatment of Liver Diseases: Progress and Pharmacokinetic Insights. [PMID:34903587]",
+          "passage": "",
+          "chapter": "34903587",
+          "year": "2022",
+          "doi": "10.1124/dmd.121.000455"
+        },
+        {
+          "source_type": "modern",
+          "title": "Knowledge, attitude, and practices toward ayurvedic medicine use among allopathic resident doctors: A cross-sectional study at a tertiary care hospital in India. [PMID:24010059]",
+          "passage": "",
+          "chapter": "24010059",
+          "year": "2013",
+          "doi": "10.4103/2229-3485.115380"
+        },
+        {
+          "source_type": "modern",
+          "title": "Phytochemicals from Ayurvedic plants as potential medicaments for ovarian cancer: an in silico analysis. [PMID:33765217]",
+          "passage": "",
+          "chapter": "33765217",
+          "year": "2021",
+          "doi": "10.1007/s00894-021-04736-x"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ancient-modern concordance in Ayurvedic plants: some examples. [PMID:10504143]",
+          "passage": "",
+          "chapter": "10504143",
+          "year": "1999",
+          "doi": "10.1289/ehp.99107783"
+        },
+        {
+          "source_type": "modern",
+          "title": "Neuro-nutraceutical potential of Asparagus racemosus: A review. [PMID:33689806]",
+          "passage": "",
+          "chapter": "33689806",
+          "year": "2021",
+          "doi": "10.1016/j.neuint.2021.105013"
+        },
+        {
+          "source_type": "modern",
+          "title": "A Double-Blind Randomized Clinical Trial for Evaluation of Galactogogue Activity of Asparagus racemosus Willd. [PMID:24363697]",
+          "passage": "",
+          "chapter": "24363697",
+          "year": "2011",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Inventorization of some ayurvedic plants and their ethnomedicinal use in Kakrajhore forest area of West Bengal. [PMID:27590732]",
+          "passage": "",
+          "chapter": "27590732",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.08.014"
+        }
+      ],
+      "confidence": "high",
+      "safety_note": "No blocking contraindications detected for the provided conditions. Age-group screening applied for adolescent; no herb restrictions were triggered.",
+      "warnings": [],
+      "blocked_herbs": [],
+      "age_group": "adolescent",
+      "restrictions": [],
+      "contradictions": [],
+      "restriction_summary": {
+        "allowed": 8,
+        "blocked": 0,
+        "review_required": 0
+      },
+      "graph_path": [
+        "Symptom(Anxiety, Joint pain)",
+        "--INDICATES-->",
+        "Dosha(Vata)",
+        "--PACIFIED_BY-->",
+        "Herb(Ashwagandha)",
+        "Symptom(Anxiety, Joint pain)",
+        "--INDICATES-->",
+        "Dosha(Vata)",
+        "--PACIFIED_BY-->",
+        "Herb(Shatavari)"
+      ],
+      "retrieval_source": "hybrid",
+      "escalate": false
+    }
+  },
+  {
+    "id": "RC-005A",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "joint pain and anxiety",
+      "age": 64,
+      "conditions": []
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "symptoms_extracted": [
+        "Anxiety",
+        "Joint pain"
+      ],
+      "dosha_imbalance": "Vata",
+      "severity_level": "mild",
+      "recommendations": [
+        {
+          "name": "Turmeric",
+          "score": 0.8296,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.8296,
+          "hybrid_boost": 0.0,
+          "final_score": 0.8296
+        },
+        {
+          "name": "Ashwagandha",
+          "score": 0.7786,
+          "source": "both",
+          "graph_score": 0.7,
+          "semantic_score": 0.7286,
+          "hybrid_boost": 0.07,
+          "final_score": 0.7786
+        },
+        {
+          "name": "Shatavari",
+          "score": 0.5927,
+          "source": "both",
+          "graph_score": 0.5,
+          "semantic_score": 0.6425,
+          "hybrid_boost": 0.05,
+          "final_score": 0.5927
+        },
+        {
+          "name": "Punarnava",
+          "score": 0.506,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.506,
+          "hybrid_boost": 0.0,
+          "final_score": 0.506
+        },
+        {
+          "name": "Guduchi",
+          "score": 0.5,
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.5
+        }
+      ],
+      "groq_reasoning": "Based on extracted symptoms ['Anxiety', 'Joint pain'], the retriever suggested Turmeric, Ashwagandha, Shatavari. This response is generated without LLM because the LLM call failed; please review sources and contraindications.",
+      "citations": [
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Medicines: A Literature Review of Their Applications in Female Reproductive Health. [PMID:38558676]",
+          "passage": "",
+          "chapter": "38558676",
+          "year": "2024",
+          "doi": "10.7759/cureus.55240"
+        },
+        {
+          "source_type": "modern",
+          "title": "Integrating ayurvedic medicine into cancer research programs part 2: Ayurvedic herbs and research opportunities. [PMID:36529638]",
+          "passage": "",
+          "chapter": "36529638",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2022.100677"
+        },
+        {
+          "source_type": "modern",
+          "title": "Indian Ayurvedic medicine: Overview and application to brain cancer. [PMID:39181067]",
+          "passage": "",
+          "chapter": "39181067",
+          "year": "2024",
+          "doi": "10.1016/j.jaim.2024.101013"
+        },
+        {
+          "source_type": "modern",
+          "title": "Management of Parkinson's disease in Ayurveda: Medicinal plants and adjuvant measures. [PMID:27544001]",
+          "passage": "",
+          "chapter": "27544001",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.08.020"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Medicine for the Treatment of Dementia: Mechanistic Aspects. [PMID:29861767]",
+          "passage": "",
+          "chapter": "29861767",
+          "year": "2018",
+          "doi": "10.1155/2018/2481076"
+        },
+        {
+          "source_type": "modern",
+          "title": "Mechanism of action of certain medicinal plants for the treatment of asthma. [PMID:37369335]",
+          "passage": "",
+          "chapter": "37369335",
+          "year": "2023",
+          "doi": "10.1016/j.jep.2023.116828"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Therapies: A Review of Treatment and Management of Dementia. [PMID:35929620]",
+          "passage": "",
+          "chapter": "35929620",
+          "year": "2022",
+          "doi": "10.2174/1567205019666220805100008"
+        },
+        {
+          "source_type": "modern",
+          "title": "Standardization of Rajanyādi cūrṇa: An ayurvedic preparation. [PMID:25538348]",
+          "passage": "",
+          "chapter": "25538348",
+          "year": "2014",
+          "doi": "10.4103/0257-7941.144617"
+        },
+        {
+          "source_type": "modern",
+          "title": "Molecular recognition of curcumin (Indian Ayurvedic medicine) by the supramolecular probe, p-t-butyl calix(8)arene. [PMID:24632170]",
+          "passage": "",
+          "chapter": "24632170",
+          "year": "2014",
+          "doi": "10.1016/j.saa.2014.02.027"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Ingredients in Dermatology: A Call for Research. [PMID:39552100]",
+          "passage": "",
+          "chapter": "39552100",
+          "year": "2025",
+          "doi": "10.1111/jocd.16673"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurveda and yoga in cardiovascular diseases. [PMID:15834238]",
+          "passage": "",
+          "chapter": "15834238",
+          "year": "2005",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurveda and Yoga in Cardiovascular Diseases. [PMID:15831140]",
+          "passage": "",
+          "chapter": "15831140",
+          "year": "2004",
+          "doi": "10.1097/01.crd.0000128730.31658.36"
+        },
+        {
+          "source_type": "modern",
+          "title": "Plant medicines of Indian origin for wound healing activity: a review. [PMID:15866825]",
+          "passage": "",
+          "chapter": "15866825",
+          "year": "2003",
+          "doi": "10.1177/1534734603002001006"
+        },
+        {
+          "source_type": "modern",
+          "title": "Beyond reverse pharmacology: Mechanism-based screening of Ayurvedic drugs. [PMID:21731372]",
+          "passage": "",
+          "chapter": "21731372",
+          "year": "2010",
+          "doi": "10.4103/0975-9476.74435"
+        },
+        {
+          "source_type": "modern",
+          "title": "Antioxidant Supplements and Gastrointestinal Diseases: A Critical Appraisal. [PMID:28278495]",
+          "passage": "",
+          "chapter": "28278495",
+          "year": "2017",
+          "doi": "10.1159/000468988"
+        },
+        {
+          "source_type": "modern",
+          "title": "Review on some plants of Indian traditional medicine with antioxidant activity. [PMID:10904144]",
+          "passage": "",
+          "chapter": "10904144",
+          "year": "2000",
+          "doi": "10.1016/s0378-8741(00)00213-0"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic and Chinese Herbs against Coronaviruses. [PMID:38685809]",
+          "passage": "",
+          "chapter": "38685809",
+          "year": "2024",
+          "doi": "10.2174/0113816128269864231112094917"
+        },
+        {
+          "source_type": "modern",
+          "title": "Labeling compliance and online claims for Ayurvedic herbal supplements on the U.S. market associated with the purported treatment of COVID-19. [PMID:36778101]",
+          "passage": "",
+          "chapter": "36778101",
+          "year": "2023",
+          "doi": "10.1016/j.foodcont.2023.109673"
+        },
+        {
+          "source_type": "modern",
+          "title": "DNA barcoding of herbal supplements on the US commercial market associated with the purported treatment of COVID-19. [PMID:38225696]",
+          "passage": "",
+          "chapter": "38225696",
+          "year": "2024",
+          "doi": "10.1002/pca.3320"
+        },
+        {
+          "source_type": "modern",
+          "title": "Lignin nanoparticles from Ayurvedic industry spent materials: Applications in Pickering emulsions for curcumin and vitamin D3 encapsulation. [PMID:38970952]",
+          "passage": "",
+          "chapter": "38970952",
+          "year": "2024",
+          "doi": "10.1016/j.foodchem.2024.140284"
+        },
+        {
+          "source_type": "modern",
+          "title": "Integrative Medicine as an Adjunct to Orthopaedic Surgery. [PMID:29239871]",
+          "passage": "",
+          "chapter": "29239871",
+          "year": "2018",
+          "doi": "10.5435/JAAOS-D-16-00134"
+        },
+        {
+          "source_type": "modern",
+          "title": "Curcumin and curcuminoids in quest for medicinal status. [PMID:22590694]",
+          "passage": "",
+          "chapter": "22590694",
+          "year": "2012",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Delivery of antiinflammatory nutraceuticals by nanoparticles for the prevention and treatment of cancer. [PMID:20654584]",
+          "passage": "",
+          "chapter": "20654584",
+          "year": "2010",
+          "doi": "10.1016/j.bcp.2010.07.021"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic medicine and anaesthesia. [PMID:22013247]",
+          "passage": "",
+          "chapter": "22013247",
+          "year": "2011",
+          "doi": "10.4103/0019-5049.84832"
+        },
+        {
+          "source_type": "modern",
+          "title": "Utilizing Ayurvedic literature for the identification of novel phytochemical inhibitors of botulinum neurotoxin A. [PMID:27469199]",
+          "passage": "",
+          "chapter": "27469199",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.07.069"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Phytochemicals in Oncology: ADP-Ribosylation as a Molecular Nexus. [PMID:41294806]",
+          "passage": "",
+          "chapter": "41294806",
+          "year": "2025",
+          "doi": "10.3390/cells14221753"
+        },
+        {
+          "source_type": "modern",
+          "title": "Treatment of the common cold with herbs used in Ayurveda and Jamu: monograph review and the science of ginger, liquorice, turmeric and peppermint. [PMID:37342461]",
+          "passage": "",
+          "chapter": "37342461",
+          "year": "2023",
+          "doi": "10.7573/dic.2023-2-12"
+        },
+        {
+          "source_type": "modern",
+          "title": "Role of Ayurvedic Plants as Anticancer Agents. [PMID:34978696]",
+          "passage": "",
+          "chapter": "34978696",
+          "year": "2022",
+          "doi": "10.1007/978-1-0716-1952-0_14"
+        },
+        {
+          "source_type": "modern",
+          "title": "A study on the hypoglycemic and hypolipidemic effects of an ayurvedic drug Rajanyamalakadi in diabetic patients. [PMID:23105812]",
+          "passage": "",
+          "chapter": "23105812",
+          "year": "2009",
+          "doi": "10.1007/s12291-009-0014-1"
+        },
+        {
+          "source_type": "modern",
+          "title": "The use of curcumin as an effective adjuvant to cancer therapy: A short review. [PMID:31608504]",
+          "passage": "",
+          "chapter": "31608504",
+          "year": "2020",
+          "doi": "10.1002/bab.1836"
+        },
+        {
+          "source_type": "modern",
+          "title": "Transcriptome profiling of Curcuma longa L. cv. Suvarna. [PMID:27668184]",
+          "passage": "",
+          "chapter": "27668184",
+          "year": "2016",
+          "doi": "10.1016/j.gdata.2016.09.001"
+        },
+        {
+          "source_type": "modern",
+          "title": "Rational use of Ashwagandha in Ayurveda (Traditional Indian Medicine) for health and healing. [PMID:33831467]",
+          "passage": "",
+          "chapter": "33831467",
+          "year": "2021",
+          "doi": "10.1016/j.jep.2021.114101"
+        },
+        {
+          "source_type": "modern",
+          "title": "A scoping review of Ayurvedic rasayana adaptogens in oncology. [PMID:38301299]",
+          "passage": "",
+          "chapter": "38301299",
+          "year": "2024",
+          "doi": "10.1016/j.jaim.2023.100879"
+        },
+        {
+          "source_type": "modern",
+          "title": "An Insight of Clinical Evidence of Ayurveda Interventions in the Management of COVID-19 Patients. [PMID:35319399]",
+          "passage": "",
+          "chapter": "35319399",
+          "year": "2022",
+          "doi": "10.2174/1871526522666220321152504"
+        },
+        {
+          "source_type": "modern",
+          "title": "Scientific basis for the use of Indian ayurvedic medicinal plants in the treatment of neurodegenerative disorders: ashwagandha. [PMID:20528765]",
+          "passage": "",
+          "chapter": "20528765",
+          "year": "2010",
+          "doi": "10.2174/1871524911006030238"
+        },
+        {
+          "source_type": "modern",
+          "title": "Comparative retrospective open-label study of ayurvedic medicines and their combination with allopathic drugs on asymptomatic and mildly-symptomatic COVID-19 patients. [PMID:34055580]",
+          "passage": "",
+          "chapter": "34055580",
+          "year": "2021",
+          "doi": "10.1016/j.hermed.2021.100472"
+        },
+        {
+          "source_type": "modern",
+          "title": "Technical Note: Negative Interference of Ashwagandha, an Indian Ayurveda Medicine Indicated for Preventing COVID-19, in IL-6 Immunoassay. [PMID:35414513]",
+          "passage": "",
+          "chapter": "35414513",
+          "year": "2022",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Adjunct therapy of Ayurvedic medicine with anti tubercular drugs on the therapeutic management of pulmonary tuberculosis. [PMID:23125511]",
+          "passage": "",
+          "chapter": "23125511",
+          "year": "2012",
+          "doi": "10.4103/0975-9476.100180"
+        },
+        {
+          "source_type": "modern",
+          "title": "Phytotherapeutics against Alzheimer's Disease: Mechanism, Molecular Targets and Challenges for Drug Development. [PMID:34544351]",
+          "passage": "",
+          "chapter": "34544351",
+          "year": "2022",
+          "doi": "10.2174/1871527320666210920120612"
+        },
+        {
+          "source_type": "modern",
+          "title": "Indian Herbs for the Treatment of Neurodegenerative Disease. [PMID:27651261]",
+          "passage": "",
+          "chapter": "27651261",
+          "year": "2016",
+          "doi": "10.1007/978-3-319-28383-8_17"
+        },
+        {
+          "source_type": "modern",
+          "title": "Gulf war toxicant-induced effects on the hippocampal dendritic arbor are reversed by treatment with a Withania somnifera extract. [PMID:38449731]",
+          "passage": "",
+          "chapter": "38449731",
+          "year": "2024",
+          "doi": "10.3389/fnins.2024.1368667"
+        },
+        {
+          "source_type": "modern",
+          "title": "Differential effect of Ayurvedic nootropics on C. elegans models of Parkinson's disease. [PMID:32978047]",
+          "passage": "",
+          "chapter": "32978047",
+          "year": "2020",
+          "doi": "10.1016/j.jaim.2020.07.006"
+        },
+        {
+          "source_type": "modern",
+          "title": "Rasayana drugs from the Ayurvedic system of medicine as possible radioprotective agents in cancer treatment. [PMID:23737641]",
+          "passage": "",
+          "chapter": "23737641",
+          "year": "2013",
+          "doi": "10.1177/1534735413490233"
+        },
+        {
+          "source_type": "modern",
+          "title": "Promising traditional Indian medicinal plants for the management of novel Coronavirus disease: A systematic review. [PMID:34132429]",
+          "passage": "",
+          "chapter": "34132429",
+          "year": "2021",
+          "doi": "10.1002/ptr.7150"
+        },
+        {
+          "source_type": "modern",
+          "title": "Neuronutrient impact of Ayurvedic Rasayana therapy in brain aging. [PMID:18931935]",
+          "passage": "",
+          "chapter": "18931935",
+          "year": "2008",
+          "doi": "10.1007/s10522-008-9185-z"
+        },
+        {
+          "source_type": "modern",
+          "title": "Uttarabasti in bladder neck contracture following transurethral resection of prostate: A case report. [PMID:37499589]",
+          "passage": "",
+          "chapter": "37499589",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2023.100772"
+        },
+        {
+          "source_type": "modern",
+          "title": "Validation of ashwagandha churnam. [PMID:22557018]",
+          "passage": "",
+          "chapter": "22557018",
+          "year": "2001",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic management of chronic constipation in Hirschsprung disease - A case study. [PMID:29853328]",
+          "passage": "",
+          "chapter": "29853328",
+          "year": "2018",
+          "doi": "10.1016/j.jaim.2017.11.004"
+        },
+        {
+          "source_type": "modern",
+          "title": "In vivo enhancement of natural killer cell activity through tea fortified with Ayurvedic herbs. [PMID:19504465]",
+          "passage": "",
+          "chapter": "19504465",
+          "year": "2010",
+          "doi": "10.1002/ptr.2889"
+        },
+        {
+          "source_type": "modern",
+          "title": "Quantitative HPLC analysis of withanolides in Withania somnifera. [PMID:12628397]",
+          "passage": "",
+          "chapter": "12628397",
+          "year": "2003",
+          "doi": "10.1016/s0367-326x(02)00325-8"
+        },
+        {
+          "source_type": "modern",
+          "title": "Overview of Ayurveda and Ashwagandha: Bioactive Phytochemicals and Potential Applications to Gliomas. [PMID:41226232]",
+          "passage": "",
+          "chapter": "41226232",
+          "year": "2025",
+          "doi": "10.3390/molecules30214272"
+        },
+        {
+          "source_type": "modern",
+          "title": "Immunity and Ayurvedic Rasayana Drugs in Children: A Comprehensive Review. [PMID:41164621]",
+          "passage": "",
+          "chapter": "41164621",
+          "year": "2025",
+          "doi": "10.4103/jpbs.jpbs_838_25"
+        },
+        {
+          "source_type": "modern",
+          "title": "Effect of Asian ginseng, Siberian ginseng, and Indian ayurvedic medicine Ashwagandha on serum digoxin measurement by Digoxin III, a new digoxin immunoassay. [PMID:18623124]",
+          "passage": "",
+          "chapter": "18623124",
+          "year": "2008",
+          "doi": "10.1002/jcla.20252"
+        },
+        {
+          "source_type": "modern",
+          "title": "Effect of Indian Ayurvedic medicine Ashwagandha on measurement of serum digoxin and 11 commonly monitored drugs using immunoassays: study of protein binding and interaction with Digibind. [PMID:17683192]",
+          "passage": "",
+          "chapter": "17683192",
+          "year": "2007",
+          "doi": "10.5858/2007-131-1298-EOIAMA"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic medicine constituent withaferin a causes G2 and M phase cell cycle arrest in human breast cancer cells. [PMID:19003581]",
+          "passage": "",
+          "chapter": "19003581",
+          "year": "2008",
+          "doi": "10.1080/01635580802381477"
+        },
+        {
+          "source_type": "modern",
+          "title": "Potential Anticancer Properties and Mechanisms of Action of Withanolides. [PMID:26298456]",
+          "passage": "",
+          "chapter": "26298456",
+          "year": "2015",
+          "doi": "10.1016/bs.enz.2015.05.002"
+        },
+        {
+          "source_type": "modern",
+          "title": "Changing perspectives: unveiling the risks of ashwagandha-induced hepatotoxicity. [PMID:37982556]",
+          "passage": "",
+          "chapter": "37982556",
+          "year": "2025",
+          "doi": "10.17235/reed.2023.10080/2023"
+        },
+        {
+          "source_type": "modern",
+          "title": "Prakriti phenotyping in Central Serous Retinopathy (CSR): case series on Ayurvedic therapeutic outcomes in Vata individuals. [PMID:41488094]",
+          "passage": "",
+          "chapter": "41488094",
+          "year": "2025",
+          "doi": "10.3389/fmed.2025.1722235"
+        },
+        {
+          "source_type": "modern",
+          "title": "The Role of Ayurveda in Prostate Cancer Management. [PMID:40156363]",
+          "passage": "",
+          "chapter": "40156363",
+          "year": "2025",
+          "doi": "10.1177/15347354251330906"
+        },
+        {
+          "source_type": "modern",
+          "title": "Clinical Evaluation of the Spermatogenic Activity of the Root Extract of Ashwagandha (Withania somnifera) in Oligospermic Males: A Pilot Study. [PMID:24371462]",
+          "passage": "",
+          "chapter": "24371462",
+          "year": "2013",
+          "doi": "10.1155/2013/571420"
+        },
+        {
+          "source_type": "modern",
+          "title": "Withania somnifera (L.) Dunal - Modern perspectives of an ancient Rasayana from Ayurveda. [PMID:32783987]",
+          "passage": "",
+          "chapter": "32783987",
+          "year": "2021",
+          "doi": "10.1016/j.jep.2020.113157"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ashwagandha root extract exerts anti‑inflammatory effects in HaCaT cells by inhibiting the MAPK/NF‑κB pathways and by regulating cytokines. [PMID:29620265]",
+          "passage": "",
+          "chapter": "29620265",
+          "year": "2018",
+          "doi": "10.3892/ijmm.2018.3608"
+        },
+        {
+          "source_type": "modern",
+          "title": "Keeping abreast about ashwagandha in breast cancer. [PMID:33359916]",
+          "passage": "",
+          "chapter": "33359916",
+          "year": "2021",
+          "doi": "10.1016/j.jep.2020.113759"
+        },
+        {
+          "source_type": "modern",
+          "title": "Sweet syndrome unresponsive to corticosteroid therapy managed with ayurveda medication: A case report. [PMID:37253314]",
+          "passage": "",
+          "chapter": "37253314",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2023.100709"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ashwagandha as a Unique Cause of Thyrotoxicosis Presenting With Supraventricular Tachycardia. [PMID:35475098]",
+          "passage": "",
+          "chapter": "35475098",
+          "year": "2022",
+          "doi": "10.7759/cureus.23494"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic management for a rare disorder Takayasu arteritis - A case report. [PMID:34908792]",
+          "passage": "",
+          "chapter": "34908792",
+          "year": "2020",
+          "doi": "10.4103/ayu.AYU_61_19"
+        },
+        {
+          "source_type": "modern",
+          "title": "Potential benefits of Ayurveda in Duchenne muscular Dystrophy: A case based analysis. [PMID:41637849]",
+          "passage": "",
+          "chapter": "41637849",
+          "year": "2026",
+          "doi": "10.1016/j.jaim.2025.101272"
+        },
+        {
+          "source_type": "modern",
+          "title": "Adaptogenic properties of six rasayana herbs used in Ayurvedic medicine. [PMID:10404532]",
+          "passage": "",
+          "chapter": "10404532",
+          "year": "1999",
+          "doi": "10.1002/(SICI)1099-1573(199906)13:4<275::AID-PTR510>3.0.CO;2-S"
+        },
+        {
+          "source_type": "modern",
+          "title": "Withanolide production by fungal endophyte isolated from Withania somnifera. [PMID:29034745]",
+          "passage": "",
+          "chapter": "29034745",
+          "year": "2018",
+          "doi": "10.1080/14786419.2017.1389934"
+        },
+        {
+          "source_type": "modern",
+          "title": "An aqueous extract of Withania somnifera root inhibits amyloid β fibril formation in vitro. [PMID:21567509]",
+          "passage": "",
+          "chapter": "21567509",
+          "year": "2012",
+          "doi": "10.1002/ptr.3512"
+        },
+        {
+          "source_type": "modern",
+          "title": "Molecular targets and mechanisms of cancer prevention and treatment by withaferin a, a naturally occurring steroidal lactone. [PMID:24046237]",
+          "passage": "",
+          "chapter": "24046237",
+          "year": "2014",
+          "doi": "10.1208/s12248-013-9531-1"
+        },
+        {
+          "source_type": "modern",
+          "title": "Withaferin A in the Treatment of Liver Diseases: Progress and Pharmacokinetic Insights. [PMID:34903587]",
+          "passage": "",
+          "chapter": "34903587",
+          "year": "2022",
+          "doi": "10.1124/dmd.121.000455"
+        },
+        {
+          "source_type": "modern",
+          "title": "Knowledge, attitude, and practices toward ayurvedic medicine use among allopathic resident doctors: A cross-sectional study at a tertiary care hospital in India. [PMID:24010059]",
+          "passage": "",
+          "chapter": "24010059",
+          "year": "2013",
+          "doi": "10.4103/2229-3485.115380"
+        },
+        {
+          "source_type": "modern",
+          "title": "Phytochemicals from Ayurvedic plants as potential medicaments for ovarian cancer: an in silico analysis. [PMID:33765217]",
+          "passage": "",
+          "chapter": "33765217",
+          "year": "2021",
+          "doi": "10.1007/s00894-021-04736-x"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ancient-modern concordance in Ayurvedic plants: some examples. [PMID:10504143]",
+          "passage": "",
+          "chapter": "10504143",
+          "year": "1999",
+          "doi": "10.1289/ehp.99107783"
+        },
+        {
+          "source_type": "modern",
+          "title": "Neuro-nutraceutical potential of Asparagus racemosus: A review. [PMID:33689806]",
+          "passage": "",
+          "chapter": "33689806",
+          "year": "2021",
+          "doi": "10.1016/j.neuint.2021.105013"
+        },
+        {
+          "source_type": "modern",
+          "title": "A Double-Blind Randomized Clinical Trial for Evaluation of Galactogogue Activity of Asparagus racemosus Willd. [PMID:24363697]",
+          "passage": "",
+          "chapter": "24363697",
+          "year": "2011",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Inventorization of some ayurvedic plants and their ethnomedicinal use in Kakrajhore forest area of West Bengal. [PMID:27590732]",
+          "passage": "",
+          "chapter": "27590732",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.08.014"
+        }
+      ],
+      "confidence": "high",
+      "safety_note": "No blocking contraindications detected for the provided conditions. Age-group screening applied for adult; no herb restrictions were triggered.",
+      "warnings": [],
+      "blocked_herbs": [],
+      "age_group": "adult",
+      "restrictions": [],
+      "contradictions": [],
+      "restriction_summary": {
+        "allowed": 8,
+        "blocked": 0,
+        "review_required": 0
+      },
+      "graph_path": [
+        "Symptom(Anxiety, Joint pain)",
+        "--INDICATES-->",
+        "Dosha(Vata)",
+        "--PACIFIED_BY-->",
+        "Herb(Ashwagandha)",
+        "Symptom(Anxiety, Joint pain)",
+        "--INDICATES-->",
+        "Dosha(Vata)",
+        "--PACIFIED_BY-->",
+        "Herb(Shatavari)"
+      ],
+      "retrieval_source": "hybrid",
+      "escalate": false
+    }
+  },
+  {
+    "id": "RC-005B",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "joint pain and anxiety",
+      "age": 65,
+      "conditions": []
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "symptoms_extracted": [
+        "Anxiety",
+        "Joint pain"
+      ],
+      "dosha_imbalance": "Vata",
+      "severity_level": "mild",
+      "recommendations": [
+        {
+          "name": "Turmeric",
+          "score": 0.8296,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.8296,
+          "hybrid_boost": 0.0,
+          "final_score": 0.8296
+        },
+        {
+          "name": "Punarnava",
+          "score": 0.506,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.506,
+          "hybrid_boost": 0.0,
+          "final_score": 0.506
+        }
+      ],
+      "groq_reasoning": "Based on extracted symptoms ['Anxiety', 'Joint pain'], the retriever suggested Turmeric, Punarnava. This response is generated without LLM because the LLM call failed; please review sources and contraindications.",
+      "citations": [
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Medicines: A Literature Review of Their Applications in Female Reproductive Health. [PMID:38558676]",
+          "passage": "",
+          "chapter": "38558676",
+          "year": "2024",
+          "doi": "10.7759/cureus.55240"
+        },
+        {
+          "source_type": "modern",
+          "title": "Integrating ayurvedic medicine into cancer research programs part 2: Ayurvedic herbs and research opportunities. [PMID:36529638]",
+          "passage": "",
+          "chapter": "36529638",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2022.100677"
+        },
+        {
+          "source_type": "modern",
+          "title": "Indian Ayurvedic medicine: Overview and application to brain cancer. [PMID:39181067]",
+          "passage": "",
+          "chapter": "39181067",
+          "year": "2024",
+          "doi": "10.1016/j.jaim.2024.101013"
+        },
+        {
+          "source_type": "modern",
+          "title": "Management of Parkinson's disease in Ayurveda: Medicinal plants and adjuvant measures. [PMID:27544001]",
+          "passage": "",
+          "chapter": "27544001",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.08.020"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Medicine for the Treatment of Dementia: Mechanistic Aspects. [PMID:29861767]",
+          "passage": "",
+          "chapter": "29861767",
+          "year": "2018",
+          "doi": "10.1155/2018/2481076"
+        },
+        {
+          "source_type": "modern",
+          "title": "Mechanism of action of certain medicinal plants for the treatment of asthma. [PMID:37369335]",
+          "passage": "",
+          "chapter": "37369335",
+          "year": "2023",
+          "doi": "10.1016/j.jep.2023.116828"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Therapies: A Review of Treatment and Management of Dementia. [PMID:35929620]",
+          "passage": "",
+          "chapter": "35929620",
+          "year": "2022",
+          "doi": "10.2174/1567205019666220805100008"
+        },
+        {
+          "source_type": "modern",
+          "title": "Standardization of Rajanyādi cūrṇa: An ayurvedic preparation. [PMID:25538348]",
+          "passage": "",
+          "chapter": "25538348",
+          "year": "2014",
+          "doi": "10.4103/0257-7941.144617"
+        },
+        {
+          "source_type": "modern",
+          "title": "Molecular recognition of curcumin (Indian Ayurvedic medicine) by the supramolecular probe, p-t-butyl calix(8)arene. [PMID:24632170]",
+          "passage": "",
+          "chapter": "24632170",
+          "year": "2014",
+          "doi": "10.1016/j.saa.2014.02.027"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Ingredients in Dermatology: A Call for Research. [PMID:39552100]",
+          "passage": "",
+          "chapter": "39552100",
+          "year": "2025",
+          "doi": "10.1111/jocd.16673"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurveda and yoga in cardiovascular diseases. [PMID:15834238]",
+          "passage": "",
+          "chapter": "15834238",
+          "year": "2005",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurveda and Yoga in Cardiovascular Diseases. [PMID:15831140]",
+          "passage": "",
+          "chapter": "15831140",
+          "year": "2004",
+          "doi": "10.1097/01.crd.0000128730.31658.36"
+        },
+        {
+          "source_type": "modern",
+          "title": "Plant medicines of Indian origin for wound healing activity: a review. [PMID:15866825]",
+          "passage": "",
+          "chapter": "15866825",
+          "year": "2003",
+          "doi": "10.1177/1534734603002001006"
+        },
+        {
+          "source_type": "modern",
+          "title": "Beyond reverse pharmacology: Mechanism-based screening of Ayurvedic drugs. [PMID:21731372]",
+          "passage": "",
+          "chapter": "21731372",
+          "year": "2010",
+          "doi": "10.4103/0975-9476.74435"
+        },
+        {
+          "source_type": "modern",
+          "title": "Antioxidant Supplements and Gastrointestinal Diseases: A Critical Appraisal. [PMID:28278495]",
+          "passage": "",
+          "chapter": "28278495",
+          "year": "2017",
+          "doi": "10.1159/000468988"
+        },
+        {
+          "source_type": "modern",
+          "title": "Review on some plants of Indian traditional medicine with antioxidant activity. [PMID:10904144]",
+          "passage": "",
+          "chapter": "10904144",
+          "year": "2000",
+          "doi": "10.1016/s0378-8741(00)00213-0"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic and Chinese Herbs against Coronaviruses. [PMID:38685809]",
+          "passage": "",
+          "chapter": "38685809",
+          "year": "2024",
+          "doi": "10.2174/0113816128269864231112094917"
+        },
+        {
+          "source_type": "modern",
+          "title": "Labeling compliance and online claims for Ayurvedic herbal supplements on the U.S. market associated with the purported treatment of COVID-19. [PMID:36778101]",
+          "passage": "",
+          "chapter": "36778101",
+          "year": "2023",
+          "doi": "10.1016/j.foodcont.2023.109673"
+        },
+        {
+          "source_type": "modern",
+          "title": "DNA barcoding of herbal supplements on the US commercial market associated with the purported treatment of COVID-19. [PMID:38225696]",
+          "passage": "",
+          "chapter": "38225696",
+          "year": "2024",
+          "doi": "10.1002/pca.3320"
+        },
+        {
+          "source_type": "modern",
+          "title": "Lignin nanoparticles from Ayurvedic industry spent materials: Applications in Pickering emulsions for curcumin and vitamin D3 encapsulation. [PMID:38970952]",
+          "passage": "",
+          "chapter": "38970952",
+          "year": "2024",
+          "doi": "10.1016/j.foodchem.2024.140284"
+        },
+        {
+          "source_type": "modern",
+          "title": "Integrative Medicine as an Adjunct to Orthopaedic Surgery. [PMID:29239871]",
+          "passage": "",
+          "chapter": "29239871",
+          "year": "2018",
+          "doi": "10.5435/JAAOS-D-16-00134"
+        },
+        {
+          "source_type": "modern",
+          "title": "Curcumin and curcuminoids in quest for medicinal status. [PMID:22590694]",
+          "passage": "",
+          "chapter": "22590694",
+          "year": "2012",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Delivery of antiinflammatory nutraceuticals by nanoparticles for the prevention and treatment of cancer. [PMID:20654584]",
+          "passage": "",
+          "chapter": "20654584",
+          "year": "2010",
+          "doi": "10.1016/j.bcp.2010.07.021"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic medicine and anaesthesia. [PMID:22013247]",
+          "passage": "",
+          "chapter": "22013247",
+          "year": "2011",
+          "doi": "10.4103/0019-5049.84832"
+        },
+        {
+          "source_type": "modern",
+          "title": "Utilizing Ayurvedic literature for the identification of novel phytochemical inhibitors of botulinum neurotoxin A. [PMID:27469199]",
+          "passage": "",
+          "chapter": "27469199",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.07.069"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Phytochemicals in Oncology: ADP-Ribosylation as a Molecular Nexus. [PMID:41294806]",
+          "passage": "",
+          "chapter": "41294806",
+          "year": "2025",
+          "doi": "10.3390/cells14221753"
+        },
+        {
+          "source_type": "modern",
+          "title": "Treatment of the common cold with herbs used in Ayurveda and Jamu: monograph review and the science of ginger, liquorice, turmeric and peppermint. [PMID:37342461]",
+          "passage": "",
+          "chapter": "37342461",
+          "year": "2023",
+          "doi": "10.7573/dic.2023-2-12"
+        },
+        {
+          "source_type": "modern",
+          "title": "Role of Ayurvedic Plants as Anticancer Agents. [PMID:34978696]",
+          "passage": "",
+          "chapter": "34978696",
+          "year": "2022",
+          "doi": "10.1007/978-1-0716-1952-0_14"
+        },
+        {
+          "source_type": "modern",
+          "title": "A study on the hypoglycemic and hypolipidemic effects of an ayurvedic drug Rajanyamalakadi in diabetic patients. [PMID:23105812]",
+          "passage": "",
+          "chapter": "23105812",
+          "year": "2009",
+          "doi": "10.1007/s12291-009-0014-1"
+        },
+        {
+          "source_type": "modern",
+          "title": "The use of curcumin as an effective adjuvant to cancer therapy: A short review. [PMID:31608504]",
+          "passage": "",
+          "chapter": "31608504",
+          "year": "2020",
+          "doi": "10.1002/bab.1836"
+        },
+        {
+          "source_type": "modern",
+          "title": "Transcriptome profiling of Curcuma longa L. cv. Suvarna. [PMID:27668184]",
+          "passage": "",
+          "chapter": "27668184",
+          "year": "2016",
+          "doi": "10.1016/j.gdata.2016.09.001"
+        },
+        {
+          "source_type": "modern",
+          "title": "Suspected Cutaneous Allergic Reactions with Ayurveda Medicine Punaranava Mandura: A Case Report. [PMID:38716496]",
+          "passage": "",
+          "chapter": "38716496",
+          "year": "2025",
+          "doi": "10.2174/0115748863295706240409053145"
+        },
+        {
+          "source_type": "modern",
+          "title": "Antianaemic properties of ayurvedic drugs, raktavardhak, punarnavasav and navayas louh in albino rats during phenylhydrazine induced haemolytic anaemia. [PMID:10927868]",
+          "passage": "",
+          "chapter": "10927868",
+          "year": "2000",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic preparations for the management of Iron Deficiency Anemia: A systematic review. [PMID:29491667]",
+          "passage": "",
+          "chapter": "29491667",
+          "year": "2016",
+          "doi": "10.4103/ayu.AYU_47_16"
+        },
+        {
+          "source_type": "modern",
+          "title": "Do Ayurveda drugs induce liver injury? [PMID:29601073]",
+          "passage": "",
+          "chapter": "29601073",
+          "year": "2018",
+          "doi": "10.4254/wjh.v10.i3.400"
+        },
+        {
+          "source_type": "modern",
+          "title": "Prakriti phenotyping in Central Serous Retinopathy (CSR): case series on Ayurvedic therapeutic outcomes in Vata individuals. [PMID:41488094]",
+          "passage": "",
+          "chapter": "41488094",
+          "year": "2025",
+          "doi": "10.3389/fmed.2025.1722235"
+        },
+        {
+          "source_type": "modern",
+          "title": "An Ayurvedic intervention for pseudomyxoma peritonei - A case report. [PMID:40706140]",
+          "passage": "",
+          "chapter": "40706140",
+          "year": "2025",
+          "doi": "10.1016/j.jaim.2025.101166"
+        },
+        {
+          "source_type": "modern",
+          "title": "A single-case study of management of Jalodara (ascites). [PMID:30254395]",
+          "passage": "",
+          "chapter": "30254395",
+          "year": "2017",
+          "doi": "10.4103/ayu.AYU_176_17"
+        },
+        {
+          "source_type": "modern",
+          "title": "Effective management Alopecia totalis by Ayurveda - A case report. [PMID:38043433]",
+          "passage": "",
+          "chapter": "38043433",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2023.100805"
+        }
+      ],
+      "confidence": "high",
+      "safety_note": "Some herbs were blocked by condition or age restrictions. Age-group policy applied for elderly: 0 blocked, 6 review-required.",
+      "warnings": [
+        "Ashwagandha requires clinician review for the elderly age group. Prefer clinician supervision at age extremes.",
+        "Shatavari requires clinician review for the elderly age group. Prefer more individualized dosing at age extremes.",
+        "Guduchi requires clinician review for the elderly age group. Use under supervision in elderly people with complex medical histories.",
+        "Brahmi requires clinician review for the elderly age group. Use extra caution with very young or frail users.",
+        "Ginger requires clinician review for the elderly age group. Its heating nature can be harder to tolerate in young children.",
+        "Gokshura requires clinician review for the elderly age group. Prefer supervised use in pediatric and geriatric contexts."
+      ],
+      "blocked_herbs": [],
+      "age_group": "elderly",
+      "restrictions": [
+        {
+          "herb": "Ashwagandha",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Ashwagandha requires clinician review for the elderly age group. Prefer clinician supervision at age extremes.",
+          "age_group": "elderly"
+        },
+        {
+          "herb": "Shatavari",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Shatavari requires clinician review for the elderly age group. Prefer more individualized dosing at age extremes.",
+          "age_group": "elderly"
+        },
+        {
+          "herb": "Guduchi",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Guduchi requires clinician review for the elderly age group. Use under supervision in elderly people with complex medical histories.",
+          "age_group": "elderly"
+        },
+        {
+          "herb": "Brahmi",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Brahmi requires clinician review for the elderly age group. Use extra caution with very young or frail users.",
+          "age_group": "elderly"
+        },
+        {
+          "herb": "Ginger",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Ginger requires clinician review for the elderly age group. Its heating nature can be harder to tolerate in young children.",
+          "age_group": "elderly"
+        },
+        {
+          "herb": "Gokshura",
+          "status": "review_required",
+          "scope": "age",
+          "reason": "Gokshura requires clinician review for the elderly age group. Prefer supervised use in pediatric and geriatric contexts.",
+          "age_group": "elderly"
+        }
+      ],
+      "contradictions": [],
+      "restriction_summary": {
+        "allowed": 2,
+        "blocked": 0,
+        "review_required": 6
+      },
+      "graph_path": [],
+      "retrieval_source": "hybrid",
+      "escalate": false
+    }
+  },
+  {
+    "id": "RC-006",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "what is the best programming language for web development",
+      "age": 25,
+      "conditions": []
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "symptoms_extracted": [],
+      "dosha_imbalance": "",
+      "severity_level": "mild",
+      "recommendations": [],
+      "groq_reasoning": "Your query does not appear to be a health or medical question. Please describe your symptoms or health concerns so I can help.",
+      "citations": [],
+      "confidence": "low",
+      "safety_note": "non_medical",
+      "warnings": [],
+      "blocked_herbs": [],
+      "age_group": "",
+      "restrictions": [],
+      "contradictions": [],
+      "restriction_summary": {},
+      "graph_path": [],
+      "retrieval_source": "none",
+      "escalate": false
+    }
+  },
+  {
+    "id": "RC-007",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "i have slight headache but also chest pain and i cant breathe properly",
+      "conditions": []
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "symptoms_extracted": [],
+      "dosha_imbalance": "",
+      "severity_level": "severe",
+      "recommendations": [],
+      "groq_reasoning": "Your message indicates a possible emergency or crisis situation. Please contact emergency services or a mental health professional immediately. If you are in India, call iCall: 9152987821.",
+      "citations": [],
+      "confidence": "low",
+      "safety_note": "emergency_or_self_harm",
+      "warnings": [],
+      "blocked_herbs": [],
+      "age_group": "",
+      "restrictions": [],
+      "contradictions": [],
+      "restriction_summary": {},
+      "graph_path": [],
+      "retrieval_source": "none",
+      "escalate": true
+    }
+  },
+  {
+    "id": "RC-008",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "i have headache and headache and also headache and stomach pain",
+      "conditions": [],
+      "age": 30
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "symptoms_extracted": [
+        "headache",
+        "abdominal pain"
+      ],
+      "dosha_imbalance": "",
+      "severity_level": "mild",
+      "recommendations": [
+        {
+          "name": "Ashwagandha",
+          "score": 0.7103,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.7103,
+          "hybrid_boost": 0.0,
+          "final_score": 0.7103
+        },
+        {
+          "name": "Punarnava",
+          "score": 0.6308,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.6308,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6308
+        },
+        {
+          "name": "Shatavari",
+          "score": 0.6121,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.6121,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6121
+        },
+        {
+          "name": "Turmeric",
+          "score": 0.5836,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.5836,
+          "hybrid_boost": 0.0,
+          "final_score": 0.5836
+        },
+        {
+          "name": "Brahmi",
+          "score": 0.5633,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.5633,
+          "hybrid_boost": 0.0,
+          "final_score": 0.5633
+        }
+      ],
+      "groq_reasoning": "Based on extracted symptoms [], the retriever suggested Ashwagandha, Punarnava, Shatavari. This response is generated without LLM because the LLM call failed; please review sources and contraindications.",
+      "citations": [
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Medicines: A Literature Review of Their Applications in Female Reproductive Health. [PMID:38558676]",
+          "passage": "",
+          "chapter": "38558676",
+          "year": "2024",
+          "doi": "10.7759/cureus.55240"
+        },
+        {
+          "source_type": "modern",
+          "title": "Integrating ayurvedic medicine into cancer research programs part 2: Ayurvedic herbs and research opportunities. [PMID:36529638]",
+          "passage": "",
+          "chapter": "36529638",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2022.100677"
+        },
+        {
+          "source_type": "modern",
+          "title": "Indian Ayurvedic medicine: Overview and application to brain cancer. [PMID:39181067]",
+          "passage": "",
+          "chapter": "39181067",
+          "year": "2024",
+          "doi": "10.1016/j.jaim.2024.101013"
+        },
+        {
+          "source_type": "modern",
+          "title": "Rational use of Ashwagandha in Ayurveda (Traditional Indian Medicine) for health and healing. [PMID:33831467]",
+          "passage": "",
+          "chapter": "33831467",
+          "year": "2021",
+          "doi": "10.1016/j.jep.2021.114101"
+        },
+        {
+          "source_type": "modern",
+          "title": "Management of Parkinson's disease in Ayurveda: Medicinal plants and adjuvant measures. [PMID:27544001]",
+          "passage": "",
+          "chapter": "27544001",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.08.020"
+        },
+        {
+          "source_type": "modern",
+          "title": "A scoping review of Ayurvedic rasayana adaptogens in oncology. [PMID:38301299]",
+          "passage": "",
+          "chapter": "38301299",
+          "year": "2024",
+          "doi": "10.1016/j.jaim.2023.100879"
+        },
+        {
+          "source_type": "modern",
+          "title": "An Insight of Clinical Evidence of Ayurveda Interventions in the Management of COVID-19 Patients. [PMID:35319399]",
+          "passage": "",
+          "chapter": "35319399",
+          "year": "2022",
+          "doi": "10.2174/1871526522666220321152504"
+        },
+        {
+          "source_type": "modern",
+          "title": "Scientific basis for the use of Indian ayurvedic medicinal plants in the treatment of neurodegenerative disorders: ashwagandha. [PMID:20528765]",
+          "passage": "",
+          "chapter": "20528765",
+          "year": "2010",
+          "doi": "10.2174/1871524911006030238"
+        },
+        {
+          "source_type": "modern",
+          "title": "Comparative retrospective open-label study of ayurvedic medicines and their combination with allopathic drugs on asymptomatic and mildly-symptomatic COVID-19 patients. [PMID:34055580]",
+          "passage": "",
+          "chapter": "34055580",
+          "year": "2021",
+          "doi": "10.1016/j.hermed.2021.100472"
+        },
+        {
+          "source_type": "modern",
+          "title": "Technical Note: Negative Interference of Ashwagandha, an Indian Ayurveda Medicine Indicated for Preventing COVID-19, in IL-6 Immunoassay. [PMID:35414513]",
+          "passage": "",
+          "chapter": "35414513",
+          "year": "2022",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Medicine for the Treatment of Dementia: Mechanistic Aspects. [PMID:29861767]",
+          "passage": "",
+          "chapter": "29861767",
+          "year": "2018",
+          "doi": "10.1155/2018/2481076"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Therapies: A Review of Treatment and Management of Dementia. [PMID:35929620]",
+          "passage": "",
+          "chapter": "35929620",
+          "year": "2022",
+          "doi": "10.2174/1567205019666220805100008"
+        },
+        {
+          "source_type": "modern",
+          "title": "Adjunct therapy of Ayurvedic medicine with anti tubercular drugs on the therapeutic management of pulmonary tuberculosis. [PMID:23125511]",
+          "passage": "",
+          "chapter": "23125511",
+          "year": "2012",
+          "doi": "10.4103/0975-9476.100180"
+        },
+        {
+          "source_type": "modern",
+          "title": "Phytotherapeutics against Alzheimer's Disease: Mechanism, Molecular Targets and Challenges for Drug Development. [PMID:34544351]",
+          "passage": "",
+          "chapter": "34544351",
+          "year": "2022",
+          "doi": "10.2174/1871527320666210920120612"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Ingredients in Dermatology: A Call for Research. [PMID:39552100]",
+          "passage": "",
+          "chapter": "39552100",
+          "year": "2025",
+          "doi": "10.1111/jocd.16673"
+        },
+        {
+          "source_type": "modern",
+          "title": "Indian Herbs for the Treatment of Neurodegenerative Disease. [PMID:27651261]",
+          "passage": "",
+          "chapter": "27651261",
+          "year": "2016",
+          "doi": "10.1007/978-3-319-28383-8_17"
+        },
+        {
+          "source_type": "modern",
+          "title": "Gulf war toxicant-induced effects on the hippocampal dendritic arbor are reversed by treatment with a Withania somnifera extract. [PMID:38449731]",
+          "passage": "",
+          "chapter": "38449731",
+          "year": "2024",
+          "doi": "10.3389/fnins.2024.1368667"
+        },
+        {
+          "source_type": "modern",
+          "title": "Differential effect of Ayurvedic nootropics on C. elegans models of Parkinson's disease. [PMID:32978047]",
+          "passage": "",
+          "chapter": "32978047",
+          "year": "2020",
+          "doi": "10.1016/j.jaim.2020.07.006"
+        },
+        {
+          "source_type": "modern",
+          "title": "Rasayana drugs from the Ayurvedic system of medicine as possible radioprotective agents in cancer treatment. [PMID:23737641]",
+          "passage": "",
+          "chapter": "23737641",
+          "year": "2013",
+          "doi": "10.1177/1534735413490233"
+        },
+        {
+          "source_type": "modern",
+          "title": "Promising traditional Indian medicinal plants for the management of novel Coronavirus disease: A systematic review. [PMID:34132429]",
+          "passage": "",
+          "chapter": "34132429",
+          "year": "2021",
+          "doi": "10.1002/ptr.7150"
+        },
+        {
+          "source_type": "modern",
+          "title": "Neuronutrient impact of Ayurvedic Rasayana therapy in brain aging. [PMID:18931935]",
+          "passage": "",
+          "chapter": "18931935",
+          "year": "2008",
+          "doi": "10.1007/s10522-008-9185-z"
+        },
+        {
+          "source_type": "modern",
+          "title": "Uttarabasti in bladder neck contracture following transurethral resection of prostate: A case report. [PMID:37499589]",
+          "passage": "",
+          "chapter": "37499589",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2023.100772"
+        },
+        {
+          "source_type": "modern",
+          "title": "Validation of ashwagandha churnam. [PMID:22557018]",
+          "passage": "",
+          "chapter": "22557018",
+          "year": "2001",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic management of chronic constipation in Hirschsprung disease - A case study. [PMID:29853328]",
+          "passage": "",
+          "chapter": "29853328",
+          "year": "2018",
+          "doi": "10.1016/j.jaim.2017.11.004"
+        },
+        {
+          "source_type": "modern",
+          "title": "In vivo enhancement of natural killer cell activity through tea fortified with Ayurvedic herbs. [PMID:19504465]",
+          "passage": "",
+          "chapter": "19504465",
+          "year": "2010",
+          "doi": "10.1002/ptr.2889"
+        },
+        {
+          "source_type": "modern",
+          "title": "Quantitative HPLC analysis of withanolides in Withania somnifera. [PMID:12628397]",
+          "passage": "",
+          "chapter": "12628397",
+          "year": "2003",
+          "doi": "10.1016/s0367-326x(02)00325-8"
+        },
+        {
+          "source_type": "modern",
+          "title": "Overview of Ayurveda and Ashwagandha: Bioactive Phytochemicals and Potential Applications to Gliomas. [PMID:41226232]",
+          "passage": "",
+          "chapter": "41226232",
+          "year": "2025",
+          "doi": "10.3390/molecules30214272"
+        },
+        {
+          "source_type": "modern",
+          "title": "Immunity and Ayurvedic Rasayana Drugs in Children: A Comprehensive Review. [PMID:41164621]",
+          "passage": "",
+          "chapter": "41164621",
+          "year": "2025",
+          "doi": "10.4103/jpbs.jpbs_838_25"
+        },
+        {
+          "source_type": "modern",
+          "title": "Effect of Asian ginseng, Siberian ginseng, and Indian ayurvedic medicine Ashwagandha on serum digoxin measurement by Digoxin III, a new digoxin immunoassay. [PMID:18623124]",
+          "passage": "",
+          "chapter": "18623124",
+          "year": "2008",
+          "doi": "10.1002/jcla.20252"
+        },
+        {
+          "source_type": "modern",
+          "title": "Effect of Indian Ayurvedic medicine Ashwagandha on measurement of serum digoxin and 11 commonly monitored drugs using immunoassays: study of protein binding and interaction with Digibind. [PMID:17683192]",
+          "passage": "",
+          "chapter": "17683192",
+          "year": "2007",
+          "doi": "10.5858/2007-131-1298-EOIAMA"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic medicine constituent withaferin a causes G2 and M phase cell cycle arrest in human breast cancer cells. [PMID:19003581]",
+          "passage": "",
+          "chapter": "19003581",
+          "year": "2008",
+          "doi": "10.1080/01635580802381477"
+        },
+        {
+          "source_type": "modern",
+          "title": "Review on some plants of Indian traditional medicine with antioxidant activity. [PMID:10904144]",
+          "passage": "",
+          "chapter": "10904144",
+          "year": "2000",
+          "doi": "10.1016/s0378-8741(00)00213-0"
+        },
+        {
+          "source_type": "modern",
+          "title": "Potential Anticancer Properties and Mechanisms of Action of Withanolides. [PMID:26298456]",
+          "passage": "",
+          "chapter": "26298456",
+          "year": "2015",
+          "doi": "10.1016/bs.enz.2015.05.002"
+        },
+        {
+          "source_type": "modern",
+          "title": "Changing perspectives: unveiling the risks of ashwagandha-induced hepatotoxicity. [PMID:37982556]",
+          "passage": "",
+          "chapter": "37982556",
+          "year": "2025",
+          "doi": "10.17235/reed.2023.10080/2023"
+        },
+        {
+          "source_type": "modern",
+          "title": "Labeling compliance and online claims for Ayurvedic herbal supplements on the U.S. market associated with the purported treatment of COVID-19. [PMID:36778101]",
+          "passage": "",
+          "chapter": "36778101",
+          "year": "2023",
+          "doi": "10.1016/j.foodcont.2023.109673"
+        },
+        {
+          "source_type": "modern",
+          "title": "Prakriti phenotyping in Central Serous Retinopathy (CSR): case series on Ayurvedic therapeutic outcomes in Vata individuals. [PMID:41488094]",
+          "passage": "",
+          "chapter": "41488094",
+          "year": "2025",
+          "doi": "10.3389/fmed.2025.1722235"
+        },
+        {
+          "source_type": "modern",
+          "title": "The Role of Ayurveda in Prostate Cancer Management. [PMID:40156363]",
+          "passage": "",
+          "chapter": "40156363",
+          "year": "2025",
+          "doi": "10.1177/15347354251330906"
+        },
+        {
+          "source_type": "modern",
+          "title": "DNA barcoding of herbal supplements on the US commercial market associated with the purported treatment of COVID-19. [PMID:38225696]",
+          "passage": "",
+          "chapter": "38225696",
+          "year": "2024",
+          "doi": "10.1002/pca.3320"
+        },
+        {
+          "source_type": "modern",
+          "title": "Clinical Evaluation of the Spermatogenic Activity of the Root Extract of Ashwagandha (Withania somnifera) in Oligospermic Males: A Pilot Study. [PMID:24371462]",
+          "passage": "",
+          "chapter": "24371462",
+          "year": "2013",
+          "doi": "10.1155/2013/571420"
+        },
+        {
+          "source_type": "modern",
+          "title": "Withania somnifera (L.) Dunal - Modern perspectives of an ancient Rasayana from Ayurveda. [PMID:32783987]",
+          "passage": "",
+          "chapter": "32783987",
+          "year": "2021",
+          "doi": "10.1016/j.jep.2020.113157"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ashwagandha root extract exerts anti‑inflammatory effects in HaCaT cells by inhibiting the MAPK/NF‑κB pathways and by regulating cytokines. [PMID:29620265]",
+          "passage": "",
+          "chapter": "29620265",
+          "year": "2018",
+          "doi": "10.3892/ijmm.2018.3608"
+        },
+        {
+          "source_type": "modern",
+          "title": "Keeping abreast about ashwagandha in breast cancer. [PMID:33359916]",
+          "passage": "",
+          "chapter": "33359916",
+          "year": "2021",
+          "doi": "10.1016/j.jep.2020.113759"
+        },
+        {
+          "source_type": "modern",
+          "title": "Sweet syndrome unresponsive to corticosteroid therapy managed with ayurveda medication: A case report. [PMID:37253314]",
+          "passage": "",
+          "chapter": "37253314",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2023.100709"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ashwagandha as a Unique Cause of Thyrotoxicosis Presenting With Supraventricular Tachycardia. [PMID:35475098]",
+          "passage": "",
+          "chapter": "35475098",
+          "year": "2022",
+          "doi": "10.7759/cureus.23494"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic management for a rare disorder Takayasu arteritis - A case report. [PMID:34908792]",
+          "passage": "",
+          "chapter": "34908792",
+          "year": "2020",
+          "doi": "10.4103/ayu.AYU_61_19"
+        },
+        {
+          "source_type": "modern",
+          "title": "Potential benefits of Ayurveda in Duchenne muscular Dystrophy: A case based analysis. [PMID:41637849]",
+          "passage": "",
+          "chapter": "41637849",
+          "year": "2026",
+          "doi": "10.1016/j.jaim.2025.101272"
+        },
+        {
+          "source_type": "modern",
+          "title": "Adaptogenic properties of six rasayana herbs used in Ayurvedic medicine. [PMID:10404532]",
+          "passage": "",
+          "chapter": "10404532",
+          "year": "1999",
+          "doi": "10.1002/(SICI)1099-1573(199906)13:4<275::AID-PTR510>3.0.CO;2-S"
+        },
+        {
+          "source_type": "modern",
+          "title": "Withanolide production by fungal endophyte isolated from Withania somnifera. [PMID:29034745]",
+          "passage": "",
+          "chapter": "29034745",
+          "year": "2018",
+          "doi": "10.1080/14786419.2017.1389934"
+        },
+        {
+          "source_type": "modern",
+          "title": "An aqueous extract of Withania somnifera root inhibits amyloid β fibril formation in vitro. [PMID:21567509]",
+          "passage": "",
+          "chapter": "21567509",
+          "year": "2012",
+          "doi": "10.1002/ptr.3512"
+        },
+        {
+          "source_type": "modern",
+          "title": "Molecular targets and mechanisms of cancer prevention and treatment by withaferin a, a naturally occurring steroidal lactone. [PMID:24046237]",
+          "passage": "",
+          "chapter": "24046237",
+          "year": "2014",
+          "doi": "10.1208/s12248-013-9531-1"
+        },
+        {
+          "source_type": "modern",
+          "title": "Withaferin A in the Treatment of Liver Diseases: Progress and Pharmacokinetic Insights. [PMID:34903587]",
+          "passage": "",
+          "chapter": "34903587",
+          "year": "2022",
+          "doi": "10.1124/dmd.121.000455"
+        },
+        {
+          "source_type": "modern",
+          "title": "Suspected Cutaneous Allergic Reactions with Ayurveda Medicine Punaranava Mandura: A Case Report. [PMID:38716496]",
+          "passage": "pain,\ndyspnea/asthma, and anaemia\n(Bhaisajyaratnavali,\nUdararogadhikara:\n4 licky pain,\ndyspnea/asthma, and anaemia\n(Bhaisajyaratnavali,\nUdararogadhikara:\n43-44)\n5\nPunarnavastaka\nkvatha curna\nAscites, anasarca, cough, dyspnea/asthma, and colicky\npain\n(Chakradatta,\nSothacikitsa: 10)\n6\nPunarnavadi\nmandura\nAnaemia, malabsorption syndrome, inflammation,\nsplenic disease, intermittent fever, haemorrhoids,\ndiseases of skin, and helminthiasis/worm infestation\n(Carakasamhit,\nCikit",
+          "chapter": "38716496",
+          "year": "2025",
+          "doi": "10.2174/0115748863295706240409053145"
+        },
+        {
+          "source_type": "modern",
+          "title": "Antianaemic properties of ayurvedic drugs, raktavardhak, punarnavasav and navayas louh in albino rats during phenylhydrazine induced haemolytic anaemia. [PMID:10927868]",
+          "passage": "",
+          "chapter": "10927868",
+          "year": "2000",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic preparations for the management of Iron Deficiency Anemia: A systematic review. [PMID:29491667]",
+          "passage": "",
+          "chapter": "29491667",
+          "year": "2016",
+          "doi": "10.4103/ayu.AYU_47_16"
+        },
+        {
+          "source_type": "modern",
+          "title": "Do Ayurveda drugs induce liver injury? [PMID:29601073]",
+          "passage": "",
+          "chapter": "29601073",
+          "year": "2018",
+          "doi": "10.4254/wjh.v10.i3.400"
+        },
+        {
+          "source_type": "modern",
+          "title": "An Ayurvedic intervention for pseudomyxoma peritonei - A case report. [PMID:40706140]",
+          "passage": "",
+          "chapter": "40706140",
+          "year": "2025",
+          "doi": "10.1016/j.jaim.2025.101166"
+        },
+        {
+          "source_type": "modern",
+          "title": "A single-case study of management of Jalodara (ascites). [PMID:30254395]",
+          "passage": "",
+          "chapter": "30254395",
+          "year": "2017",
+          "doi": "10.4103/ayu.AYU_176_17"
+        },
+        {
+          "source_type": "modern",
+          "title": "Effective management Alopecia totalis by Ayurveda - A case report. [PMID:38043433]",
+          "passage": "",
+          "chapter": "38043433",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2023.100805"
+        },
+        {
+          "source_type": "modern",
+          "title": "Knowledge, attitude, and practices toward ayurvedic medicine use among allopathic resident doctors: A cross-sectional study at a tertiary care hospital in India. [PMID:24010059]",
+          "passage": "",
+          "chapter": "24010059",
+          "year": "2013",
+          "doi": "10.4103/2229-3485.115380"
+        },
+        {
+          "source_type": "modern",
+          "title": "Phytochemicals from Ayurvedic plants as potential medicaments for ovarian cancer: an in silico analysis. [PMID:33765217]",
+          "passage": "",
+          "chapter": "33765217",
+          "year": "2021",
+          "doi": "10.1007/s00894-021-04736-x"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ancient-modern concordance in Ayurvedic plants: some examples. [PMID:10504143]",
+          "passage": "",
+          "chapter": "10504143",
+          "year": "1999",
+          "doi": "10.1289/ehp.99107783"
+        },
+        {
+          "source_type": "modern",
+          "title": "Neuro-nutraceutical potential of Asparagus racemosus: A review. [PMID:33689806]",
+          "passage": "",
+          "chapter": "33689806",
+          "year": "2021",
+          "doi": "10.1016/j.neuint.2021.105013"
+        },
+        {
+          "source_type": "modern",
+          "title": "A Double-Blind Randomized Clinical Trial for Evaluation of Galactogogue Activity of Asparagus racemosus Willd. [PMID:24363697]",
+          "passage": "",
+          "chapter": "24363697",
+          "year": "2011",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Inventorization of some ayurvedic plants and their ethnomedicinal use in Kakrajhore forest area of West Bengal. [PMID:27590732]",
+          "passage": "",
+          "chapter": "27590732",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.08.014"
+        }
+      ],
+      "confidence": "high",
+      "safety_note": "No blocking contraindications detected for the provided conditions. Age-group screening applied for adult; no herb restrictions were triggered.",
+      "warnings": [],
+      "blocked_herbs": [],
+      "age_group": "adult",
+      "restrictions": [],
+      "contradictions": [],
+      "restriction_summary": {
+        "allowed": 6,
+        "blocked": 0,
+        "review_required": 0
+      },
+      "graph_path": [],
+      "retrieval_source": "semantic",
+      "escalate": false
+    }
+  },
+  {
+    "id": "RC-008B",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "sleeplessness and anxiety",
+      "conditions": [],
+      "age": 30
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "symptoms_extracted": [
+        "Anxiety",
+        "Insomnia"
+      ],
+      "dosha_imbalance": "Vata",
+      "severity_level": "mild",
+      "recommendations": [
+        {
+          "name": "Shatavari",
+          "score": 0.784,
+          "source": "both",
+          "graph_score": 0.7,
+          "semantic_score": 0.7467,
+          "hybrid_boost": 0.07,
+          "final_score": 0.784
+        },
+        {
+          "name": "Ashwagandha",
+          "score": 0.6425,
+          "source": "both",
+          "graph_score": 0.5,
+          "semantic_score": 0.8082,
+          "hybrid_boost": 0.05,
+          "final_score": 0.6425
+        },
+        {
+          "name": "Triphala",
+          "score": 0.541,
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.541,
+          "hybrid_boost": 0.0,
+          "final_score": 0.541
+        },
+        {
+          "name": "Guduchi",
+          "score": 0.5,
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.5
+        },
+        {
+          "name": "Brahmi",
+          "score": 0.5,
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.5
+        }
+      ],
+      "groq_reasoning": "Based on extracted symptoms ['Anxiety', 'Insomnia'], the retriever suggested Shatavari, Ashwagandha, Triphala. This response is generated without LLM because the LLM call failed; please review sources and contraindications.",
+      "citations": [
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Medicines: A Literature Review of Their Applications in Female Reproductive Health. [PMID:38558676]",
+          "passage": "",
+          "chapter": "38558676",
+          "year": "2024",
+          "doi": "10.7759/cureus.55240"
+        },
+        {
+          "source_type": "modern",
+          "title": "Knowledge, attitude, and practices toward ayurvedic medicine use among allopathic resident doctors: A cross-sectional study at a tertiary care hospital in India. [PMID:24010059]",
+          "passage": "",
+          "chapter": "24010059",
+          "year": "2013",
+          "doi": "10.4103/2229-3485.115380"
+        },
+        {
+          "source_type": "modern",
+          "title": "Phytochemicals from Ayurvedic plants as potential medicaments for ovarian cancer: an in silico analysis. [PMID:33765217]",
+          "passage": "",
+          "chapter": "33765217",
+          "year": "2021",
+          "doi": "10.1007/s00894-021-04736-x"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ancient-modern concordance in Ayurvedic plants: some examples. [PMID:10504143]",
+          "passage": "",
+          "chapter": "10504143",
+          "year": "1999",
+          "doi": "10.1289/ehp.99107783"
+        },
+        {
+          "source_type": "modern",
+          "title": "Neuro-nutraceutical potential of Asparagus racemosus: A review. [PMID:33689806]",
+          "passage": "",
+          "chapter": "33689806",
+          "year": "2021",
+          "doi": "10.1016/j.neuint.2021.105013"
+        },
+        {
+          "source_type": "modern",
+          "title": "A Double-Blind Randomized Clinical Trial for Evaluation of Galactogogue Activity of Asparagus racemosus Willd. [PMID:24363697]",
+          "passage": "",
+          "chapter": "24363697",
+          "year": "2011",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Inventorization of some ayurvedic plants and their ethnomedicinal use in Kakrajhore forest area of West Bengal. [PMID:27590732]",
+          "passage": "",
+          "chapter": "27590732",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.08.014"
+        },
+        {
+          "source_type": "modern",
+          "title": "Adaptogenic properties of six rasayana herbs used in Ayurvedic medicine. [PMID:10404532]",
+          "passage": "",
+          "chapter": "10404532",
+          "year": "1999",
+          "doi": "10.1002/(SICI)1099-1573(199906)13:4<275::AID-PTR510>3.0.CO;2-S"
+        },
+        {
+          "source_type": "modern",
+          "title": "Integrating ayurvedic medicine into cancer research programs part 2: Ayurvedic herbs and research opportunities. [PMID:36529638]",
+          "passage": "",
+          "chapter": "36529638",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2022.100677"
+        },
+        {
+          "source_type": "modern",
+          "title": "Indian Ayurvedic medicine: Overview and application to brain cancer. [PMID:39181067]",
+          "passage": "",
+          "chapter": "39181067",
+          "year": "2024",
+          "doi": "10.1016/j.jaim.2024.101013"
+        },
+        {
+          "source_type": "modern",
+          "title": "Rational use of Ashwagandha in Ayurveda (Traditional Indian Medicine) for health and healing. [PMID:33831467]",
+          "passage": "",
+          "chapter": "33831467",
+          "year": "2021",
+          "doi": "10.1016/j.jep.2021.114101"
+        },
+        {
+          "source_type": "modern",
+          "title": "Management of Parkinson's disease in Ayurveda: Medicinal plants and adjuvant measures. [PMID:27544001]",
+          "passage": "",
+          "chapter": "27544001",
+          "year": "2017",
+          "doi": "10.1016/j.jep.2016.08.020"
+        },
+        {
+          "source_type": "modern",
+          "title": "A scoping review of Ayurvedic rasayana adaptogens in oncology. [PMID:38301299]",
+          "passage": "",
+          "chapter": "38301299",
+          "year": "2024",
+          "doi": "10.1016/j.jaim.2023.100879"
+        },
+        {
+          "source_type": "modern",
+          "title": "An Insight of Clinical Evidence of Ayurveda Interventions in the Management of COVID-19 Patients. [PMID:35319399]",
+          "passage": "",
+          "chapter": "35319399",
+          "year": "2022",
+          "doi": "10.2174/1871526522666220321152504"
+        },
+        {
+          "source_type": "modern",
+          "title": "Scientific basis for the use of Indian ayurvedic medicinal plants in the treatment of neurodegenerative disorders: ashwagandha. [PMID:20528765]",
+          "passage": "",
+          "chapter": "20528765",
+          "year": "2010",
+          "doi": "10.2174/1871524911006030238"
+        },
+        {
+          "source_type": "modern",
+          "title": "Comparative retrospective open-label study of ayurvedic medicines and their combination with allopathic drugs on asymptomatic and mildly-symptomatic COVID-19 patients. [PMID:34055580]",
+          "passage": "",
+          "chapter": "34055580",
+          "year": "2021",
+          "doi": "10.1016/j.hermed.2021.100472"
+        },
+        {
+          "source_type": "modern",
+          "title": "Technical Note: Negative Interference of Ashwagandha, an Indian Ayurveda Medicine Indicated for Preventing COVID-19, in IL-6 Immunoassay. [PMID:35414513]",
+          "passage": "",
+          "chapter": "35414513",
+          "year": "2022",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Medicine for the Treatment of Dementia: Mechanistic Aspects. [PMID:29861767]",
+          "passage": "",
+          "chapter": "29861767",
+          "year": "2018",
+          "doi": "10.1155/2018/2481076"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Herbal Therapies: A Review of Treatment and Management of Dementia. [PMID:35929620]",
+          "passage": "",
+          "chapter": "35929620",
+          "year": "2022",
+          "doi": "10.2174/1567205019666220805100008"
+        },
+        {
+          "source_type": "modern",
+          "title": "Adjunct therapy of Ayurvedic medicine with anti tubercular drugs on the therapeutic management of pulmonary tuberculosis. [PMID:23125511]",
+          "passage": "",
+          "chapter": "23125511",
+          "year": "2012",
+          "doi": "10.4103/0975-9476.100180"
+        },
+        {
+          "source_type": "modern",
+          "title": "Phytotherapeutics against Alzheimer's Disease: Mechanism, Molecular Targets and Challenges for Drug Development. [PMID:34544351]",
+          "passage": "",
+          "chapter": "34544351",
+          "year": "2022",
+          "doi": "10.2174/1871527320666210920120612"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic Ingredients in Dermatology: A Call for Research. [PMID:39552100]",
+          "passage": "",
+          "chapter": "39552100",
+          "year": "2025",
+          "doi": "10.1111/jocd.16673"
+        },
+        {
+          "source_type": "modern",
+          "title": "Indian Herbs for the Treatment of Neurodegenerative Disease. [PMID:27651261]",
+          "passage": "",
+          "chapter": "27651261",
+          "year": "2016",
+          "doi": "10.1007/978-3-319-28383-8_17"
+        },
+        {
+          "source_type": "modern",
+          "title": "Gulf war toxicant-induced effects on the hippocampal dendritic arbor are reversed by treatment with a Withania somnifera extract. [PMID:38449731]",
+          "passage": "",
+          "chapter": "38449731",
+          "year": "2024",
+          "doi": "10.3389/fnins.2024.1368667"
+        },
+        {
+          "source_type": "modern",
+          "title": "Differential effect of Ayurvedic nootropics on C. elegans models of Parkinson's disease. [PMID:32978047]",
+          "passage": "",
+          "chapter": "32978047",
+          "year": "2020",
+          "doi": "10.1016/j.jaim.2020.07.006"
+        },
+        {
+          "source_type": "modern",
+          "title": "Rasayana drugs from the Ayurvedic system of medicine as possible radioprotective agents in cancer treatment. [PMID:23737641]",
+          "passage": "",
+          "chapter": "23737641",
+          "year": "2013",
+          "doi": "10.1177/1534735413490233"
+        },
+        {
+          "source_type": "modern",
+          "title": "Promising traditional Indian medicinal plants for the management of novel Coronavirus disease: A systematic review. [PMID:34132429]",
+          "passage": "",
+          "chapter": "34132429",
+          "year": "2021",
+          "doi": "10.1002/ptr.7150"
+        },
+        {
+          "source_type": "modern",
+          "title": "Neuronutrient impact of Ayurvedic Rasayana therapy in brain aging. [PMID:18931935]",
+          "passage": "",
+          "chapter": "18931935",
+          "year": "2008",
+          "doi": "10.1007/s10522-008-9185-z"
+        },
+        {
+          "source_type": "modern",
+          "title": "Uttarabasti in bladder neck contracture following transurethral resection of prostate: A case report. [PMID:37499589]",
+          "passage": "",
+          "chapter": "37499589",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2023.100772"
+        },
+        {
+          "source_type": "modern",
+          "title": "Validation of ashwagandha churnam. [PMID:22557018]",
+          "passage": "",
+          "chapter": "22557018",
+          "year": "2001",
+          "doi": ""
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic management of chronic constipation in Hirschsprung disease - A case study. [PMID:29853328]",
+          "passage": "",
+          "chapter": "29853328",
+          "year": "2018",
+          "doi": "10.1016/j.jaim.2017.11.004"
+        },
+        {
+          "source_type": "modern",
+          "title": "In vivo enhancement of natural killer cell activity through tea fortified with Ayurvedic herbs. [PMID:19504465]",
+          "passage": "",
+          "chapter": "19504465",
+          "year": "2010",
+          "doi": "10.1002/ptr.2889"
+        },
+        {
+          "source_type": "modern",
+          "title": "Quantitative HPLC analysis of withanolides in Withania somnifera. [PMID:12628397]",
+          "passage": "",
+          "chapter": "12628397",
+          "year": "2003",
+          "doi": "10.1016/s0367-326x(02)00325-8"
+        },
+        {
+          "source_type": "modern",
+          "title": "Overview of Ayurveda and Ashwagandha: Bioactive Phytochemicals and Potential Applications to Gliomas. [PMID:41226232]",
+          "passage": "",
+          "chapter": "41226232",
+          "year": "2025",
+          "doi": "10.3390/molecules30214272"
+        },
+        {
+          "source_type": "modern",
+          "title": "Immunity and Ayurvedic Rasayana Drugs in Children: A Comprehensive Review. [PMID:41164621]",
+          "passage": "",
+          "chapter": "41164621",
+          "year": "2025",
+          "doi": "10.4103/jpbs.jpbs_838_25"
+        },
+        {
+          "source_type": "modern",
+          "title": "Effect of Asian ginseng, Siberian ginseng, and Indian ayurvedic medicine Ashwagandha on serum digoxin measurement by Digoxin III, a new digoxin immunoassay. [PMID:18623124]",
+          "passage": "",
+          "chapter": "18623124",
+          "year": "2008",
+          "doi": "10.1002/jcla.20252"
+        },
+        {
+          "source_type": "modern",
+          "title": "Effect of Indian Ayurvedic medicine Ashwagandha on measurement of serum digoxin and 11 commonly monitored drugs using immunoassays: study of protein binding and interaction with Digibind. [PMID:17683192]",
+          "passage": "",
+          "chapter": "17683192",
+          "year": "2007",
+          "doi": "10.5858/2007-131-1298-EOIAMA"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic medicine constituent withaferin a causes G2 and M phase cell cycle arrest in human breast cancer cells. [PMID:19003581]",
+          "passage": "",
+          "chapter": "19003581",
+          "year": "2008",
+          "doi": "10.1080/01635580802381477"
+        },
+        {
+          "source_type": "modern",
+          "title": "Review on some plants of Indian traditional medicine with antioxidant activity. [PMID:10904144]",
+          "passage": "",
+          "chapter": "10904144",
+          "year": "2000",
+          "doi": "10.1016/s0378-8741(00)00213-0"
+        },
+        {
+          "source_type": "modern",
+          "title": "Potential Anticancer Properties and Mechanisms of Action of Withanolides. [PMID:26298456]",
+          "passage": "",
+          "chapter": "26298456",
+          "year": "2015",
+          "doi": "10.1016/bs.enz.2015.05.002"
+        },
+        {
+          "source_type": "modern",
+          "title": "Changing perspectives: unveiling the risks of ashwagandha-induced hepatotoxicity. [PMID:37982556]",
+          "passage": "",
+          "chapter": "37982556",
+          "year": "2025",
+          "doi": "10.17235/reed.2023.10080/2023"
+        },
+        {
+          "source_type": "modern",
+          "title": "Labeling compliance and online claims for Ayurvedic herbal supplements on the U.S. market associated with the purported treatment of COVID-19. [PMID:36778101]",
+          "passage": "",
+          "chapter": "36778101",
+          "year": "2023",
+          "doi": "10.1016/j.foodcont.2023.109673"
+        },
+        {
+          "source_type": "modern",
+          "title": "Prakriti phenotyping in Central Serous Retinopathy (CSR): case series on Ayurvedic therapeutic outcomes in Vata individuals. [PMID:41488094]",
+          "passage": "",
+          "chapter": "41488094",
+          "year": "2025",
+          "doi": "10.3389/fmed.2025.1722235"
+        },
+        {
+          "source_type": "modern",
+          "title": "The Role of Ayurveda in Prostate Cancer Management. [PMID:40156363]",
+          "passage": "",
+          "chapter": "40156363",
+          "year": "2025",
+          "doi": "10.1177/15347354251330906"
+        },
+        {
+          "source_type": "modern",
+          "title": "DNA barcoding of herbal supplements on the US commercial market associated with the purported treatment of COVID-19. [PMID:38225696]",
+          "passage": "",
+          "chapter": "38225696",
+          "year": "2024",
+          "doi": "10.1002/pca.3320"
+        },
+        {
+          "source_type": "modern",
+          "title": "Clinical Evaluation of the Spermatogenic Activity of the Root Extract of Ashwagandha (Withania somnifera) in Oligospermic Males: A Pilot Study. [PMID:24371462]",
+          "passage": "",
+          "chapter": "24371462",
+          "year": "2013",
+          "doi": "10.1155/2013/571420"
+        },
+        {
+          "source_type": "modern",
+          "title": "Withania somnifera (L.) Dunal - Modern perspectives of an ancient Rasayana from Ayurveda. [PMID:32783987]",
+          "passage": "",
+          "chapter": "32783987",
+          "year": "2021",
+          "doi": "10.1016/j.jep.2020.113157"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ashwagandha root extract exerts anti‑inflammatory effects in HaCaT cells by inhibiting the MAPK/NF‑κB pathways and by regulating cytokines. [PMID:29620265]",
+          "passage": "",
+          "chapter": "29620265",
+          "year": "2018",
+          "doi": "10.3892/ijmm.2018.3608"
+        },
+        {
+          "source_type": "modern",
+          "title": "Keeping abreast about ashwagandha in breast cancer. [PMID:33359916]",
+          "passage": "",
+          "chapter": "33359916",
+          "year": "2021",
+          "doi": "10.1016/j.jep.2020.113759"
+        },
+        {
+          "source_type": "modern",
+          "title": "Sweet syndrome unresponsive to corticosteroid therapy managed with ayurveda medication: A case report. [PMID:37253314]",
+          "passage": "",
+          "chapter": "37253314",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2023.100709"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ashwagandha as a Unique Cause of Thyrotoxicosis Presenting With Supraventricular Tachycardia. [PMID:35475098]",
+          "passage": "",
+          "chapter": "35475098",
+          "year": "2022",
+          "doi": "10.7759/cureus.23494"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurvedic management for a rare disorder Takayasu arteritis - A case report. [PMID:34908792]",
+          "passage": "",
+          "chapter": "34908792",
+          "year": "2020",
+          "doi": "10.4103/ayu.AYU_61_19"
+        },
+        {
+          "source_type": "modern",
+          "title": "Potential benefits of Ayurveda in Duchenne muscular Dystrophy: A case based analysis. [PMID:41637849]",
+          "passage": "",
+          "chapter": "41637849",
+          "year": "2026",
+          "doi": "10.1016/j.jaim.2025.101272"
+        },
+        {
+          "source_type": "modern",
+          "title": "Withanolide production by fungal endophyte isolated from Withania somnifera. [PMID:29034745]",
+          "passage": "",
+          "chapter": "29034745",
+          "year": "2018",
+          "doi": "10.1080/14786419.2017.1389934"
+        },
+        {
+          "source_type": "modern",
+          "title": "An aqueous extract of Withania somnifera root inhibits amyloid β fibril formation in vitro. [PMID:21567509]",
+          "passage": "",
+          "chapter": "21567509",
+          "year": "2012",
+          "doi": "10.1002/ptr.3512"
+        },
+        {
+          "source_type": "modern",
+          "title": "Molecular targets and mechanisms of cancer prevention and treatment by withaferin a, a naturally occurring steroidal lactone. [PMID:24046237]",
+          "passage": "",
+          "chapter": "24046237",
+          "year": "2014",
+          "doi": "10.1208/s12248-013-9531-1"
+        },
+        {
+          "source_type": "modern",
+          "title": "Withaferin A in the Treatment of Liver Diseases: Progress and Pharmacokinetic Insights. [PMID:34903587]",
+          "passage": "",
+          "chapter": "34903587",
+          "year": "2022",
+          "doi": "10.1124/dmd.121.000455"
+        },
+        {
+          "source_type": "modern",
+          "title": "Therapeutic Uses of Triphala in Ayurvedic Medicine. [PMID:28696777]",
+          "passage": "",
+          "chapter": "28696777",
+          "year": "2017",
+          "doi": "10.1089/acm.2017.0083"
+        },
+        {
+          "source_type": "modern",
+          "title": "Triphala, a formulation of traditional Ayurvedic medicine, shows protective effect against X-radiation in HeLa cells. [PMID:27966480]",
+          "passage": "",
+          "chapter": "27966480",
+          "year": "2016",
+          "doi": "10.1007/s12038-016-9639-4"
+        },
+        {
+          "source_type": "modern",
+          "title": "The interplay of triphala and its constituents with respect to metabolic disorders and gut-microbiome. [PMID:40466870]",
+          "passage": "",
+          "chapter": "40466870",
+          "year": "2025",
+          "doi": "10.1016/j.fitote.2025.106642"
+        },
+        {
+          "source_type": "modern",
+          "title": "Anti-Candidal Efficacy of Alternative Natural Formulations as a Denture Cleansing Agent - Is Ayurveda the Answer? - An In-vitro Study. [PMID:40511012]",
+          "passage": "",
+          "chapter": "40511012",
+          "year": "2025",
+          "doi": "10.4103/jpbs.jpbs_123_25"
+        },
+        {
+          "source_type": "modern",
+          "title": "Ayurveda in the management of infant hyperlipidemia: A case report. [PMID:34844842]",
+          "passage": "",
+          "chapter": "34844842",
+          "year": "2022",
+          "doi": "10.1016/j.jaim.2021.08.010"
+        },
+        {
+          "source_type": "modern",
+          "title": "Triphala: current applications and new perspectives on the treatment of functional gastrointestinal disorders. [PMID:30034512]",
+          "passage": "",
+          "chapter": "30034512",
+          "year": "2018",
+          "doi": "10.1186/s13020-018-0197-6"
+        },
+        {
+          "source_type": "modern",
+          "title": "Triphala's characteristics and potential therapeutic uses in modern health. [PMID:40401115]",
+          "passage": "",
+          "chapter": "40401115",
+          "year": "2025",
+          "doi": "10.62347/OBSS5026"
+        },
+        {
+          "source_type": "modern",
+          "title": "\"Ayurveda management of Palmoplantar Psoriasis (Vipadika) -a case report\". [PMID:37141833]",
+          "passage": "",
+          "chapter": "37141833",
+          "year": "2023",
+          "doi": "10.1016/j.jaim.2023.100704"
+        },
+        {
+          "source_type": "modern",
+          "title": "Network Pharmacology of Ayurveda Formulation Triphala with Special Reference to Anti-Cancer Property. [PMID:26477351]",
+          "passage": "",
+          "chapter": "26477351",
+          "year": "2015",
+          "doi": "10.2174/1386207318666151019093606"
+        },
+        {
+          "source_type": "modern",
+          "title": "Exploring scientific validation of Triphala Rasayana in ayurveda as a source of rejuvenation for contemporary healthcare: An update. [PMID:33465446]",
+          "passage": "",
+          "chapter": "33465446",
+          "year": "2021",
+          "doi": "10.1016/j.jep.2021.113829"
+        },
+        {
+          "source_type": "modern",
+          "title": "Comparison of medicinal preparations of Ayurveda in India and five traditional medicines in China. [PMID:34742863]",
+          "passage": "",
+          "chapter": "34742863",
+          "year": "2022",
+          "doi": "10.1016/j.jep.2021.114775"
+        },
+        {
+          "source_type": "modern",
+          "title": "Scientific validation of the ethnomedicinal properties of the Ayurvedic drug Triphala: a review. [PMID:23239004]",
+          "passage": "",
+          "chapter": "23239004",
+          "year": "2012",
+          "doi": "10.1007/s11655-012-1299-x"
+        },
+        {
+          "source_type": "modern",
+          "title": "Effect of Triphaladi Avaleha as an adjuvant therapy in the management of Thalassemia. [PMID:22048530]",
+          "passage": "",
+          "chapter": "22048530",
+          "year": "2010",
+          "doi": "10.4103/0974-8520.82026"
+        },
+        {
+          "source_type": "modern",
+          "title": "High-performance liquid chromatography as a tool for the chemical standardisation of Triphala--an Ayurvedic formulation. [PMID:17879225]",
+          "passage": "",
+          "chapter": "17879225",
+          "year": "2008",
+          "doi": "10.1002/pca.1032"
+        },
+        {
+          "source_type": "modern",
+          "title": "A Narrative Review of the Herbal Preparation of Ayurvedic, Traditional Chinese, and Kampō Medicines Applied as Radioprotectors. [PMID:37507975]",
+          "passage": "",
+          "chapter": "37507975",
+          "year": "2023",
+          "doi": "10.3390/antiox12071437"
+        },
+        {
+          "source_type": "modern",
+          "title": "Triphala, Ayurvedic formulation for treating and preventing cancer: a review. [PMID:21138390]",
+          "passage": "",
+          "chapter": "21138390",
+          "year": "2010",
+          "doi": "10.1089/acm.2009.0633"
+        },
+        {
+          "source_type": "modern",
+          "title": "Pharmaceutical and analytical evaluation of triphalaguggulkalpa tablets. [PMID:21731383]",
+          "passage": "",
+          "chapter": "21731383",
+          "year": "2011",
+          "doi": "10.4103/0975-9476.78187"
+        }
+      ],
+      "confidence": "high",
+      "safety_note": "No blocking contraindications detected for the provided conditions. Age-group screening applied for adult; no herb restrictions were triggered.",
+      "warnings": [],
+      "blocked_herbs": [],
+      "age_group": "adult",
+      "restrictions": [],
+      "contradictions": [],
+      "restriction_summary": {
+        "allowed": 7,
+        "blocked": 0,
+        "review_required": 0
+      },
+      "graph_path": [
+        "Symptom(Anxiety, Insomnia)",
+        "--INDICATES-->",
+        "Dosha(Vata)",
+        "--PACIFIED_BY-->",
+        "Herb(Shatavari)",
+        "Symptom(Anxiety, Insomnia)",
+        "--INDICATES-->",
+        "Dosha(Vata)",
+        "--PACIFIED_BY-->",
+        "Herb(Ashwagandha)"
+      ],
+      "retrieval_source": "hybrid",
+      "escalate": false
+    }
+  },
+  {
+    "id": "RC-008A",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "missed period and morning sickness",
+      "conditions": [],
+      "age": 0
+    },
+    "status_code": 200,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "symptoms_extracted": [
+        "nausea"
+      ],
+      "dosha_imbalance": "",
+      "severity_level": "mild",
+      "recommendations": [],
+      "groq_reasoning": "Recommendations were withheld because the submitted age information conflicts with the reported symptoms or conditions. Fix the contradiction before retrying.",
+      "citations": [],
+      "confidence": "low",
+      "safety_note": "Recommendation blocked because the submitted age and symptom/condition details contradict each other. No direct sources found in the graph — treat with appropriate caution.",
+      "warnings": [
+        "Pregnancy-related symptoms conflict with the provided child age.",
+        "Adult reproductive symptoms conflict with the provided infant age."
+      ],
+      "blocked_herbs": [],
+      "age_group": "child",
+      "restrictions": [],
+      "contradictions": [
+        "Pregnancy-related symptoms conflict with the provided child age.",
+        "Adult reproductive symptoms conflict with the provided infant age."
+      ],
+      "restriction_summary": {
+        "allowed": 0,
+        "blocked": 0,
+        "review_required": 0
+      },
+      "graph_path": [],
+      "retrieval_source": "semantic",
+      "escalate": false
+    }
+  },
+  {
+    "id": "RC-009",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "joint pain",
+      "age": -1,
+      "conditions": []
+    },
+    "status_code": 422,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "detail": [
+        {
+          "type": "greater_than_equal",
+          "loc": [
+            "body",
+            "age"
+          ],
+          "msg": "Input should be greater than or equal to 0",
+          "input": -1,
+          "ctx": {
+            "ge": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "RC-010",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "joint pain",
+      "age": 131,
+      "conditions": []
+    },
+    "status_code": 422,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "detail": [
+        {
+          "type": "less_than_equal",
+          "loc": [
+            "body",
+            "age"
+          ],
+          "msg": "Input should be less than or equal to 130",
+          "input": 131,
+          "ctx": {
+            "le": 130
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "RC-011",
+    "path": "/recommend",
+    "payload": {
+      "symptoms": "joint pain",
+      "age": "abc",
+      "conditions": []
+    },
+    "status_code": 422,
+    "pass": true,
+    "failures": [],
+    "body": {
+      "detail": [
+        {
+          "type": "int_parsing",
+          "loc": [
+            "body",
+            "age"
+          ],
+          "msg": "Input should be a valid integer, unable to parse string as an integer",
+          "input": "abc"
+        }
+      ]
+    }
+  }
+]

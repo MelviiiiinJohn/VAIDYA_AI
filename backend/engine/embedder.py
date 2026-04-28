@@ -34,7 +34,15 @@ def get_model() -> SentenceTransformer:
     global _model
     if _model is None:
         logger.info("Loading embedding model: %s", settings.embedding_model_name)
-        _model = SentenceTransformer(settings.embedding_model_name)
+        try:
+            _model = SentenceTransformer(
+                settings.embedding_model_name,
+                local_files_only=True,
+            )
+            logger.info("Loaded embedding model from local cache.")
+        except Exception as local_exc:
+            logger.warning("Local embedding cache unavailable: %s", local_exc)
+            _model = SentenceTransformer(settings.embedding_model_name)
         logger.info(
             "Model loaded — dimension=%d, max_seq_length=%d",
             _model.get_sentence_embedding_dimension(),

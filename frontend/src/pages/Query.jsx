@@ -195,7 +195,7 @@ export default function Query() {
               max="130"
               value={age}
               onChange={(e) => setAge(e.target.value)}
-              placeholder="Enter your age for age-based herb safety filtering"
+              placeholder="Enter your age so restricted herbs can be blocked correctly"
               style={{
                 width: '100%',
                 borderRadius: '1.25rem',
@@ -221,7 +221,7 @@ export default function Query() {
               }}
             />
             <div style={{ fontSize: '0.85rem', color: '#6B705C' }}>
-              Optional, but recommended so we can apply age-based safety screening.
+              Optional, but recommended because age can now block herbs that are not allowed for your age group.
             </div>
           </div>
 

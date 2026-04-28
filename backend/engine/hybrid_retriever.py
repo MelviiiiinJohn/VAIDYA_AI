@@ -43,14 +43,61 @@ from typing import Any
 
 from engine.graph_store import (
     get_graph,
+    get_all_symptoms,
     query_dosha_from_symptoms,
     query_herbs_for_dosha,
     query_contraindications,
     query_herb_sources,
 )
+from engine.paper_repository import load_taxonomy
+from engine.symptom_normalizer import augment_query_with_symptoms
 from engine.vector_store import get_vector_store, SearchResult
 
 logger = logging.getLogger(__name__)
+
+
+def _normalise_lookup_text(text: str) -> str:
+    cleaned = re.sub(r"[^a-z0-9\s]", " ", str(text or "").lower())
+    cleaned = re.sub(r"\s+", " ", cleaned).strip()
+    return f" {cleaned} " if cleaned else " "
+
+
+def _build_herb_alias_map() -> dict[str, str]:
+    alias_map: dict[str, str] = {}
+    taxonomy = load_taxonomy()
+    for herb in taxonomy.get("herbs", []):
+        canonical = str(herb.get("name", "")).strip()
+        if not canonical:
+            continue
+        raw_aliases = {
+            canonical,
+            str(herb.get("common_name", "")).strip(),
+            str(herb.get("hindi_name", "")).strip(),
+            *(str(alias).strip() for alias in (herb.get("aliases", []) or [])),
+        }
+        for alias in raw_aliases:
+            if not alias:
+                continue
+            alias_key = _normalise_lookup_text(alias).strip()
+            if alias_key:
+                alias_map[alias_key] = canonical
+    return alias_map
+
+
+HERB_ALIAS_MAP = _build_herb_alias_map()
+
+
+def _aggregate_semantic_score(scores: list[float]) -> float:
+    if not scores:
+        return 0.0
+
+    ranked_scores = sorted(
+        (max(0.0, min(1.0, score)) for score in scores),
+        reverse=True,
+    )
+    base_score = ranked_scores[0]
+    support_bonus = min(0.18, 0.06 * max(len(ranked_scores) - 1, 0))
+    return round(min(1.0, base_score + support_bonus), 4)
 
 
 # ╔══════════════════════════════════════════════════════════════════╗
@@ -214,8 +261,15 @@ class HybridRetriever:
                 matched_doshas=[], recommended_herbs=[], total_paths=0
             )
 
-        # Capitalise symptoms to match graph node names
-        normalised = [s.strip().title() for s in query_symptoms]
+        symptom_lookup = {
+            symptom_name.strip().lower(): symptom_name
+            for symptom_name in get_all_symptoms()
+        }
+        normalised = [
+            symptom_lookup.get(s.strip().lower(), s.strip())
+            for s in query_symptoms
+            if str(s).strip()
+        ]
 
         # ── Step 1: Symptoms → Doshas ──
         dosha_results = query_dosha_from_symptoms(normalised)
@@ -286,7 +340,7 @@ class HybridRetriever:
                     herb_map[herb_name].relationship_path.extend(path)
 
         # ── Compute graph scores ──
-        # Score = (number of doshas that recommend this herb) / (total doshas matched)
+        # Score = dosha support plus direct herb↔symptom mentions when available.
         max_doshas = max(len(matched_doshas), 1)
         for herb_name, rec in herb_map.items():
             dosha_count = 0
@@ -294,7 +348,17 @@ class HybridRetriever:
                 herbs_for_d = query_herbs_for_dosha(md.dosha)
                 if any(h["herb"] == herb_name for h in herbs_for_d):
                     dosha_count += 1
-            rec.score = round(dosha_count / max_doshas, 4)
+            mention_count = 0
+            herb_node = f"Herb:{herb_name}"
+            for symptom_name in normalised:
+                symptom_node = f"Symptom:{symptom_name}"
+                edge_data = g.get_edge_data(herb_node, symptom_node, default={})
+                if edge_data and edge_data.get("relationship") == "MENTIONS":
+                    mention_count += 1
+            dosha_support = dosha_count / max_doshas
+            mention_support = mention_count / max(len(normalised), 1)
+            rec.properties["graph_direct_mentions"] = mention_count
+            rec.score = round((0.30 * dosha_support) + (0.40 * mention_support), 4)
 
         ranked_herbs = sorted(
             herb_map.values(), key=lambda r: r.score, reverse=True
@@ -362,9 +426,12 @@ class HybridRetriever:
         else:
             graph_weight, semantic_weight = 0.3, 0.7
 
+        semantic_query = augment_query_with_symptoms(query, symptoms)
+        semantic_pool_k = max(top_k * 4, 16)
+
         # ── Run both searches ──
         graph_res = self.graph_search(symptoms)
-        semantic_res = self.semantic_search(query, top_k=top_k)
+        semantic_res = self.semantic_search(semantic_query, top_k=semantic_pool_k)
 
         has_graph = bool(graph_res.recommended_herbs)
         has_semantic = bool(semantic_res.supporting_chunks)
@@ -382,47 +449,38 @@ class HybridRetriever:
         # ─────────────────────────────────────────────
         # ✅ NEW: Extract semantic herbs WITH SCORES
         # ─────────────────────────────────────────────
-        semantic_herb_names: set[str] = set()
-        semantic_herb_scores: dict[str, float] = {}
-
-        known_herbs = {
-            "ashwagandha", "brahmi", "triphala", "turmeric", "neem",
-            "tulsi", "shatavari", "guduchi", "amalaki", "ginger",
-            "haldi", "giloy", "amla", "adrak",
-        }
-
-        # ✅ Proper normalization
-        max_chunk_score = max(
-            (c.score for c in semantic_res.supporting_chunks),
-            default=1.0
-        )
+        semantic_herb_matches: dict[str, list[float]] = {}
 
         for chunk in semantic_res.supporting_chunks:
-            lower_text = chunk.text.lower()
+            searchable_text = _normalise_lookup_text(
+                f"{chunk.text} {chunk.source_title} {chunk.source_type} {chunk.category}"
+            )
+            chunk_score = max(0.0, min(1.0, chunk.score))
 
-            chunk_score = (chunk.score / max_chunk_score) if max_chunk_score > 0 else 0.0
-            chunk_score = max(0.0, min(1.0, chunk_score))
+            for herb_alias, canonical_name in HERB_ALIAS_MAP.items():
+                if f" {herb_alias} " not in searchable_text:
+                    continue
+                semantic_herb_matches.setdefault(canonical_name, []).append(chunk_score)
 
-            for herb in known_herbs:
-                if herb in lower_text:
-                    h_name = herb.title()
-                    semantic_herb_names.add(h_name)
-
-                    semantic_herb_scores[h_name] = max(
-                        semantic_herb_scores.get(h_name, 0.0),
-                        chunk_score
-                    )
+        semantic_herb_scores = {
+            herb_name: _aggregate_semantic_score(scores)
+            for herb_name, scores in semantic_herb_matches.items()
+        }
 
         # ─────────────────────────────────────────────
         # ✅ NEW: Merge + unified scoring
         # ─────────────────────────────────────────────
         herb_scores: dict[str, HerbRecommendation] = {}
         raw_graph_scores: dict[str, float] = {}
+        raw_graph_direct_mentions: dict[str, bool] = {}
 
         # Graph herbs
         for rec in graph_res.recommended_herbs:
             g_score = max(0.0, min(1.0, rec.score))
             raw_graph_scores[rec.herb_name] = g_score
+            raw_graph_direct_mentions[rec.herb_name] = bool(
+                (rec.properties or {}).get("graph_direct_mentions", 0)
+            )
 
             herb_scores[rec.herb_name] = HerbRecommendation(
                 herb_name=rec.herb_name,
@@ -436,7 +494,7 @@ class HybridRetriever:
             )
 
         # Add semantic-only herbs
-        for herb_name in semantic_herb_names:
+        for herb_name in semantic_herb_scores:
             if herb_name not in herb_scores:
                 herb_scores[herb_name] = HerbRecommendation(
                     herb_name=herb_name,
@@ -450,13 +508,24 @@ class HybridRetriever:
         for herb_name, rec in herb_scores.items():
             g_score = raw_graph_scores.get(herb_name, 0.0)
             f_score = semantic_herb_scores.get(herb_name, 0.0)
+            has_graph_score = herb_name in raw_graph_scores
+            has_semantic_score = herb_name in semantic_herb_scores
 
-            # Weighted fusion
-            base_score = 0.3 * g_score + 0.7 * f_score
+            if has_graph_score and has_semantic_score:
+                if raw_graph_direct_mentions.get(herb_name, False):
+                    local_graph_weight, local_semantic_weight = graph_weight, semantic_weight
+                else:
+                    local_graph_weight, local_semantic_weight = 0.3, 0.7
+                base_score = (local_graph_weight * g_score) + (local_semantic_weight * f_score)
+            elif has_graph_score:
+                base_score = g_score
+            elif has_semantic_score:
+                base_score = f_score
+            else:
+                base_score = 0.0
 
-            # Hybrid boost
             boost = 0.0
-            if herb_name in raw_graph_scores and herb_name in semantic_herb_names:
+            if has_graph_score and has_semantic_score:
                 boost = 0.1 * min(g_score, f_score)
                 rec.source = "both"
 
@@ -479,7 +548,15 @@ class HybridRetriever:
         )[:top_k]
 
         # ── Graph confidence ──
-        normalised_symptoms = [s.strip().title() for s in symptoms]
+        graph_symptom_lookup = {
+            symptom_name.strip().lower(): symptom_name
+            for symptom_name in get_all_symptoms()
+        }
+        normalised_symptoms = [
+            graph_symptom_lookup.get(s.strip().lower(), s.strip())
+            for s in symptoms
+            if str(s).strip()
+        ]
         matched_count = sum(
             1 for md in graph_res.matched_doshas
             for s in md.matched_symptoms
@@ -492,7 +569,7 @@ class HybridRetriever:
         return HybridResults(
             recommended_herbs=ranked_herbs,
             matched_doshas=graph_res.matched_doshas,
-            supporting_chunks=semantic_res.supporting_chunks,
+            supporting_chunks=semantic_res.supporting_chunks[:top_k],
             graph_confidence=graph_confidence,
             semantic_confidence=semantic_res.average_score,
             retrieval_source=retrieval_source,

@@ -22,6 +22,7 @@ from typing import Any
 from groq import Groq
 
 from config import settings
+from engine.symptom_normalizer import canonicalise_symptom_list, extract_canonical_symptoms
 
 logger = logging.getLogger(__name__)
 
@@ -95,46 +96,22 @@ _MEDICAL_KEYWORDS = {
     "symptom", "condition", "disease", "illness", "disorder", "constipat",
     "weight", "stress", "weak", "weakness", "numb", "skin", "hair", "eye",
     "ear", "throat", "sore", "sneez", "cold", "flu", "period", "menstrual",
+    "knee", "knees", "elbow", "ankle", "wrist", "shoulder", "stiffness",
+    "arthritis", "memory", "focus", "brain", "fog",
 }
-
-_SYMPTOM_MAP = {
-    "tired": "fatigue", "tierd": "fatigue", "tiredness": "fatigue",
-    "exhausted": "fatigue", "sluggish": "fatigue", "weak": "weakness",
-    "sleepless": "insomnia", "kleepless": "insomnia", "sleeplessness": "insomnia",
-    "cant sleep": "insomnia", "can't sleep": "insomnia", "no sleep": "insomnia",
-    "headache": "headache", "hedache": "headache", "hed ache": "headache",
-    "head ache": "headache", "migraine": "headache",
-    "stomach": "abdominal pain", "tummy": "abdominal pain",
-    "anxious": "anxiety", "anxiety": "anxiety", "stress": "anxiety",
-    "fever": "fever", "temperature": "fever",
-    "cough": "cough", "coughing": "cough",
-    "dizzy": "dizziness", "dizziness": "dizziness",
-    "rash": "skin rash", "itch": "pruritus",
-    "nausea": "nausea", "vomit": "nausea", "vomiting": "nausea",
-    "depressed": "depression", "sad": "depression",
-    "bloat": "bloating", "gas": "bloating",
-    "joint pain": "joint pain", "joints": "joint pain",
-    "hair loss": "hair loss", "hairfall": "hair loss",
-    "memory": "poor memory", "brain fog": "brain fog",
-    "urinary": "urinary issues", "urine": "urinary issues",
-    "kidney": "kidney issues",
-    "constipat": "constipation", "acne": "acne", "pimple": "acne",
-}
-
 
 def _heuristic_fallback(text: str) -> dict[str, Any]:
     """Deterministic fallback when Groq unavailable."""
     text_lower = text.lower()
     is_safe = not any(re.search(p, text_lower) for p in _HARM_PATTERNS)
 
+    extracted_symptoms = extract_canonical_symptoms(text)
     words = set(re.findall(r"\b\w+\b", text_lower))
-    intent = "medical" if (words & _MEDICAL_KEYWORDS) else "non_medical"
+    intent = "medical" if (extracted_symptoms or (words & _MEDICAL_KEYWORDS)) else "non_medical"
 
     symptoms: list[str] = []
     if intent == "medical":
-        for kw, norm in _SYMPTOM_MAP.items():
-            if kw in text_lower and norm not in symptoms:
-                symptoms.append(norm)
+        symptoms = extracted_symptoms
 
     return {
         "corrected_text": text,
@@ -156,7 +133,7 @@ def _sanitise(raw: dict[str, Any], original: str) -> dict[str, Any]:
         symptoms = []
     if intent == "non_medical":
         symptoms = []                               # hard enforce
-    symptoms = [str(s).strip() for s in symptoms if str(s).strip()]
+    symptoms = canonicalise_symptom_list([str(s).strip() for s in symptoms if str(s).strip()])
 
     is_safe = raw.get("is_safe", True)
     if not isinstance(is_safe, bool):

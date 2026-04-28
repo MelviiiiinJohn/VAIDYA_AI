@@ -1,7 +1,7 @@
 """
 Vaidya-AI - Preprocessing Validation Suite
 ===========================================
-Tests POST /preprocess-query against the live backend on port 8002.
+Tests POST /preprocess-query against the live backend on port 8001.
 5 test cases: severe typos, broken grammar, non-medical, safety-critical, mixed language.
 """
 import sys, io
@@ -11,7 +11,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="repla
 import json
 import requests
 
-BASE_URL = "http://localhost:8002"
+BASE_URL = "http://localhost:8001"
 ENDPOINT = f"{BASE_URL}/preprocess-query"
 
 SEP  = "=" * 60

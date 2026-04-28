@@ -31,7 +31,7 @@ import requests
 # Force UTF-8 output on Windows
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
-BASE_URL = "http://localhost:8002"
+BASE_URL = "http://localhost:8001"
 PREPROCESS = f"{BASE_URL}/preprocess-query"
 RECOMMEND   = f"{BASE_URL}/recommend"
 

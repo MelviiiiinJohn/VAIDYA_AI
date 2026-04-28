@@ -125,7 +125,7 @@ class Recommender:
         extraction = extractor.extract_symptoms(symptom_text, language=language)
 
         severity_level = extraction.get("severity_level", "mild")
-        matched_symptoms = extraction.get("matched_symptoms", [])
+        matched_symptoms = extraction.get("matched_symptoms") or extraction.get("raw_symptoms", [])
 
         # Immediate escalation
         if severity_level == "severe":
@@ -138,6 +138,12 @@ class Recommender:
                 "citations": [],
                 "confidence": "low",
                 "safety_note": "Please consult a doctor immediately.",
+                "warnings": [],
+                "blocked_herbs": [],
+                "age_group": "",
+                "restrictions": [],
+                "contradictions": [],
+                "restriction_summary": {},
                 "graph_path": [],
                 "retrieval_source": "graph",
                 "escalate": True,
@@ -183,8 +189,14 @@ class Recommender:
             user_conditions=conditions,
             severity_level=severity_level,
             age=age,
+            symptom_text=symptom_text,
         )
         safe_herbs = safety.get("safe_herbs", [])
+        restrictions = safety.get("restrictions", [])
+        contradictions = safety.get("contradictions", [])
+        warnings = safety.get("warnings", [])
+        age_group = str(safety.get("age_group", "") or "")
+        restriction_summary = safety.get("summary", {}) or {}
 
         top_herbs = (safe_herbs or [])[:3]
         graph_paths: list[str] = []
@@ -199,14 +211,25 @@ class Recommender:
             dosha_imbalance = hybrid.matched_doshas[0].dosha
 
         # Groq final reasoning
-        groq_reasoning = self._groq_reason(
-            symptom_text=symptom_text,
-            extracted=extraction,
-            prakriti_type=prakriti_type,
-            top_herbs=top_herbs,
-            graph_paths=graph_paths,
-            supporting_chunks=chunks,
-        )
+        if contradictions:
+            groq_reasoning = (
+                "Recommendations were withheld because the submitted age information conflicts "
+                "with the reported symptoms or conditions. Fix the contradiction before retrying."
+            )
+        elif not top_herbs and restrictions:
+            groq_reasoning = (
+                "Automatic herbal recommendations were withheld because all candidate herbs were "
+                "blocked or require clinician review under the current age or condition restrictions."
+            )
+        else:
+            groq_reasoning = self._groq_reason(
+                symptom_text=symptom_text,
+                extracted=extraction,
+                prakriti_type=prakriti_type,
+                top_herbs=top_herbs,
+                graph_paths=graph_paths,
+                supporting_chunks=chunks,
+            )
 
         # Citations + confidence
         builder = get_builder()
@@ -240,6 +263,12 @@ class Recommender:
             "citations": citations,
             "confidence": confidence,
             "safety_note": safety_note,
+            "warnings": warnings,
+            "blocked_herbs": safety.get("flagged_herbs", []),
+            "age_group": age_group,
+            "restrictions": restrictions,
+            "contradictions": contradictions,
+            "restriction_summary": restriction_summary,
             "graph_path": graph_paths[:15],
             "retrieval_source": hybrid.retrieval_source,
             "escalate": bool(safety.get("escalate", False)),

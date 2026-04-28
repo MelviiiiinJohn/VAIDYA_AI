@@ -18,6 +18,7 @@ from groq import Groq
 
 from config import settings
 from engine.graph_store import get_all_symptoms
+from engine.symptom_normalizer import canonicalise_symptom_list, extract_canonical_symptoms
 
 logger = logging.getLogger(__name__)
 
@@ -27,6 +28,21 @@ def _normalise_symptom(s: str) -> str:
     s = re.sub(r"[^a-zA-Z0-9\s\-]", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
     return s
+
+
+def _find_graph_symptom(graph_symptoms: list[str], *candidates: str) -> str | None:
+    graph_lookup = {item.lower(): item for item in graph_symptoms}
+    for candidate in candidates:
+        found = graph_lookup.get(candidate.lower())
+        if found:
+            return found
+    return None
+
+
+def _add_if_present(graph_symptoms: list[str], matched: list[str], *candidates: str) -> None:
+    found = _find_graph_symptom(graph_symptoms, *candidates)
+    if found and found not in matched:
+        matched.append(found)
 
 
 def _fallback_extract(text: str, language: str) -> dict[str, Any]:
@@ -136,6 +152,11 @@ class SymptomExtractor:
             for s in raw_symptoms
             if str(s).strip()
         ]
+        raw_symptoms = canonicalise_symptom_list(raw_symptoms)
+        raw_symptoms = canonicalise_symptom_list([
+            *raw_symptoms,
+            *extract_canonical_symptoms(text),
+        ])
         severity_hints = [str(x).strip() for x in severity_hints if str(x).strip()]
 
         graph_symptoms = get_all_symptoms()
@@ -165,89 +186,8 @@ class SymptomExtractor:
         unmatched = sorted(set(unmatched))
 
         # ── Heuristic mappings for common anxiety / sleep phrases ──
-        symptom_text = text
-        text_lower = symptom_text.lower()
-        graph_set = set(get_all_symptoms())
-        if ("anxious" in text_lower or "anxiety" in text_lower):
-            if "Anxiety" in graph_set and "Anxiety" not in matched:
-                matched.append("Anxiety")
-        if ("cannot sleep" in text_lower or "insomnia" in text_lower
-                or "can't sleep" in text_lower or "sleep" in text_lower):
-            if "Insomnia" in graph_set and "Insomnia" not in matched:
-                matched.append("Insomnia")
-        if "kidney" in text_lower or "stone" in text_lower:
-            if "Kidney Stones" in graph_set and "Kidney Stones" not in matched:
-                matched.append("Kidney Stones")
-        if "urinary" in text_lower or "urine" in text_lower:
-            if "Urinary Issues" in graph_set and "Urinary Issues" not in matched:
-                matched.append("Urinary Issues")
-        if "urinary pain" in text_lower or "burning urin" in text_lower:
-            if "Urinary Pain" in graph_set and "Urinary Pain" not in matched:
-                matched.append("Urinary Pain")
-        if "acne" in text_lower or "skin rash" in text_lower or "pimple" in text_lower or "rash" in text_lower:
-            if "Acne" in graph_set and "Acne" not in matched:
-                matched.append("Acne")
-        if ("weight" in text_lower and "gain" in text_lower) or "obese" in text_lower:
-            if "Weight Gain" in graph_set and "Weight Gain" not in matched:
-                matched.append("Weight Gain")
-        if "digest" in text_lower or "bloat" in text_lower or "gas" in text_lower:
-            if "Bloating" in graph_set and "Bloating" not in matched:
-                matched.append("Bloating")
-        if "joint" in text_lower or "arthritis" in text_lower:
-            if "Joint Pain" in graph_set and "Joint Pain" not in matched:
-                matched.append("Joint Pain")
-        if "memory" in text_lower or "brain fog" in text_lower or "focus" in text_lower:
-            if "Poor Memory" in graph_set and "Poor Memory" not in matched:
-                matched.append("Poor Memory")
-        if "hair loss" in text_lower:
-            if "Hair Loss" in graph_set and "Hair Loss" not in matched:
-                matched.append("Hair Loss")
-        if "fever" in text_lower:
-            if "Fever" in graph_set and "Fever" not in matched:
-                matched.append("Fever")
-        if "cough" in text_lower or "cold" in text_lower or "congestion" in text_lower:
-            if "Cough" in graph_set and "Cough" not in matched:
-                matched.append("Cough")
-
-        if "stress" in text_lower or "stressed" in text_lower or "tension" in text_lower:
-            if "Anxiety" in graph_set and "Anxiety" not in matched:
-                matched.append("Anxiety")
-
-        if "tired" in text_lower or "fatigue" in text_lower or "exhausted" in text_lower or "sluggish" in text_lower or "weak" in text_lower:
-            if "Fatigue" in graph_set and "Fatigue" not in matched:
-                matched.append("Fatigue")
-
-        if "depress" in text_lower or "sad" in text_lower or "low mood" in text_lower:
-            if "Depression" in graph_set and "Depression" not in matched:
-                matched.append("Depression")
-
-        if "focus" in text_lower or "concentrate" in text_lower or "brain fog" in text_lower or "foggy" in text_lower:
-            if "Brain Fog" in graph_set and "Brain Fog" not in matched:
-                matched.append("Brain Fog")
-
-        if "stomach" in text_lower or "abdomen" in text_lower or "tummy" in text_lower:
-            if "Bloating" in graph_set and "Bloating" not in matched:
-                matched.append("Bloating")
-
-        if "headache" in text_lower or "migraine" in text_lower or "head pain" in text_lower:
-            if "Headache" in graph_set and "Headache" not in matched:
-                matched.append("Headache")
-
-        if "cold" in text_lower or "sneezing" in text_lower or "runny nose" in text_lower:
-            if "Cough" in graph_set and "Cough" not in matched:
-                matched.append("Cough")
-
-        if "rash" in text_lower or "itch" in text_lower or "skin" in text_lower:
-            if "Acne" in graph_set and "Acne" not in matched:
-                matched.append("Acne")
-
-        if "back pain" in text_lower or "backache" in text_lower:
-            if "Joint Pain" in graph_set and "Joint Pain" not in matched:
-                matched.append("Joint Pain")
-
-        if "period" in text_lower or "menstrual" in text_lower or "pcos" in text_lower:
-            if "PCOS" in graph_set and "PCOS" not in matched:
-                matched.append("PCOS")
+        for canonical in extract_canonical_symptoms(text):
+            _add_if_present(graph_symptoms, matched, canonical)
 
         matched = sorted(set(matched))
 

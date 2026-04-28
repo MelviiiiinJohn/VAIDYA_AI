@@ -522,6 +522,14 @@ class Citation(BaseModel):
     doi: str = ""
 
 
+class RestrictionItem(BaseModel):
+    herb: str = ""
+    status: str = Field(default="allowed", description="allowed | blocked | review_required")
+    scope: str = Field(default="age", description="age | condition")
+    reason: str = ""
+    age_group: str = ""
+
+
 class RecommendationResult(BaseModel):
     symptoms_extracted: list[str] = Field(default_factory=list)
     dosha_imbalance: str = ""
@@ -531,6 +539,12 @@ class RecommendationResult(BaseModel):
     citations: list[Citation] = Field(default_factory=list)
     confidence: str = Field(default="low", description="high | moderate | low")
     safety_note: str = ""
+    warnings: list[str] = Field(default_factory=list)
+    blocked_herbs: list[str] = Field(default_factory=list)
+    age_group: str = ""
+    restrictions: list[RestrictionItem] = Field(default_factory=list)
+    contradictions: list[str] = Field(default_factory=list)
+    restriction_summary: dict[str, int] = Field(default_factory=dict)
     graph_path: list[str] = Field(default_factory=list)
     retrieval_source: str = Field(default="hybrid", description="graph | semantic | hybrid")
     escalate: bool = False
@@ -550,6 +564,10 @@ class SafetyResult(BaseModel):
     flagged_herbs: list[str] = Field(default_factory=list)
     warnings: list[str] = Field(default_factory=list)
     safe_herbs: list[str] = Field(default_factory=list)
+    age_group: str = ""
+    restrictions: list[RestrictionItem] = Field(default_factory=list)
+    contradictions: list[str] = Field(default_factory=list)
+    summary: dict[str, int] = Field(default_factory=dict)
     message: str
 
 

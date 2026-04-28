@@ -27,6 +27,7 @@ logger = logging.getLogger(__name__)
 _graph: Optional[nx.DiGraph] = None
 _graph_path: Optional[Path] = None
 _autosave_enabled = True
+GRAPH_SCHEMA_VERSION = 2
 
 
 def _get_graph_path() -> Path:
@@ -71,6 +72,31 @@ def _save_graph(g: nx.DiGraph | None = None) -> None:
     data = nx.node_link_data(g)
     with path.open("w", encoding="utf-8") as handle:
         json.dump(data, handle, ensure_ascii=False, indent=2)
+
+
+def _graph_requires_rebuild(g: nx.DiGraph) -> tuple[bool, str]:
+    if g.number_of_nodes() == 0:
+        return True, "empty_graph"
+
+    schema_version = int(g.graph.get("schema_version", 0) or 0)
+    if schema_version < GRAPH_SCHEMA_VERSION:
+        return True, f"schema_version_{schema_version}"
+
+    has_source_nodes = any(
+        data.get("label") == "Source"
+        for _, data in g.nodes(data=True)
+    )
+    if not has_source_nodes:
+        return True, "missing_source_nodes"
+
+    has_mentions = any(
+        data.get("relationship") == "MENTIONS"
+        for _, _, data in g.edges(data=True)
+    )
+    if not has_mentions:
+        return True, "missing_mentions_edges"
+
+    return False, ""
 
 
 @contextmanager
@@ -593,6 +619,11 @@ def rebuild_graph_from_sources(
     with bulk_update(save_on_exit=persist):
         taxonomy_counts = _seed_taxonomy(taxonomy)
         pubmed_counts = _ingest_pubmed_records(records, taxonomy)
+        g = get_graph()
+        g.graph["schema_version"] = GRAPH_SCHEMA_VERSION
+        g.graph["graph_kind"] = "taxonomy_plus_pubmed"
+        g.graph["pubmed_record_count"] = len(records)
+        g.graph["taxonomy_symptom_count"] = len(taxonomy.get("symptoms", []))
 
     stats = get_graph_stats()
     stats.update(taxonomy_counts)
@@ -605,11 +636,20 @@ def rebuild_graph_from_sources(
 
 def seed_initial_data() -> dict[str, Any]:
     g = get_graph()
-    if g.number_of_nodes() > 0:
-        logger.info("Graph already has %d nodes — skipping seed.", g.number_of_nodes())
-        return {"status": "already_seeded", "nodes": g.number_of_nodes()}
+    requires_rebuild, reason = _graph_requires_rebuild(g)
+    if not requires_rebuild:
+        logger.info(
+            "Graph already seeded and current (%d nodes, schema=%s) — skipping rebuild.",
+            g.number_of_nodes(),
+            g.graph.get("schema_version"),
+        )
+        return {
+            "status": "already_seeded",
+            "nodes": g.number_of_nodes(),
+            "schema_version": g.graph.get("schema_version"),
+        }
 
-    logger.info("Building graph from taxonomy + scraped PubMed records …")
+    logger.info("Building graph from taxonomy + scraped PubMed records (reason=%s) …", reason)
     stats = rebuild_graph_from_sources(persist=True)
 
     logger.info(

@@ -98,6 +98,11 @@ async def lifespan(application: FastAPI):
     try:
         store = get_vector_store()
         logger.info("Vector store ready: %d vectors", store.size)
+        if store.size == 0:
+            logger.warning("Vector store is empty. Attempting automatic corpus ingestion.")
+            ingest_summary = ingest_corpus(reset_index=True)
+            logger.info("Automatic ingestion result: %s", ingest_summary)
+            logger.info("Vector store ready after ingestion: %d vectors", store.size)
     except Exception as exc:
         logger.warning("Could not init vector store: %s", exc)
 
@@ -330,6 +335,10 @@ async def safety_check(body: SafetyCheckRequest):
         flagged_herbs=res.get("flagged_herbs", []),
         warnings=res.get("warnings", []),
         safe_herbs=[h.get("herb_name", "") for h in res.get("safe_herbs", []) if h.get("herb_name")],
+        age_group=str(res.get("age_group", "") or ""),
+        restrictions=res.get("restrictions", []),
+        contradictions=res.get("contradictions", []),
+        summary=res.get("summary", {}),
         message=str(res.get("message", "")),
     )
 
