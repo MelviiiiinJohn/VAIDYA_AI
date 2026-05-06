@@ -1,0 +1,3072 @@
+{
+  "timestamp": "2026-05-06T17:50:23.349208+00:00",
+  "num_queries": 25,
+  "k_values": [
+    1,
+    3,
+    5,
+    8
+  ],
+  "mean_metrics": {
+    "precision_at_1": 0.72,
+    "recall_at_1": 0.2167,
+    "f1_at_1": 0.3307,
+    "ndcg_at_1": 0.72,
+    "hit_rate_at_1": 0.72,
+    "precision_at_3": 0.4667,
+    "recall_at_3": 0.4133,
+    "f1_at_3": 0.435,
+    "ndcg_at_3": 0.5229,
+    "hit_rate_at_3": 0.88,
+    "precision_at_5": 0.4,
+    "recall_at_5": 0.6067,
+    "f1_at_5": 0.4784,
+    "ndcg_at_5": 0.5925,
+    "hit_rate_at_5": 1.0,
+    "precision_at_8": 0.31,
+    "recall_at_8": 0.7367,
+    "f1_at_8": 0.4336,
+    "ndcg_at_8": 0.6603,
+    "hit_rate_at_8": 1.0,
+    "mrr": 0.808,
+    "average_precision": 0.524,
+    "total_latency_ms": 380.5511,
+    "faiss_latency_ms": 379.2126,
+    "graph_latency_ms": 0.9778
+  },
+  "per_query_results": [
+    {
+      "idx": 1,
+      "query": "What herbs help with anxiety and insomnia?",
+      "symptoms": [
+        "Anxiety",
+        "Insomnia"
+      ],
+      "relevant_herbs": [
+        "Ashwagandha",
+        "Brahmi",
+        "Shatavari"
+      ],
+      "retrieved_herbs": [
+        "Ashwagandha",
+        "Shatavari",
+        "Ginger",
+        "Guduchi",
+        "Brahmi",
+        "Gokshura"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Ashwagandha",
+          "source": "both",
+          "graph_score": 1.0,
+          "semantic_score": 0.8672,
+          "hybrid_boost": 0.0867,
+          "final_score": 0.9938
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.6415,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 8990.846,
+      "faiss_latency_ms": 8982.758,
+      "graph_latency_ms": 6.406,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.3333,
+        "f1_at_1": 0.5,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.6667,
+        "recall_at_3": 0.6667,
+        "f1_at_3": 0.6667,
+        "ndcg_at_3": 0.7654,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.6,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.75,
+        "ndcg_at_5": 0.9469,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.375,
+        "recall_at_8": 1.0,
+        "f1_at_8": 0.5455,
+        "ndcg_at_8": 0.9469,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.8667
+      }
+    },
+    {
+      "idx": 2,
+      "query": "I have dry skin and joint pain. Which Ayurvedic herbs should I use?",
+      "symptoms": [
+        "Dry skin",
+        "Joint pain"
+      ],
+      "relevant_herbs": [
+        "Ashwagandha",
+        "Shatavari",
+        "Guduchi"
+      ],
+      "retrieved_herbs": [
+        "Ashwagandha",
+        "Shatavari",
+        "Ginger",
+        "Guduchi",
+        "Brahmi",
+        "Gokshura"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Ashwagandha",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 0.5,
+      "semantic_confidence": 0.6496,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 22.826,
+      "faiss_latency_ms": 21.154,
+      "graph_latency_ms": 0.45,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.3333,
+        "f1_at_1": 0.5,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.6667,
+        "recall_at_3": 0.6667,
+        "f1_at_3": 0.6667,
+        "ndcg_at_3": 0.7654,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.6,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.75,
+        "ndcg_at_5": 0.9675,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.375,
+        "recall_at_8": 1.0,
+        "f1_at_8": 0.5455,
+        "ndcg_at_8": 0.9675,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.9167
+      }
+    },
+    {
+      "idx": 3,
+      "query": "Remedy for constipation and bloating in Vata dosha",
+      "symptoms": [
+        "Constipation",
+        "Bloating"
+      ],
+      "relevant_herbs": [
+        "Triphala",
+        "Haritaki",
+        "Ashwagandha"
+      ],
+      "retrieved_herbs": [
+        "Triphala",
+        "Ashwagandha",
+        "Shatavari",
+        "Ginger",
+        "Guduchi",
+        "Brahmi",
+        "Gokshura"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Triphala",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.8831,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6182
+        },
+        {
+          "herb_name": "Ashwagandha",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.5174,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 21.771,
+      "faiss_latency_ms": 21.13,
+      "graph_latency_ms": 0.419,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.3333,
+        "f1_at_1": 0.5,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.6667,
+        "recall_at_3": 0.6667,
+        "f1_at_3": 0.6667,
+        "ndcg_at_3": 0.7654,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.6667,
+        "f1_at_5": 0.5,
+        "ndcg_at_5": 0.7654,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.25,
+        "recall_at_8": 0.6667,
+        "f1_at_8": 0.3636,
+        "ndcg_at_8": 0.7654,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.6667
+      }
+    },
+    {
+      "idx": 4,
+      "query": "Which herbs calm the nervous system and relieve stress?",
+      "symptoms": [
+        "Anxiety",
+        "Joint pain"
+      ],
+      "relevant_herbs": [
+        "Ashwagandha",
+        "Brahmi",
+        "Shatavari"
+      ],
+      "retrieved_herbs": [
+        "Ashwagandha",
+        "Brahmi",
+        "Triphala",
+        "Shatavari",
+        "Ginger",
+        "Guduchi",
+        "Gokshura"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Ashwagandha",
+          "source": "both",
+          "graph_score": 1.0,
+          "semantic_score": 0.9739,
+          "hybrid_boost": 0.0974,
+          "final_score": 1.0
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "both",
+          "graph_score": 1.0,
+          "semantic_score": 0.9111,
+          "hybrid_boost": 0.0911,
+          "final_score": 1.0
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.9544,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6681
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.6463,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 20.319,
+      "faiss_latency_ms": 19.769,
+      "graph_latency_ms": 0.318,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.3333,
+        "f1_at_1": 0.5,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.6667,
+        "recall_at_3": 0.6667,
+        "f1_at_3": 0.6667,
+        "ndcg_at_3": 0.7654,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.6,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.75,
+        "ndcg_at_5": 0.9675,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.375,
+        "recall_at_8": 1.0,
+        "f1_at_8": 0.5455,
+        "ndcg_at_8": 0.9675,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.9167
+      }
+    },
+    {
+      "idx": 5,
+      "query": "Ayurvedic treatment for poor memory and brain fog",
+      "symptoms": [
+        "Poor Memory",
+        "Brain Fog"
+      ],
+      "relevant_herbs": [
+        "Brahmi",
+        "Ashwagandha",
+        "Guduchi"
+      ],
+      "retrieved_herbs": [
+        "Ginger",
+        "Gokshura",
+        "Ashwagandha",
+        "Shatavari",
+        "Guduchi",
+        "Brahmi",
+        "Triphala",
+        "Turmeric"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ashwagandha",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Turmeric",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.6227,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 17.507,
+      "faiss_latency_ms": 16.003,
+      "graph_latency_ms": 1.264,
+      "metrics": {
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "f1_at_1": 0.0,
+        "ndcg_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_3": 0.3333,
+        "recall_at_3": 0.3333,
+        "f1_at_3": 0.3333,
+        "ndcg_at_3": 0.2346,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.6667,
+        "f1_at_5": 0.5,
+        "ndcg_at_5": 0.4162,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.375,
+        "recall_at_8": 1.0,
+        "f1_at_8": 0.5455,
+        "ndcg_at_8": 0.5833,
+        "hit_rate_at_8": 1.0,
+        "mrr": 0.3333,
+        "average_precision": 0.4111
+      }
+    },
+    {
+      "idx": 6,
+      "query": "What herbs reduce acidity and heartburn?",
+      "symptoms": [
+        "Acidity",
+        "Heartburn"
+      ],
+      "relevant_herbs": [
+        "Guduchi",
+        "Brahmi",
+        "Shatavari",
+        "Neem"
+      ],
+      "retrieved_herbs": [
+        "Turmeric",
+        "Triphala",
+        "Guduchi",
+        "Brahmi",
+        "Amalaki",
+        "Neem",
+        "Shatavari",
+        "Manjistha"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Turmeric",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 1.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.7
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.9306,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6514
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.8589,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6012
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Amalaki",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Neem",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Manjistha",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.6137,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 18.342,
+      "faiss_latency_ms": 17.627,
+      "graph_latency_ms": 0.465,
+      "metrics": {
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "f1_at_1": 0.0,
+        "ndcg_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_3": 0.3333,
+        "recall_at_3": 0.25,
+        "f1_at_3": 0.2857,
+        "ndcg_at_3": 0.2346,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.5,
+        "f1_at_5": 0.4444,
+        "ndcg_at_5": 0.3633,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.5,
+        "recall_at_8": 1.0,
+        "f1_at_8": 0.6667,
+        "ndcg_at_8": 0.6325,
+        "hit_rate_at_8": 1.0,
+        "mrr": 0.3333,
+        "average_precision": 0.4762
+      }
+    },
+    {
+      "idx": 7,
+      "query": "I have skin rashes and inflammation. What Ayurvedic herbs can help?",
+      "symptoms": [
+        "Skin rashes",
+        "Inflammation"
+      ],
+      "relevant_herbs": [
+        "Neem",
+        "Guduchi",
+        "Brahmi",
+        "Tulsi"
+      ],
+      "retrieved_herbs": [
+        "Brahmi",
+        "Amalaki",
+        "Neem",
+        "Shatavari",
+        "Manjistha",
+        "Licorice",
+        "Amla"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Amalaki",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Neem",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Manjistha",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Licorice",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Amla",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 0.5,
+      "semantic_confidence": 0.6664,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 22.516,
+      "faiss_latency_ms": 21.882,
+      "graph_latency_ms": 0.428,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.25,
+        "f1_at_1": 0.4,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.6667,
+        "recall_at_3": 0.5,
+        "f1_at_3": 0.5714,
+        "ndcg_at_3": 0.7039,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.5,
+        "f1_at_5": 0.4444,
+        "ndcg_at_5": 0.5856,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.25,
+        "recall_at_8": 0.5,
+        "f1_at_8": 0.3333,
+        "ndcg_at_8": 0.5856,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.4167
+      }
+    },
+    {
+      "idx": 8,
+      "query": "Herbs for excessive body heat and mood swings",
+      "symptoms": [
+        "Excessive heat",
+        "Mood Swings"
+      ],
+      "relevant_herbs": [
+        "Brahmi",
+        "Neem",
+        "Shatavari",
+        "Guduchi"
+      ],
+      "retrieved_herbs": [
+        "Turmeric",
+        "Ashwagandha",
+        "Triphala",
+        "Brahmi",
+        "Amalaki",
+        "Neem",
+        "Shatavari",
+        "Manjistha"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Turmeric",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 1.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.7
+        },
+        {
+          "herb_name": "Ashwagandha",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.9605,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6723
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.867,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6069
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Amalaki",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Neem",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Manjistha",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 0.5,
+      "semantic_confidence": 0.5676,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 20.216,
+      "faiss_latency_ms": 19.511,
+      "graph_latency_ms": 0.45,
+      "metrics": {
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "f1_at_1": 0.0,
+        "ndcg_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "recall_at_3": 0.0,
+        "f1_at_3": 0.0,
+        "ndcg_at_3": 0.0,
+        "hit_rate_at_3": 0.0,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.25,
+        "f1_at_5": 0.2222,
+        "ndcg_at_5": 0.1681,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.375,
+        "recall_at_8": 0.75,
+        "f1_at_8": 0.5,
+        "ndcg_at_8": 0.4373,
+        "hit_rate_at_8": 1.0,
+        "mrr": 0.25,
+        "average_precision": 0.253
+      }
+    },
+    {
+      "idx": 9,
+      "query": "Which herbs help with acne and eczema?",
+      "symptoms": [
+        "Acne",
+        "Eczema"
+      ],
+      "relevant_herbs": [
+        "Neem",
+        "Guduchi",
+        "Tulsi"
+      ],
+      "retrieved_herbs": [
+        "Brahmi",
+        "Amalaki",
+        "Neem",
+        "Shatavari",
+        "Manjistha",
+        "Licorice",
+        "Amla"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Amalaki",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Neem",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Manjistha",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Licorice",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Amla",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.5962,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 21.221,
+      "faiss_latency_ms": 20.554,
+      "graph_latency_ms": 0.453,
+      "metrics": {
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "f1_at_1": 0.0,
+        "ndcg_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_3": 0.3333,
+        "recall_at_3": 0.3333,
+        "f1_at_3": 0.3333,
+        "ndcg_at_3": 0.2346,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.3333,
+        "f1_at_5": 0.25,
+        "ndcg_at_5": 0.2346,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.125,
+        "recall_at_8": 0.3333,
+        "f1_at_8": 0.1818,
+        "ndcg_at_8": 0.2346,
+        "hit_rate_at_8": 1.0,
+        "mrr": 0.3333,
+        "average_precision": 0.1111
+      }
+    },
+    {
+      "idx": 10,
+      "query": "Ayurvedic herbs for fever and liver detox",
+      "symptoms": [
+        "Fever",
+        "Inflammation"
+      ],
+      "relevant_herbs": [
+        "Guduchi",
+        "Neem",
+        "Tulsi"
+      ],
+      "retrieved_herbs": [
+        "Shatavari",
+        "Triphala",
+        "Brahmi",
+        "Amalaki",
+        "Neem",
+        "Manjistha",
+        "Licorice",
+        "Amla"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Shatavari",
+          "source": "both",
+          "graph_score": 1.0,
+          "semantic_score": 0.9522,
+          "hybrid_boost": 0.0952,
+          "final_score": 1.0
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.9582,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6707
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Amalaki",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Neem",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Manjistha",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Licorice",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Amla",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.6883,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 17.425,
+      "faiss_latency_ms": 16.811,
+      "graph_latency_ms": 0.432,
+      "metrics": {
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "f1_at_1": 0.0,
+        "ndcg_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "recall_at_3": 0.0,
+        "f1_at_3": 0.0,
+        "ndcg_at_3": 0.0,
+        "hit_rate_at_3": 0.0,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.3333,
+        "f1_at_5": 0.25,
+        "ndcg_at_5": 0.1815,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.125,
+        "recall_at_8": 0.3333,
+        "f1_at_8": 0.1818,
+        "ndcg_at_8": 0.1815,
+        "hit_rate_at_8": 1.0,
+        "mrr": 0.2,
+        "average_precision": 0.0667
+      }
+    },
+    {
+      "idx": 11,
+      "query": "What helps with lethargy, weight gain, and poor appetite?",
+      "symptoms": [
+        "Lethargy",
+        "Weight gain",
+        "Poor Appetite"
+      ],
+      "relevant_herbs": [
+        "Triphala",
+        "Tulsi",
+        "Guduchi",
+        "Punarnava"
+      ],
+      "retrieved_herbs": [
+        "Triphala",
+        "Turmeric",
+        "Tulsi",
+        "Ginger",
+        "Trikatu",
+        "Cinnamon",
+        "Gokshura",
+        "Punarnava"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Triphala",
+          "source": "both",
+          "graph_score": 1.0,
+          "semantic_score": 0.9311,
+          "hybrid_boost": 0.0931,
+          "final_score": 1.0
+        },
+        {
+          "herb_name": "Turmeric",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Tulsi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Trikatu",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Cinnamon",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Punarnava",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.5687,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 24.433,
+      "faiss_latency_ms": 23.5,
+      "graph_latency_ms": 0.672,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.25,
+        "f1_at_1": 0.4,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.6667,
+        "recall_at_3": 0.5,
+        "f1_at_3": 0.5714,
+        "ndcg_at_3": 0.7039,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.5,
+        "f1_at_5": 0.4444,
+        "ndcg_at_5": 0.5856,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.375,
+        "recall_at_8": 0.75,
+        "f1_at_8": 0.5,
+        "ndcg_at_8": 0.7087,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.5104
+      }
+    },
+    {
+      "idx": 12,
+      "query": "Herbs for congestion and excessive mucus",
+      "symptoms": [
+        "Congestion",
+        "Excessive mucus"
+      ],
+      "relevant_herbs": [
+        "Tulsi",
+        "Guduchi",
+        "Triphala"
+      ],
+      "retrieved_herbs": [
+        "Tulsi",
+        "Ginger",
+        "Guduchi",
+        "Triphala",
+        "Turmeric",
+        "Trikatu",
+        "Cinnamon",
+        "Gokshura"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Tulsi",
+          "source": "both",
+          "graph_score": 1.0,
+          "semantic_score": 1.0,
+          "hybrid_boost": 0.1,
+          "final_score": 1.0
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "both",
+          "graph_score": 1.0,
+          "semantic_score": 0.9465,
+          "hybrid_boost": 0.0947,
+          "final_score": 1.0
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.946,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6622
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Turmeric",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Trikatu",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Cinnamon",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 0.5,
+      "semantic_confidence": 0.5136,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 20.985,
+      "faiss_latency_ms": 19.894,
+      "graph_latency_ms": 0.825,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.3333,
+        "f1_at_1": 0.5,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.6667,
+        "recall_at_3": 0.6667,
+        "f1_at_3": 0.6667,
+        "ndcg_at_3": 0.7039,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.6,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.75,
+        "ndcg_at_5": 0.906,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.375,
+        "recall_at_8": 1.0,
+        "f1_at_8": 0.5455,
+        "ndcg_at_8": 0.906,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.8056
+      }
+    },
+    {
+      "idx": 13,
+      "query": "How to treat sluggish digestion in Kapha dosha?",
+      "symptoms": [
+        "Sluggish digestion",
+        "Weight Gain"
+      ],
+      "relevant_herbs": [
+        "Triphala",
+        "Haritaki",
+        "Tulsi",
+        "Gokshura"
+      ],
+      "retrieved_herbs": [
+        "Triphala",
+        "Turmeric",
+        "Tulsi",
+        "Ginger",
+        "Trikatu",
+        "Cinnamon",
+        "Gokshura",
+        "Punarnava"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Triphala",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Turmeric",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Tulsi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Trikatu",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Cinnamon",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Punarnava",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 0.5,
+      "semantic_confidence": 0.5374,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 24.17,
+      "faiss_latency_ms": 23.318,
+      "graph_latency_ms": 0.614,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.25,
+        "f1_at_1": 0.4,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.6667,
+        "recall_at_3": 0.5,
+        "f1_at_3": 0.5714,
+        "ndcg_at_3": 0.7039,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.5,
+        "f1_at_5": 0.4444,
+        "ndcg_at_5": 0.5856,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.375,
+        "recall_at_8": 0.75,
+        "f1_at_8": 0.5,
+        "ndcg_at_8": 0.7157,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.5238
+      }
+    },
+    {
+      "idx": 14,
+      "query": "Ayurvedic remedy for depression and fatigue",
+      "symptoms": [
+        "Depression",
+        "Fatigue"
+      ],
+      "relevant_herbs": [
+        "Ashwagandha",
+        "Brahmi",
+        "Guduchi",
+        "Shatavari"
+      ],
+      "retrieved_herbs": [
+        "Ashwagandha",
+        "Triphala",
+        "Turmeric",
+        "Tulsi",
+        "Ginger",
+        "Trikatu",
+        "Cinnamon",
+        "Gokshura"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Ashwagandha",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.9265,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6485
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Turmeric",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Tulsi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Trikatu",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Cinnamon",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.6704,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 22.808,
+      "faiss_latency_ms": 21.923,
+      "graph_latency_ms": 0.707,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.25,
+        "f1_at_1": 0.4,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "recall_at_3": 0.25,
+        "f1_at_3": 0.2857,
+        "ndcg_at_3": 0.4693,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.25,
+        "f1_at_5": 0.2222,
+        "ndcg_at_5": 0.3904,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.125,
+        "recall_at_8": 0.25,
+        "f1_at_8": 0.1667,
+        "ndcg_at_8": 0.3904,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.25
+      }
+    },
+    {
+      "idx": 15,
+      "query": "Which herbs improve metabolism and reduce water retention?",
+      "symptoms": [
+        "Weight Gain",
+        "Lethargy"
+      ],
+      "relevant_herbs": [
+        "Punarnava",
+        "Gokshura",
+        "Triphala",
+        "Guduchi"
+      ],
+      "retrieved_herbs": [
+        "Triphala",
+        "Guduchi",
+        "Neem",
+        "Turmeric",
+        "Tulsi",
+        "Ginger",
+        "Trikatu",
+        "Cinnamon"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Triphala",
+          "source": "both",
+          "graph_score": 1.0,
+          "semantic_score": 0.936,
+          "hybrid_boost": 0.0936,
+          "final_score": 1.0
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.9877,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6914
+        },
+        {
+          "herb_name": "Neem",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.9353,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6547
+        },
+        {
+          "herb_name": "Turmeric",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Tulsi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Trikatu",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Cinnamon",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.5836,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 21.764,
+      "faiss_latency_ms": 20.995,
+      "graph_latency_ms": 0.542,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.25,
+        "f1_at_1": 0.4,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.6667,
+        "recall_at_3": 0.5,
+        "f1_at_3": 0.5714,
+        "ndcg_at_3": 0.7654,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.5,
+        "f1_at_5": 0.4444,
+        "ndcg_at_5": 0.6367,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.25,
+        "recall_at_8": 0.5,
+        "f1_at_8": 0.3333,
+        "ndcg_at_8": 0.6367,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.5
+      }
+    },
+    {
+      "idx": 16,
+      "query": "I have anxiety, acidity, and chronic fatigue. What herbs should I take?",
+      "symptoms": [
+        "Anxiety",
+        "Acidity",
+        "Fatigue"
+      ],
+      "relevant_herbs": [
+        "Ashwagandha",
+        "Guduchi",
+        "Brahmi",
+        "Shatavari"
+      ],
+      "retrieved_herbs": [
+        "Ashwagandha",
+        "Turmeric",
+        "Triphala",
+        "Shatavari",
+        "Ginger",
+        "Brahmi",
+        "Gokshura",
+        "Guduchi"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Ashwagandha",
+          "source": "both",
+          "graph_score": 0.3333,
+          "semantic_score": 1.0,
+          "hybrid_boost": 0.0333,
+          "final_score": 0.8333
+        },
+        {
+          "herb_name": "Turmeric",
+          "source": "both",
+          "graph_score": 0.3333,
+          "semantic_score": 0.9545,
+          "hybrid_boost": 0.0333,
+          "final_score": 0.8014
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "both",
+          "graph_score": 0.3333,
+          "semantic_score": 0.9297,
+          "hybrid_boost": 0.0333,
+          "final_score": 0.7841
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 0.6667,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.2
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 0.6667,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.2
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 0.6667,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.2
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 0.6667,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.2
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "graph",
+          "graph_score": 0.3333,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.1
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.5608,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 26.797,
+      "faiss_latency_ms": 23.664,
+      "graph_latency_ms": 2.203,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.25,
+        "f1_at_1": 0.4,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "recall_at_3": 0.25,
+        "f1_at_3": 0.2857,
+        "ndcg_at_3": 0.4693,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.5,
+        "f1_at_5": 0.4444,
+        "ndcg_at_5": 0.5585,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.5,
+        "recall_at_8": 1.0,
+        "f1_at_8": 0.6667,
+        "ndcg_at_8": 0.8207,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.625
+      }
+    },
+    {
+      "idx": 17,
+      "query": "Herbs for joint pain, constipation, and hair loss",
+      "symptoms": [
+        "Joint pain",
+        "Constipation",
+        "Hair Loss"
+      ],
+      "relevant_herbs": [
+        "Ashwagandha",
+        "Triphala",
+        "Neem",
+        "Shatavari"
+      ],
+      "retrieved_herbs": [
+        "Neem",
+        "Ashwagandha",
+        "Triphala",
+        "Turmeric",
+        "Shatavari",
+        "Brahmi",
+        "Ginger",
+        "Guduchi"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Neem",
+          "source": "both",
+          "graph_score": 0.5,
+          "semantic_score": 1.0,
+          "hybrid_boost": 0.05,
+          "final_score": 0.9
+        },
+        {
+          "herb_name": "Ashwagandha",
+          "source": "both",
+          "graph_score": 0.5,
+          "semantic_score": 0.8917,
+          "hybrid_boost": 0.05,
+          "final_score": 0.8242
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.9436,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6605
+        },
+        {
+          "herb_name": "Turmeric",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.9241,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6469
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.5711,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 17.066,
+      "faiss_latency_ms": 15.901,
+      "graph_latency_ms": 0.922,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.25,
+        "f1_at_1": 0.4,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 1.0,
+        "recall_at_3": 0.75,
+        "f1_at_3": 0.8571,
+        "ndcg_at_3": 1.0,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.8,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.8889,
+        "ndcg_at_5": 0.9829,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.5,
+        "recall_at_8": 1.0,
+        "f1_at_8": 0.6667,
+        "ndcg_at_8": 0.9829,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.95
+      }
+    },
+    {
+      "idx": 18,
+      "query": "What herbs treat insomnia, skin rashes, and bloating together?",
+      "symptoms": [
+        "Insomnia",
+        "Skin rashes",
+        "Bloating"
+      ],
+      "relevant_herbs": [
+        "Ashwagandha",
+        "Neem",
+        "Triphala",
+        "Brahmi"
+      ],
+      "retrieved_herbs": [
+        "Ashwagandha",
+        "Triphala",
+        "Shatavari",
+        "Ginger",
+        "Guduchi",
+        "Brahmi",
+        "Gokshura"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Ashwagandha",
+          "source": "both",
+          "graph_score": 1.0,
+          "semantic_score": 0.9076,
+          "hybrid_boost": 0.0908,
+          "final_score": 1.0
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.8688,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6082
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 0.6667,
+      "semantic_confidence": 0.6143,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 15.763,
+      "faiss_latency_ms": 15.165,
+      "graph_latency_ms": 0.392,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.25,
+        "f1_at_1": 0.4,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.6667,
+        "recall_at_3": 0.5,
+        "f1_at_3": 0.5714,
+        "ndcg_at_3": 0.7654,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.5,
+        "f1_at_5": 0.4444,
+        "ndcg_at_5": 0.6367,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.375,
+        "recall_at_8": 0.75,
+        "f1_at_8": 0.5,
+        "ndcg_at_8": 0.7757,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.625
+      }
+    },
+    {
+      "idx": 19,
+      "query": "Ayurvedic treatment for kidney stones and urinary pain",
+      "symptoms": [
+        "Kidney Stones",
+        "Urinary Pain"
+      ],
+      "relevant_herbs": [
+        "Gokshura",
+        "Punarnava",
+        "Guduchi"
+      ],
+      "retrieved_herbs": [
+        "Ginger",
+        "Gokshura",
+        "Shatavari",
+        "Brahmi",
+        "Triphala",
+        "Turmeric",
+        "Tulsi",
+        "Trikatu"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 0.6667,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.2
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 0.6667,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.2
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 0.6667,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.2
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 0.6667,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.2
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "graph",
+          "graph_score": 0.3333,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.1
+        },
+        {
+          "herb_name": "Turmeric",
+          "source": "graph",
+          "graph_score": 0.3333,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.1
+        },
+        {
+          "herb_name": "Tulsi",
+          "source": "graph",
+          "graph_score": 0.3333,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.1
+        },
+        {
+          "herb_name": "Trikatu",
+          "source": "graph",
+          "graph_score": 0.3333,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.1
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.5,
+      "semantic_confidence": 0.5941,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 20.65,
+      "faiss_latency_ms": 18.815,
+      "graph_latency_ms": 1.599,
+      "metrics": {
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "f1_at_1": 0.0,
+        "ndcg_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_3": 0.3333,
+        "recall_at_3": 0.3333,
+        "f1_at_3": 0.3333,
+        "ndcg_at_3": 0.2961,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.3333,
+        "f1_at_5": 0.25,
+        "ndcg_at_5": 0.2961,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.125,
+        "recall_at_8": 0.3333,
+        "f1_at_8": 0.1818,
+        "ndcg_at_8": 0.2961,
+        "hit_rate_at_8": 1.0,
+        "mrr": 0.5,
+        "average_precision": 0.1667
+      }
+    },
+    {
+      "idx": 20,
+      "query": "Herbs for weight gain, depression, and brain fog",
+      "symptoms": [
+        "Weight Gain",
+        "Depression",
+        "Brain Fog"
+      ],
+      "relevant_herbs": [
+        "Brahmi",
+        "Ashwagandha",
+        "Triphala",
+        "Guduchi"
+      ],
+      "retrieved_herbs": [
+        "Triphala",
+        "Turmeric",
+        "Guduchi",
+        "Tulsi",
+        "Ginger",
+        "Trikatu",
+        "Cinnamon",
+        "Gokshura"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Triphala",
+          "source": "both",
+          "graph_score": 1.0,
+          "semantic_score": 0.9394,
+          "hybrid_boost": 0.0939,
+          "final_score": 1.0
+        },
+        {
+          "herb_name": "Turmeric",
+          "source": "both",
+          "graph_score": 1.0,
+          "semantic_score": 0.9299,
+          "hybrid_boost": 0.093,
+          "final_score": 1.0
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.9451,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6616
+        },
+        {
+          "herb_name": "Tulsi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Trikatu",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Cinnamon",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.5725,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 25.44,
+      "faiss_latency_ms": 24.5,
+      "graph_latency_ms": 0.691,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.25,
+        "f1_at_1": 0.4,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.6667,
+        "recall_at_3": 0.5,
+        "f1_at_3": 0.5714,
+        "ndcg_at_3": 0.7039,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.5,
+        "f1_at_5": 0.4444,
+        "ndcg_at_5": 0.5856,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.25,
+        "recall_at_8": 0.5,
+        "f1_at_8": 0.3333,
+        "ndcg_at_8": 0.5856,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.4167
+      }
+    },
+    {
+      "idx": 21,
+      "query": "What herb is recommended for Vata dosha?",
+      "symptoms": [
+        "Anxiety",
+        "Insomnia"
+      ],
+      "relevant_herbs": [
+        "Ashwagandha",
+        "Shatavari",
+        "Guduchi"
+      ],
+      "retrieved_herbs": [
+        "Guduchi",
+        "Brahmi",
+        "Triphala",
+        "Tulsi",
+        "Ashwagandha",
+        "Shatavari",
+        "Ginger",
+        "Gokshura"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Guduchi",
+          "source": "both",
+          "graph_score": 1.0,
+          "semantic_score": 0.9481,
+          "hybrid_boost": 0.0948,
+          "final_score": 1.0
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "both",
+          "graph_score": 1.0,
+          "semantic_score": 0.9509,
+          "hybrid_boost": 0.0951,
+          "final_score": 1.0
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 1.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.7
+        },
+        {
+          "herb_name": "Tulsi",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.9314,
+          "hybrid_boost": 0.0,
+          "final_score": 0.652
+        },
+        {
+          "herb_name": "Ashwagandha",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.5573,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 31.255,
+      "faiss_latency_ms": 30.669,
+      "graph_latency_ms": 0.396,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.3333,
+        "f1_at_1": 0.5,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "recall_at_3": 0.3333,
+        "f1_at_3": 0.3333,
+        "ndcg_at_3": 0.4693,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.6667,
+        "f1_at_5": 0.5,
+        "ndcg_at_5": 0.6508,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.375,
+        "recall_at_8": 1.0,
+        "f1_at_8": 0.5455,
+        "ndcg_at_8": 0.818,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.6333
+      }
+    },
+    {
+      "idx": 22,
+      "query": "Which Ayurvedic herb is used for kidney health and diuresis?",
+      "symptoms": [
+        "Urinary Issues",
+        "Kidney Stones"
+      ],
+      "relevant_herbs": [
+        "Gokshura",
+        "Punarnava"
+      ],
+      "retrieved_herbs": [
+        "Triphala",
+        "Ashwagandha",
+        "Ginger",
+        "Gokshura",
+        "Turmeric",
+        "Tulsi",
+        "Trikatu",
+        "Cinnamon"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Triphala",
+          "source": "both",
+          "graph_score": 0.5,
+          "semantic_score": 0.9276,
+          "hybrid_boost": 0.05,
+          "final_score": 0.8493
+        },
+        {
+          "herb_name": "Ashwagandha",
+          "source": "both",
+          "graph_score": 0.5,
+          "semantic_score": 0.9276,
+          "hybrid_boost": 0.05,
+          "final_score": 0.8493
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Turmeric",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Tulsi",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Trikatu",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Cinnamon",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 1.5,
+      "semantic_confidence": 0.7039,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 26.902,
+      "faiss_latency_ms": 25.619,
+      "graph_latency_ms": 0.994,
+      "metrics": {
+        "precision_at_1": 0.0,
+        "recall_at_1": 0.0,
+        "f1_at_1": 0.0,
+        "ndcg_at_1": 0.0,
+        "hit_rate_at_1": 0.0,
+        "precision_at_3": 0.0,
+        "recall_at_3": 0.0,
+        "f1_at_3": 0.0,
+        "ndcg_at_3": 0.0,
+        "hit_rate_at_3": 0.0,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.5,
+        "f1_at_5": 0.2857,
+        "ndcg_at_5": 0.2641,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.125,
+        "recall_at_8": 0.5,
+        "f1_at_8": 0.2,
+        "ndcg_at_8": 0.2641,
+        "hit_rate_at_8": 1.0,
+        "mrr": 0.25,
+        "average_precision": 0.125
+      }
+    },
+    {
+      "idx": 23,
+      "query": "What is Triphala used for in Ayurveda?",
+      "symptoms": [
+        "Constipation",
+        "Sluggish digestion"
+      ],
+      "relevant_herbs": [
+        "Triphala",
+        "Haritaki"
+      ],
+      "retrieved_herbs": [
+        "Triphala",
+        "Amalaki",
+        "Amla",
+        "Ashwagandha",
+        "Shatavari",
+        "Ginger",
+        "Guduchi",
+        "Brahmi"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Triphala",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 1.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.7
+        },
+        {
+          "herb_name": "Amalaki",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.9799,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6859
+        },
+        {
+          "herb_name": "Amla",
+          "source": "semantic",
+          "graph_score": 0.0,
+          "semantic_score": 0.8699,
+          "hybrid_boost": 0.0,
+          "final_score": 0.6089
+        },
+        {
+          "herb_name": "Ashwagandha",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "factual",
+      "graph_confidence": 0.5,
+      "semantic_confidence": 0.8064,
+      "weights_used": {
+        "graph_weight": 0.7,
+        "semantic_weight": 0.3
+      },
+      "total_latency_ms": 18.869,
+      "faiss_latency_ms": 18.33,
+      "graph_latency_ms": 0.308,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.5,
+        "f1_at_1": 0.6667,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "recall_at_3": 0.5,
+        "f1_at_3": 0.4,
+        "ndcg_at_3": 0.6131,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.5,
+        "f1_at_5": 0.2857,
+        "ndcg_at_5": 0.6131,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.125,
+        "recall_at_8": 0.5,
+        "f1_at_8": 0.2,
+        "ndcg_at_8": 0.6131,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.5
+      }
+    },
+    {
+      "idx": 24,
+      "query": "Explain how Ashwagandha works as an adaptogen and why it helps stress",
+      "symptoms": [
+        "Anxiety",
+        "Fatigue"
+      ],
+      "relevant_herbs": [
+        "Ashwagandha",
+        "Brahmi",
+        "Shatavari"
+      ],
+      "retrieved_herbs": [
+        "Ashwagandha",
+        "Ginger",
+        "Gokshura",
+        "Shatavari",
+        "Guduchi",
+        "Brahmi",
+        "Triphala",
+        "Turmeric"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Ashwagandha",
+          "source": "both",
+          "graph_score": 0.5,
+          "semantic_score": 0.9756,
+          "hybrid_boost": 0.05,
+          "final_score": 0.8829
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Brahmi",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Turmeric",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "explanatory",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.72,
+      "weights_used": {
+        "graph_weight": 0.3,
+        "semantic_weight": 0.7
+      },
+      "total_latency_ms": 23.889,
+      "faiss_latency_ms": 22.367,
+      "graph_latency_ms": 1.242,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.3333,
+        "f1_at_1": 0.5,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "recall_at_3": 0.3333,
+        "f1_at_3": 0.3333,
+        "ndcg_at_3": 0.4693,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.4,
+        "recall_at_5": 0.6667,
+        "f1_at_5": 0.5,
+        "ndcg_at_5": 0.6714,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.375,
+        "recall_at_8": 1.0,
+        "f1_at_8": 0.5455,
+        "ndcg_at_8": 0.8385,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.6667
+      }
+    },
+    {
+      "idx": 25,
+      "query": "Describe the role of Brahmi in cognitive function and memory formation",
+      "symptoms": [
+        "Poor Memory",
+        "Brain Fog"
+      ],
+      "relevant_herbs": [
+        "Brahmi",
+        "Ashwagandha",
+        "Shatavari"
+      ],
+      "retrieved_herbs": [
+        "Brahmi",
+        "Ginger",
+        "Gokshura",
+        "Ashwagandha",
+        "Shatavari",
+        "Guduchi",
+        "Triphala",
+        "Turmeric"
+      ],
+      "herb_breakdown": [
+        {
+          "herb_name": "Brahmi",
+          "source": "both",
+          "graph_score": 0.5,
+          "semantic_score": 1.0,
+          "hybrid_boost": 0.05,
+          "final_score": 0.9
+        },
+        {
+          "herb_name": "Ginger",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Gokshura",
+          "source": "graph",
+          "graph_score": 1.0,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.3
+        },
+        {
+          "herb_name": "Ashwagandha",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Shatavari",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Guduchi",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Triphala",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        },
+        {
+          "herb_name": "Turmeric",
+          "source": "graph",
+          "graph_score": 0.5,
+          "semantic_score": 0.0,
+          "hybrid_boost": 0.0,
+          "final_score": 0.15
+        }
+      ],
+      "retrieval_source": "hybrid",
+      "query_type": "explanatory",
+      "graph_confidence": 1.0,
+      "semantic_confidence": 0.6951,
+      "weights_used": {
+        "graph_weight": 0.3,
+        "semantic_weight": 0.7
+      },
+      "total_latency_ms": 19.998,
+      "faiss_latency_ms": 18.459,
+      "graph_latency_ms": 1.253,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "recall_at_1": 0.3333,
+        "f1_at_1": 0.5,
+        "ndcg_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "precision_at_3": 0.3333,
+        "recall_at_3": 0.3333,
+        "f1_at_3": 0.3333,
+        "ndcg_at_3": 0.4693,
+        "hit_rate_at_3": 1.0,
+        "precision_at_5": 0.6,
+        "recall_at_5": 1.0,
+        "f1_at_5": 0.75,
+        "ndcg_at_5": 0.8529,
+        "hit_rate_at_5": 1.0,
+        "precision_at_8": 0.375,
+        "recall_at_8": 1.0,
+        "f1_at_8": 0.5455,
+        "ndcg_at_8": 0.8529,
+        "hit_rate_at_8": 1.0,
+        "mrr": 1.0,
+        "average_precision": 0.7
+      }
+    }
+  ]
+}
